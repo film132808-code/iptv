@@ -4,7 +4,7 @@
 # - free-to-air Bangladeshi channels
 # Premium channels (Star Jalsha / Zee Bangla / Sony / HBO) are NOT here:
 #   in Bangladesh they are legally available on Toffee (toffeelive.com)
-# TOTAL CHANNELS: 42
+# TOTAL CHANNELS: 41
 
 # ====== 🇧🇩 Bangla & Bollywood · ⚽ Sports (1) ======
 #EXTINF:-1 tvg-id="yt-UC2t9imwIR7xlDfma3CmRKJQ" tvg-name="T Sports [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · ⚽ Sports",T Sports [YT]
@@ -44,7 +44,7 @@ https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 tvg-id="MatribhumiTV.bd@HD" tvg-name="Matribhumi TV (720p)" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg" group-title="🇧🇩 Bangla & Bollywood · 📦 Other",Matribhumi TV (720p)
 http://live.playmax.live/matribhumi/index.m3u8
 
-# ====== 🇧🇩 Bangla & Bollywood · 📰 News (14) ======
+# ====== 🇧🇩 Bangla & Bollywood · 📰 News (13) ======
 #EXTINF:-1 tvg-id="yt-UCbgcYEdMsuypG2NJ-znBp3w" tvg-name="ATN Bangla News [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",ATN Bangla News [YT]
 https://www.youtube.com/channel/UCbgcYEdMsuypG2NJ-znBp3w/live
 #EXTINF:-1 tvg-id="yt-UC9Rgo0CrNyd7OWliLekqqGA" tvg-name="ATN News [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",ATN News [YT]
@@ -63,8 +63,6 @@ https://www.youtube.com/channel/UCN6sm8iHiPd0cnoUardDAnw/live
 https://www.youtube.com/channel/UCHR-p802PibDYG1btNJcOew/live
 #EXTINF:-1 tvg-id="yt-UCig6MgICx3g8p3IHZM45oEA" tvg-name="Nagorik TV [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",Nagorik TV [YT]
 https://www.youtube.com/channel/UCig6MgICx3g8p3IHZM45oEA/live
-#EXTINF:-1 tvg-id="News21BanglaTV.bd@SD" tvg-name="News 21 Bangla TV (1080p)" tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="🇧🇩 Bangla & Bollywood · 📰 News",News 21 Bangla TV (1080p)
-http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ProbashiTVNews.ca@SD" tvg-name="Probashi TV News (1080p)" tvg-logo="https://i.imgur.com/7oTsfQ4.png" group-title="🇧🇩 Bangla & Bollywood · 📰 News",Probashi TV News (1080p)
 http://158.69.24.53:8080/probashi_tv/index.m3u8
 #EXTINF:-1 tvg-id="yt-UC2P5Fd5g41Gtdqf0Uzh8Qaw" tvg-name="Rtv News [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",Rtv News [YT]

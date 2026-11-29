@@ -2,9 +2,9 @@
 # Extra legal free channels from the Free-TV open-source project
 # (free-to-air streams published by broadcasters themselves)
 # Run refresh_extras.sh to update
-# TOTAL CHANNELS: 1500
+# TOTAL CHANNELS: 1499
 
-# ============ 🇮🇹 Italy (338) ============
+# ============ 🇮🇹 Italy (335) ============
 #EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" tvg-logo="https://i.imgur.com/CAx7yRm.png" group-title="🇮🇹 Italy",Rai 1
 https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8
 #EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1 Ⓖ" tvg-logo="https://i.imgur.com/CAx7yRm.png" group-title="🇮🇹 Italy",Rai 1 Ⓖ
@@ -633,12 +633,6 @@ https://www.youtube.com/radiocolonna/live
 https://www.youtube.com/user/trmh24/live
 #EXTINF:-1 tvg-id="EuronewsItalian.fr" tvg-name="Euronews Italian Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Euronews_2022.svg/500px-Euronews_2022.svg.png" group-title="🇮🇹 Italy",Euronews Italian Ⓨ
 https://www.youtube.com/user/euronewsit/live
-#EXTINF:-1 tvg-id="K2.it" tvg-name="K2" tvg-logo="https://i.imgur.com/wlLgSiA.png" group-title="🇮🇹 Italy",K2
-https://d1pmpe0hs35ka5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-39hsskpppgf72/K2_IT.m3u8
-#EXTINF:-1 tvg-id="Frisbee.it" tvg-name="Frisbee" tvg-logo="https://i.imgur.com/9y1zIAe.png" group-title="🇮🇹 Italy",Frisbee
-https://d6m7lubks416z.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zmbstsedxme9s/Frisbee_IT.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Canale 58" tvg-logo="https://i.imgur.com/RlFc74C.png" group-title="🇮🇹 Italy",Canale 58
-https://dotfvxkfj90ca.cloudfront.net/live/canale58_aac/master.m3u8
 #EXTINF:-1 tvg-id="Sportitalia24.it" tvg-name="Sportitalia LIVE24" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="🇮🇹 Italy",Sportitalia LIVE24
 https://di-g7ij0rwh.vo.lswcdn.net/sportitalia/silive24.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ItalianFishingTV.it" tvg-name="Italian Fishing TV" tvg-logo="https://i.imgur.com/Q0jHCdC.png" group-title="🇮🇹 Italy",Italian Fishing TV
@@ -1520,6 +1514,82 @@ https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
 #EXTINF:-1 tvg-id="rtve.es" tvg-name="RTVE 24H" tvg-logo="https://i.imgur.com/WTDKOoM.png" group-title="🇪🇸 Spain",RTVE 24H
 https://ztnr.rtve.es/ztnr/1694255.m3u8
 
+# ============ 🇮🇳 India (37) ============
+#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" tvg-logo="https://i.imgur.com/QjJYohG.png" group-title="🇮🇳 India",NDTV India
+https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
+#EXTINF:-1 tvg-id="[ABP News](https://abplive.com)" tvg-name="ABP News" tvg-logo="https://i.imgur.com/DKHUFVQ.png" group-title="🇮🇳 India",ABP News
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
+#EXTINF:-1 tvg-id="DDNational.in" tvg-name="DD National Ⓨ" tvg-logo="https://i.imgur.com/MohlE5B.png" group-title="🇮🇳 India",DD National Ⓨ
+https://www.youtube.com/doordarshan/live
+#EXTINF:-1 tvg-id="DDNews.in" tvg-name="DD News Ⓨ" tvg-logo="https://i.imgur.com/znnVCEf.png" group-title="🇮🇳 India",DD News Ⓨ
+https://www.youtube.com/c/ddnews/live
+#EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India Ⓨ" tvg-logo="https://i.imgur.com/45uptR8.png" group-title="🇮🇳 India",DD India Ⓨ
+https://www.youtube.com/DDIndia/live
+#EXTINF:-1 tvg-id="DDBharati.in" tvg-name="DD Bharati Ⓨ" tvg-logo="https://i.imgur.com/4tfUIEo.png" group-title="🇮🇳 India",DD Bharati Ⓨ
+https://www.youtube.com/@ddbharati/live
+#EXTINF:-1 tvg-id="DDKisan.in" tvg-name="DD Kisan Ⓨ" tvg-logo="https://i.imgur.com/x56WJEa.png" group-title="🇮🇳 India",DD Kisan Ⓨ
+https://www.youtube.com/@DDKisan/live
+#EXTINF:-1 tvg-id="DDUrdu.in" tvg-name="DD Urdu Ⓨ" tvg-logo="https://i.imgur.com/OiQPS34.png" group-title="🇮🇳 India",DD Urdu Ⓨ
+https://www.youtube.com/@DDUrdu/live
+#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today Ⓨ" tvg-logo="https://i.imgur.com/C7KK3Fd.png" group-title="🇮🇳 India",India Today Ⓨ
+https://www.youtube.com/watch?v=sYZtOFzM78M
+#EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Aaj_tak_logo.png" group-title="🇮🇳 India",Aaj Tak Ⓨ
+https://www.youtube.com/watch?v=Nq2wYlWFucg
+#EXTINF:-1 tvg-id="IndiaTV.in" tvg-name="India TV Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/60/India_tv_logo-en.png/500px-India_tv_logo-en.png" group-title="🇮🇳 India",India TV Ⓨ
+https://www.youtube.com/watch?v=e1FIApIafWE
+#EXTINF:-1 tvg-id="TV9Bharatvarsh.in" tvg-name="TV9 Bharatvarsh Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/TV9_Bharatvarsh.svg/500px-TV9_Bharatvarsh.svg.png" group-title="🇮🇳 India",TV9 Bharatvarsh Ⓨ
+https://www.youtube.com/watch?v=nSpwwcHVp80
+#EXTINF:-1 tvg-id="TV9Kannada.in" tvg-name="TV9 Kannada" tvg-logo="https://i.imgur.com/9rBgkxG.png" group-title="🇮🇳 India",TV9 Kannada
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9kanmo6oiq/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="TV9Telugu.in" tvg-name="TV9 Telugu" tvg-logo="https://i.imgur.com/oHAdC30.png" group-title="🇮🇳 India",TV9 Telugu
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="TV9Marathi.in" tvg-name="TV9 Marathi" tvg-logo="https://i.imgur.com/k7urrIv.jpeg" group-title="🇮🇳 India",TV9 Marathi
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marlygv8h/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="RepublicBharat.in" tvg-name="Republic Bharat Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Republic_Bharat_logo.svg/500px-Republic_Bharat_logo.svg.png" group-title="🇮🇳 India",Republic Bharat Ⓨ
+https://www.youtube.com/@RepublicBharat/live
+#EXTINF:-1 tvg-id="NDTVProfit.com" tvg-name="NDTV Profit" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/18/NDTV_Profit.svg/1280px-NDTV_Profit.svg.png" group-title="🇮🇳 India",NDTV Profit
+https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+#EXTINF:-1 tvg-id="AsianetNews.com" tvg-name="Asianet News Ⓨ" tvg-logo="https://i.imgur.com/ofntbBS.png" group-title="🇮🇳 India",Asianet News Ⓨ
+https://www.youtube.com/@asianetnews/live
+#EXTINF:-1 tvg-id="Kannada.AsianetNews.com" tvg-name="Asianet Suvarna News Ⓨ" tvg-logo="https://i.imgur.com/zRWl97N.jpeg" group-title="🇮🇳 India",Asianet Suvarna News Ⓨ
+https://www.youtube.com/@AsianetSuvarnaNews/live
+#EXTINF:-1 tvg-id="Telugu.AsianetNews.com" tvg-name="Asianet News Telugu Ⓨ" tvg-logo="https://i.imgur.com/9wJvDMn.jpeg" group-title="🇮🇳 India",Asianet News Telugu Ⓨ
+https://www.youtube.com/@AsianetNewsTelugu/live
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 India Ⓨ" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="🇮🇳 India",News18 India Ⓨ
+https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="News18.com" tvg-name="CNN-News18" tvg-logo="https://i.imgur.com/K3M8MoK.png" group-title="🇮🇳 India",CNN-News18
+https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 UP Uttarakhand Ⓨ" tvg-logo="https://i.imgur.com/nKwoe8n.png" group-title="🇮🇳 India",News18 UP Uttarakhand Ⓨ
+https://www.youtube.com/@News18UPUttarakhand/live
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Kannada" tvg-logo="https://i.imgur.com/CQUGLoK.png" group-title="🇮🇳 India",News18 Kannada
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Telugu Ⓨ" tvg-logo="https://i.imgur.com/NsieorM.jpeg" group-title="🇮🇳 India",News18 Telugu Ⓨ
+https://www.youtube.com/@News18Telugu/live
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Marathi Ⓨ" tvg-logo="https://i.imgur.com/orxCvCa.png" group-title="🇮🇳 India",News18 Marathi Ⓨ
+https://www.youtube.com/@News18Marathi/live
+#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Lokmat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/News18Lokmatlogos.jpg" group-title="🇮🇳 India",News18 Lokmat
+https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="[ABP Majha](https://marathi.abplive.com)" tvg-name="ABP Majha" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/ABP_Majha_logo.svg/500px-ABP_Majha_logo.svg.png" group-title="🇮🇳 India",ABP Majha
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8
+#EXTINF:-1 tvg-id="wionews.com" tvg-name="WION Ⓨ" tvg-logo="https://i.imgur.com/E8MCz6e.png" group-title="🇮🇳 India",WION Ⓨ
+https://www.youtube.com/@WION/live
+#EXTINF:-1 tvg-id="timesnownews.com" tvg-name="Mirror Now Ⓨ" tvg-logo="https://i.imgur.com/R4rxBNu.jpeg" group-title="🇮🇳 India",Mirror Now Ⓨ
+https://www.youtube.com/@mirrornow/live
+#EXTINF:-1 tvg-id="zeenews.india.com" tvg-name="ZEE News Ⓨ" tvg-logo="https://i.imgur.com/lmgtjqw.jpeg" group-title="🇮🇳 India",ZEE News Ⓨ
+https://www.youtube.com/@ZEENews/live
+#EXTINF:-1 tvg-id="news24online.com" tvg-name="News24 Ⓨ" tvg-logo="https://i.imgur.com/N5BbEek.jpeg" group-title="🇮🇳 India",News24 Ⓨ
+https://www.youtube.com/@News24thinkfirst/live
+#EXTINF:-1 tvg-id="gnttv.com" tvg-name="Good News Today Ⓨ" tvg-logo="https://i.imgur.com/vbSR4cA.png" group-title="🇮🇳 India",Good News Today Ⓨ
+https://www.youtube.com/@GoodNewsTodayOfficial/live
+#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://i.imgur.com/koFYddE.png" group-title="🇮🇳 India",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1 tvg-id="NDTV24x7.in" tvg-name="NDTV 24x7 Ⓨ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ndtv-24x7-in.png" group-title="🇮🇳 India",NDTV 24x7 Ⓨ
+https://www.youtube.com/channel/UCZFMm1mMw0F81Z37aaEzTUA/live
+#EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India Ⓨ" tvg-logo="https://i.imgur.com/45uptR8.png" group-title="🇮🇳 India",DD India Ⓨ
+https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live
+#EXTINF:-1 tvg-id="WION.in" tvg-name="WION Ⓨ" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="🇮🇳 India",WION Ⓨ
+https://www.youtube.com/channel/UC_gUM8rL-Lrg6O3adPW9K1g/live
+
 # ============ 🇫🇷 France (35) ============
 #EXTINF:-1 tvg-id="LCP.fr" tvg-name="LCP" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/6a/Logo_LCP-AN_-_Public_S%C3%A9nat_%282019%29.svg/60px-Logo_LCP-AN_-_Public_S%C3%A9nat_%282019%29.svg.png" group-title="🇫🇷 France",LCP
 https://lcp.fr/le-live-lcp-tnt-5433
@@ -1591,78 +1661,6 @@ https://fashiontv-fashiontv-3-it.samsung.wurl.com/manifest/playlist.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinait-samsungit/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban Ⓖ" tvg-logo="https://i.imgur.com/PAx9qj8.png" group-title="🇫🇷 France",Trace Urban Ⓖ
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-traceurbanit-samsungit/playlist.m3u8
-
-# ============ 🇮🇳 India (35) ============
-#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" tvg-logo="https://i.imgur.com/QjJYohG.png" group-title="🇮🇳 India",NDTV India
-https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
-#EXTINF:-1 tvg-id="[ABP News](https://abplive.com)" tvg-name="ABP News" tvg-logo="https://i.imgur.com/DKHUFVQ.png" group-title="🇮🇳 India",ABP News
-https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
-#EXTINF:-1 tvg-id="DDNational.in" tvg-name="DD National Ⓨ" tvg-logo="https://i.imgur.com/MohlE5B.png" group-title="🇮🇳 India",DD National Ⓨ
-https://www.youtube.com/doordarshan/live
-#EXTINF:-1 tvg-id="DDNews.in" tvg-name="DD News Ⓨ" tvg-logo="https://i.imgur.com/znnVCEf.png" group-title="🇮🇳 India",DD News Ⓨ
-https://www.youtube.com/c/ddnews/live
-#EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India Ⓨ" tvg-logo="https://i.imgur.com/45uptR8.png" group-title="🇮🇳 India",DD India Ⓨ
-https://www.youtube.com/DDIndia/live
-#EXTINF:-1 tvg-id="DDBharati.in" tvg-name="DD Bharati Ⓨ" tvg-logo="https://i.imgur.com/4tfUIEo.png" group-title="🇮🇳 India",DD Bharati Ⓨ
-https://www.youtube.com/@ddbharati/live
-#EXTINF:-1 tvg-id="DDKisan.in" tvg-name="DD Kisan Ⓨ" tvg-logo="https://i.imgur.com/x56WJEa.png" group-title="🇮🇳 India",DD Kisan Ⓨ
-https://www.youtube.com/@DDKisan/live
-#EXTINF:-1 tvg-id="DDUrdu.in" tvg-name="DD Urdu Ⓨ" tvg-logo="https://i.imgur.com/OiQPS34.png" group-title="🇮🇳 India",DD Urdu Ⓨ
-https://www.youtube.com/@DDUrdu/live
-#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today Ⓨ" tvg-logo="https://i.imgur.com/C7KK3Fd.png" group-title="🇮🇳 India",India Today Ⓨ
-https://www.youtube.com/watch?v=sYZtOFzM78M
-#EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Aaj_tak_logo.png" group-title="🇮🇳 India",Aaj Tak Ⓨ
-https://www.youtube.com/watch?v=Nq2wYlWFucg
-#EXTINF:-1 tvg-id="IndiaTV.in" tvg-name="India TV Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/60/India_tv_logo-en.png/500px-India_tv_logo-en.png" group-title="🇮🇳 India",India TV Ⓨ
-https://www.youtube.com/watch?v=e1FIApIafWE
-#EXTINF:-1 tvg-id="TV9Bharatvarsh.in" tvg-name="TV9 Bharatvarsh Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/TV9_Bharatvarsh.svg/500px-TV9_Bharatvarsh.svg.png" group-title="🇮🇳 India",TV9 Bharatvarsh Ⓨ
-https://www.youtube.com/watch?v=nSpwwcHVp80
-#EXTINF:-1 tvg-id="TV9Kannada.in" tvg-name="TV9 Kannada" tvg-logo="https://i.imgur.com/9rBgkxG.png" group-title="🇮🇳 India",TV9 Kannada
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9kanmo6oiq/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="TV9Telugu.in" tvg-name="TV9 Telugu" tvg-logo="https://i.imgur.com/oHAdC30.png" group-title="🇮🇳 India",TV9 Telugu
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="TV9Marathi.in" tvg-name="TV9 Marathi" tvg-logo="https://i.imgur.com/k7urrIv.jpeg" group-title="🇮🇳 India",TV9 Marathi
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marlygv8h/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="RepublicBharat.in" tvg-name="Republic Bharat Ⓨ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Republic_Bharat_logo.svg/500px-Republic_Bharat_logo.svg.png" group-title="🇮🇳 India",Republic Bharat Ⓨ
-https://www.youtube.com/@RepublicBharat/live
-#EXTINF:-1 tvg-id="NDTVProfit.com" tvg-name="NDTV Profit" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/18/NDTV_Profit.svg/1280px-NDTV_Profit.svg.png" group-title="🇮🇳 India",NDTV Profit
-https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
-#EXTINF:-1 tvg-id="AsianetNews.com" tvg-name="Asianet News Ⓨ" tvg-logo="https://i.imgur.com/ofntbBS.png" group-title="🇮🇳 India",Asianet News Ⓨ
-https://www.youtube.com/@asianetnews/live
-#EXTINF:-1 tvg-id="Kannada.AsianetNews.com" tvg-name="Asianet Suvarna News Ⓨ" tvg-logo="https://i.imgur.com/zRWl97N.jpeg" group-title="🇮🇳 India",Asianet Suvarna News Ⓨ
-https://www.youtube.com/@AsianetSuvarnaNews/live
-#EXTINF:-1 tvg-id="Telugu.AsianetNews.com" tvg-name="Asianet News Telugu Ⓨ" tvg-logo="https://i.imgur.com/9wJvDMn.jpeg" group-title="🇮🇳 India",Asianet News Telugu Ⓨ
-https://www.youtube.com/@AsianetNewsTelugu/live
-#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 India Ⓨ" tvg-logo="https://i.imgur.com/BR4BUAw.png" group-title="🇮🇳 India",News18 India Ⓨ
-https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-id="News18.com" tvg-name="CNN-News18" tvg-logo="https://i.imgur.com/K3M8MoK.png" group-title="🇮🇳 India",CNN-News18
-https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 UP Uttarakhand Ⓨ" tvg-logo="https://i.imgur.com/nKwoe8n.png" group-title="🇮🇳 India",News18 UP Uttarakhand Ⓨ
-https://www.youtube.com/@News18UPUttarakhand/live
-#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Kannada" tvg-logo="https://i.imgur.com/CQUGLoK.png" group-title="🇮🇳 India",News18 Kannada
-https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Telugu Ⓨ" tvg-logo="https://i.imgur.com/NsieorM.jpeg" group-title="🇮🇳 India",News18 Telugu Ⓨ
-https://www.youtube.com/@News18Telugu/live
-#EXTINF:-1 tvg-id="News18.com" tvg-name="News18 Marathi Ⓨ" tvg-logo="https://i.imgur.com/orxCvCa.png" group-title="🇮🇳 India",News18 Marathi Ⓨ
-https://www.youtube.com/@News18Marathi/live
-#EXTINF:-1 tvg-id="wionews.com" tvg-name="WION Ⓨ" tvg-logo="https://i.imgur.com/E8MCz6e.png" group-title="🇮🇳 India",WION Ⓨ
-https://www.youtube.com/@WION/live
-#EXTINF:-1 tvg-id="timesnownews.com" tvg-name="Mirror Now Ⓨ" tvg-logo="https://i.imgur.com/R4rxBNu.jpeg" group-title="🇮🇳 India",Mirror Now Ⓨ
-https://www.youtube.com/@mirrornow/live
-#EXTINF:-1 tvg-id="zeenews.india.com" tvg-name="ZEE News Ⓨ" tvg-logo="https://i.imgur.com/lmgtjqw.jpeg" group-title="🇮🇳 India",ZEE News Ⓨ
-https://www.youtube.com/@ZEENews/live
-#EXTINF:-1 tvg-id="news24online.com" tvg-name="News24 Ⓨ" tvg-logo="https://i.imgur.com/N5BbEek.jpeg" group-title="🇮🇳 India",News24 Ⓨ
-https://www.youtube.com/@News24thinkfirst/live
-#EXTINF:-1 tvg-id="gnttv.com" tvg-name="Good News Today Ⓨ" tvg-logo="https://i.imgur.com/vbSR4cA.png" group-title="🇮🇳 India",Good News Today Ⓨ
-https://www.youtube.com/@GoodNewsTodayOfficial/live
-#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://i.imgur.com/koFYddE.png" group-title="🇮🇳 India",India Today
-https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
-#EXTINF:-1 tvg-id="NDTV24x7.in" tvg-name="NDTV 24x7 Ⓨ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ndtv-24x7-in.png" group-title="🇮🇳 India",NDTV 24x7 Ⓨ
-https://www.youtube.com/channel/UCZFMm1mMw0F81Z37aaEzTUA/live
-#EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India Ⓨ" tvg-logo="https://i.imgur.com/45uptR8.png" group-title="🇮🇳 India",DD India Ⓨ
-https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live
-#EXTINF:-1 tvg-id="WION.in" tvg-name="WION Ⓨ" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="🇮🇳 India",WION Ⓨ
-https://www.youtube.com/channel/UC_gUM8rL-Lrg6O3adPW9K1g/live
 
 # ============ 🇺🇸 United States (32) ============
 #EXTINF:-1 tvg-id="RetroTVEast.us" tvg-name="Retro TV" tvg-logo="https://i.imgur.com/PNTYOgg.png" group-title="🇺🇸 United States",Retro TV
