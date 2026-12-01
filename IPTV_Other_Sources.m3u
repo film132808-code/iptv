@@ -2,7 +2,7 @@
 # Extra legal free channels from the Free-TV open-source project
 # (free-to-air streams published by broadcasters themselves)
 # Run refresh_extras.sh to update
-# TOTAL CHANNELS: 1499
+# TOTAL CHANNELS: 1496
 
 # ============ 🇮🇹 Italy (335) ============
 #EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" tvg-logo="https://i.imgur.com/CAx7yRm.png" group-title="🇮🇹 Italy",Rai 1
@@ -1354,86 +1354,6 @@ https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mongol TV Ⓨ" tvg-logo="" group-title="🇲🇳 Mongolia",Mongol TV Ⓨ
 https://www.youtube.com/c/MONGOLTVnow/live
 
-# ============ 🇬🇷 Greece (39) ============
-#EXTINF:-1 tvg-id="ERT1.gr" tvg-name="ERT 1 Ⓖ" tvg-logo="https://i.imgur.com/WWMe8IY.png" group-title="🇬🇷 Greece",ERT 1 Ⓖ
-https://ert-live.siliconweb.com/bpk-tv/ERT1/default/index.mpd
-#EXTINF:-1 tvg-id="ERT2.gr" tvg-name="ERT 2 Ⓖ" tvg-logo="https://i.imgur.com/pcusPFl.png" group-title="🇬🇷 Greece",ERT 2 Ⓖ
-https://ert-live.siliconweb.com/bpk-tv/ERT2/default/index.mpd
-#EXTINF:-1 tvg-id="ERT3.gr" tvg-name="ERT 3 Ⓖ" tvg-logo="https://i.imgur.com/KyhzDRm.png" group-title="🇬🇷 Greece",ERT 3 Ⓖ
-https://ert-live.siliconweb.com/bpk-tv/ERT3/default/index.mpd
-#EXTINF:-1 tvg-id="ERTNews.gr" tvg-name="ERT News" tvg-logo="https://i.imgur.com/saIGLvr.png" group-title="🇬🇷 Greece",ERT News
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.mpd
-#EXTINF:-1 tvg-id="ERTWorld.gr" tvg-name="ERT Cosmos" tvg-logo="https://i.imgur.com/KsMTWYw.png" group-title="🇬🇷 Greece",ERT Cosmos
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd
-#EXTINF:-1 tvg-id="ERTSports1.gr" tvg-name="ERT Sports 1" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="🇬🇷 Greece",ERT Sports 1
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/default/index.mpd
-#EXTINF:-1 tvg-id="ERTSports2.gr" tvg-name="ERT Sports 2" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="🇬🇷 Greece",ERT Sports 2
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.mpd
-#EXTINF:-1 tvg-id="ERTSports3.gr" tvg-name="ERT Sports 3" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="🇬🇷 Greece",ERT Sports 3
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.mpd
-#EXTINF:-1 tvg-id="ERTSports4.gr" tvg-name="ERT Sports 4" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="🇬🇷 Greece",ERT Sports 4
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.mpd
-#EXTINF:-1 tvg-id="ERTKids.gr" tvg-name="ERT Kids Ⓖ" tvg-logo="https://i.imgur.com/XkSR66q.png" group-title="🇬🇷 Greece",ERT Kids Ⓖ
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
-#EXTINF:-1 tvg-id="VouliTV.gr" tvg-name="Vouli TV" tvg-logo="https://i.imgur.com/1vqW7lc.png" group-title="🇬🇷 Greece",Vouli TV
-https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="MegaChannel.gr" tvg-name="Mega News" tvg-logo="https://i.imgur.com/Z3k7iA0.png" group-title="🇬🇷 Greece",Mega News
-https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
-#EXTINF:-1 tvg-id="StarChannel.gr" tvg-name="Star" tvg-logo="https://i.imgur.com/Hp0stVQ.png" group-title="🇬🇷 Greece",Star
-https://livestar.siliconweb.com/starvod/star4/star4.m3u8
-#EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="Skai TV" tvg-logo="https://i.imgur.com/TSg7B8X.png" group-title="🇬🇷 Greece",Skai TV
-http://skai-live.siliconweb.com/media/cambria4/index.m3u8
-#EXTINF:-1 tvg-id="OpenTV.gr" tvg-name="Open TV" tvg-logo="https://i.imgur.com/HzBmvPT.png" group-title="🇬🇷 Greece",Open TV
-https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
-#EXTINF:-1 tvg-id="MakTV.gr" tvg-name="MAK TV" tvg-logo="https://i.imgur.com/90iDHbQ.png" group-title="🇬🇷 Greece",MAK TV
-https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
-#EXTINF:-1 tvg-id="EuronewsGreek.fr" tvg-name="Euronews Greek" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Euronews_2016_logo.svg/500px-Euronews_2016_logo.svg.png" group-title="🇬🇷 Greece",Euronews Greek
-https://www.youtube.com/euronewsGreek/live
-#EXTINF:-1 tvg-id="Action24TV.gr" tvg-name="Action24" tvg-logo="https://i.imgur.com/Zi1YohT.png" group-title="🇬🇷 Greece",Action24
-https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
-#EXTINF:-1 tvg-id="BlueSky.gr" tvg-name="Blue Sky" tvg-logo="https://i.imgur.com/rzuQslM.png" group-title="🇬🇷 Greece",Blue Sky
-https://www.youtube.com/channel/UCBuEruzW_f-Qpj_sABmuYSg/live
-#EXTINF:-1 tvg-id="hightv.gr" tvg-name="High TV" tvg-logo="https://i.imgur.com/wHzCGry.png" group-title="🇬🇷 Greece",High TV
-https://live.streams.ovh/hightv/hightv/playlist.m3u8
-#EXTINF:-1 tvg-id="Mad.gr" tvg-name="Mad Ⓨ" tvg-logo="https://i.imgur.com/OTTxxGe.png" group-title="🇬🇷 Greece",Mad Ⓨ
-https://www.youtube.com/c/madtvgreece/live
-#EXTINF:-1 tvg-id="OneChannel.gr" tvg-name="One Channel" tvg-logo="https://i.imgur.com/GwKaHbM.png" group-title="🇬🇷 Greece",One Channel
-https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8
-#EXTINF:-1 tvg-id="4E.gr" tvg-name="4E" tvg-logo="https://i.imgur.com/Ed085oJ.png" group-title="🇬🇷 Greece",4E
-http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="DionTV.gr" tvg-name="DION" tvg-logo="https://i.imgur.com/13MverN.png" group-title="🇬🇷 Greece",DION
-https://www.youtube.com/@diontileorash/live
-#EXTINF:-1 tvg-id="egnatiatv.gr" tvg-name="Egnatia" tvg-logo="https://i.imgur.com/zuyYIca.png" group-title="🇬🇷 Greece",Egnatia
-https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u
-#EXTINF:-1 tvg-id="eurotv.gr" tvg-name="Euro" tvg-logo="https://i.imgur.com/mHCk05E.png" group-title="🇬🇷 Greece",Euro
-https://live20.bozztv.com/akamaissh101/ssh101/eurotvlive/playlist.m3u8
-#EXTINF:-1 tvg-id="pellatv.gr" tvg-name="Pella" tvg-logo="https://i.imgur.com/pwUkkGL.jpeg" group-title="🇬🇷 Greece",Pella
-https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
-#EXTINF:-1 tvg-id="pontostv.gr" tvg-name="Pontos" tvg-logo="https://i.imgur.com/sbTxP6o.png" group-title="🇬🇷 Greece",Pontos
-https://www.youtube.com/@PontosTV/live
-#EXTINF:-1 tvg-id="TV100.gr" tvg-name="TV 100" tvg-logo="https://i.imgur.com/9rtf8OR.png" group-title="🇬🇷 Greece",TV 100
-https://panel.gwebstream.eu:19360/tv100skg/tv100skg.m3u8
-#EXTINF:-1 tvg-id="besttv.gr" tvg-name="Best TV" tvg-logo="https://i.imgur.com/VA13E3w.png" group-title="🇬🇷 Greece",Best TV
-https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="hlektra.gr" tvg-name="Hlektra" tvg-logo="https://i.imgur.com/LbogUPS.png" group-title="🇬🇷 Greece",Hlektra
-https://live20.bozztv.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
-#EXTINF:-1 tvg-id="ioniantv.gr" tvg-name="Ionian Channel" tvg-logo="https://i.imgur.com/ADVYeQd.png" group-title="🇬🇷 Greece",Ionian Channel
-https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="lychnostv.gr" tvg-name="Lychnos" tvg-logo="hhttps://i.imgur.com/JYSlBfY.png" group-title="🇬🇷 Greece",Lychnos
-https://thor.mental-media.gr:19360/imp/imp.m3u8
-#EXTINF:-1 tvg-id="epsilon.gr" tvg-name="Epsilon" tvg-logo="https://i.imgur.com/vUQSDvZ.png" group-title="🇬🇷 Greece",Epsilon
-https://neon.streams.gr:8081/epsilontv/index.m3u8
-#EXTINF:-1 tvg-id="thessaliatv.gr" tvg-name="Thessalia" tvg-logo="https://i.imgur.com/KXz67LY.png" group-title="🇬🇷 Greece",Thessalia
-https://www.youtube.com/c/thessaliatv1/live
-#EXTINF:-1 tvg-id="trttv.gr" tvg-name="TRT" tvg-logo="https://i.imgur.com/g0jPOcC.png" group-title="🇬🇷 Greece",TRT
-https://av.hellasnet.tv/rst/trt/index.m3u8
-#EXTINF:-1 tvg-id="DeltaTV.gr" tvg-name="Delta Evros" tvg-logo="https://i.imgur.com/PDfSkRF.png" group-title="🇬🇷 Greece",Delta Evros
-http://81.171.10.42:1935/liveD/DStream.sdp/chunklist_w819085920.m3u8
-#EXTINF:-1 tvg-id="Kriti1Tv.gr" tvg-name="Kriti 1" tvg-logo="https://i.imgur.com/C1ucQeC.png" group-title="🇬🇷 Greece",Kriti 1
-https://livetv.streams.ovh:8081/kriti/index.m3u8
-#EXTINF:-1 tvg-id="NeaTV.gr" tvg-name="NEA" tvg-logo="https://i.imgur.com/nvNW8G7.png" group-title="🇬🇷 Greece",NEA
-https://live.neatv.gr:8888/hls/neatv_high/index.m3u8
-
 # ============ 🇪🇸 Spain (38) ============
 #EXTINF:-1 tvg-id="La2.es" tvg-name="La 2" tvg-logo="https://i.imgur.com/DmuTwDw.png" group-title="🇪🇸 Spain",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
@@ -1587,6 +1507,80 @@ https://www.youtube.com/channel/UCZFMm1mMw0F81Z37aaEzTUA/live
 https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live
 #EXTINF:-1 tvg-id="WION.in" tvg-name="WION Ⓨ" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="🇮🇳 India",WION Ⓨ
 https://www.youtube.com/channel/UC_gUM8rL-Lrg6O3adPW9K1g/live
+
+# ============ 🇬🇷 Greece (36) ============
+#EXTINF:-1 tvg-id="ERT1.gr" tvg-name="ERT 1 Ⓖ" tvg-logo="https://i.imgur.com/WWMe8IY.png" group-title="🇬🇷 Greece",ERT 1 Ⓖ
+https://ert-live.siliconweb.com/bpk-tv/ERT1/default/index.mpd
+#EXTINF:-1 tvg-id="ERT2.gr" tvg-name="ERT 2 Ⓖ" tvg-logo="https://i.imgur.com/pcusPFl.png" group-title="🇬🇷 Greece",ERT 2 Ⓖ
+https://ert-live.siliconweb.com/bpk-tv/ERT2/default/index.mpd
+#EXTINF:-1 tvg-id="ERT3.gr" tvg-name="ERT 3 Ⓖ" tvg-logo="https://i.imgur.com/KyhzDRm.png" group-title="🇬🇷 Greece",ERT 3 Ⓖ
+https://ert-live.siliconweb.com/bpk-tv/ERT3/default/index.mpd
+#EXTINF:-1 tvg-id="ERTNews.gr" tvg-name="ERT News" tvg-logo="https://i.imgur.com/saIGLvr.png" group-title="🇬🇷 Greece",ERT News
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.mpd
+#EXTINF:-1 tvg-id="ERTWorld.gr" tvg-name="ERT Cosmos" tvg-logo="https://i.imgur.com/KsMTWYw.png" group-title="🇬🇷 Greece",ERT Cosmos
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd
+#EXTINF:-1 tvg-id="ERTSports1.gr" tvg-name="ERT Sports 1" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="🇬🇷 Greece",ERT Sports 1
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/default/index.mpd
+#EXTINF:-1 tvg-id="ERTSports2.gr" tvg-name="ERT Sports 2" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="🇬🇷 Greece",ERT Sports 2
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.mpd
+#EXTINF:-1 tvg-id="ERTSports3.gr" tvg-name="ERT Sports 3" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="🇬🇷 Greece",ERT Sports 3
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.mpd
+#EXTINF:-1 tvg-id="ERTSports4.gr" tvg-name="ERT Sports 4" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="🇬🇷 Greece",ERT Sports 4
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.mpd
+#EXTINF:-1 tvg-id="VouliTV.gr" tvg-name="Vouli TV" tvg-logo="https://i.imgur.com/1vqW7lc.png" group-title="🇬🇷 Greece",Vouli TV
+https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="StarChannel.gr" tvg-name="Star" tvg-logo="https://i.imgur.com/Hp0stVQ.png" group-title="🇬🇷 Greece",Star
+https://livestar.siliconweb.com/starvod/star4/star4.m3u8
+#EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="Skai TV" tvg-logo="https://i.imgur.com/TSg7B8X.png" group-title="🇬🇷 Greece",Skai TV
+http://skai-live.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 tvg-id="MakTV.gr" tvg-name="MAK TV" tvg-logo="https://i.imgur.com/90iDHbQ.png" group-title="🇬🇷 Greece",MAK TV
+https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
+#EXTINF:-1 tvg-id="EuronewsGreek.fr" tvg-name="Euronews Greek" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Euronews_2016_logo.svg/500px-Euronews_2016_logo.svg.png" group-title="🇬🇷 Greece",Euronews Greek
+https://www.youtube.com/euronewsGreek/live
+#EXTINF:-1 tvg-id="Action24TV.gr" tvg-name="Action24" tvg-logo="https://i.imgur.com/Zi1YohT.png" group-title="🇬🇷 Greece",Action24
+https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="BlueSky.gr" tvg-name="Blue Sky" tvg-logo="https://i.imgur.com/rzuQslM.png" group-title="🇬🇷 Greece",Blue Sky
+https://www.youtube.com/channel/UCBuEruzW_f-Qpj_sABmuYSg/live
+#EXTINF:-1 tvg-id="hightv.gr" tvg-name="High TV" tvg-logo="https://i.imgur.com/wHzCGry.png" group-title="🇬🇷 Greece",High TV
+https://live.streams.ovh/hightv/hightv/playlist.m3u8
+#EXTINF:-1 tvg-id="Mad.gr" tvg-name="Mad Ⓨ" tvg-logo="https://i.imgur.com/OTTxxGe.png" group-title="🇬🇷 Greece",Mad Ⓨ
+https://www.youtube.com/c/madtvgreece/live
+#EXTINF:-1 tvg-id="OneChannel.gr" tvg-name="One Channel" tvg-logo="https://i.imgur.com/GwKaHbM.png" group-title="🇬🇷 Greece",One Channel
+https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8
+#EXTINF:-1 tvg-id="4E.gr" tvg-name="4E" tvg-logo="https://i.imgur.com/Ed085oJ.png" group-title="🇬🇷 Greece",4E
+http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="DionTV.gr" tvg-name="DION" tvg-logo="https://i.imgur.com/13MverN.png" group-title="🇬🇷 Greece",DION
+https://www.youtube.com/@diontileorash/live
+#EXTINF:-1 tvg-id="egnatiatv.gr" tvg-name="Egnatia" tvg-logo="https://i.imgur.com/zuyYIca.png" group-title="🇬🇷 Greece",Egnatia
+https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u
+#EXTINF:-1 tvg-id="eurotv.gr" tvg-name="Euro" tvg-logo="https://i.imgur.com/mHCk05E.png" group-title="🇬🇷 Greece",Euro
+https://live20.bozztv.com/akamaissh101/ssh101/eurotvlive/playlist.m3u8
+#EXTINF:-1 tvg-id="pellatv.gr" tvg-name="Pella" tvg-logo="https://i.imgur.com/pwUkkGL.jpeg" group-title="🇬🇷 Greece",Pella
+https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
+#EXTINF:-1 tvg-id="pontostv.gr" tvg-name="Pontos" tvg-logo="https://i.imgur.com/sbTxP6o.png" group-title="🇬🇷 Greece",Pontos
+https://www.youtube.com/@PontosTV/live
+#EXTINF:-1 tvg-id="TV100.gr" tvg-name="TV 100" tvg-logo="https://i.imgur.com/9rtf8OR.png" group-title="🇬🇷 Greece",TV 100
+https://panel.gwebstream.eu:19360/tv100skg/tv100skg.m3u8
+#EXTINF:-1 tvg-id="besttv.gr" tvg-name="Best TV" tvg-logo="https://i.imgur.com/VA13E3w.png" group-title="🇬🇷 Greece",Best TV
+https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="hlektra.gr" tvg-name="Hlektra" tvg-logo="https://i.imgur.com/LbogUPS.png" group-title="🇬🇷 Greece",Hlektra
+https://live20.bozztv.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
+#EXTINF:-1 tvg-id="ioniantv.gr" tvg-name="Ionian Channel" tvg-logo="https://i.imgur.com/ADVYeQd.png" group-title="🇬🇷 Greece",Ionian Channel
+https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="lychnostv.gr" tvg-name="Lychnos" tvg-logo="hhttps://i.imgur.com/JYSlBfY.png" group-title="🇬🇷 Greece",Lychnos
+https://thor.mental-media.gr:19360/imp/imp.m3u8
+#EXTINF:-1 tvg-id="thessaliatv.gr" tvg-name="Thessalia" tvg-logo="https://i.imgur.com/KXz67LY.png" group-title="🇬🇷 Greece",Thessalia
+https://www.youtube.com/c/thessaliatv1/live
+#EXTINF:-1 tvg-id="trttv.gr" tvg-name="TRT" tvg-logo="https://i.imgur.com/g0jPOcC.png" group-title="🇬🇷 Greece",TRT
+https://av.hellasnet.tv/rst/trt/index.m3u8
+#EXTINF:-1 tvg-id="arttv.gr" tvg-name="ART TV" tvg-logo="https://i.imgur.com/LyCqQvx.png" group-title="🇬🇷 Greece",ART TV
+https://rtmp.win:3696/live/arttvgrlive.m3u8
+#EXTINF:-1 tvg-id="DeltaTV.gr" tvg-name="Delta Evros" tvg-logo="https://i.imgur.com/PDfSkRF.png" group-title="🇬🇷 Greece",Delta Evros
+http://81.171.10.42:1935/liveD/DStream.sdp/chunklist_w819085920.m3u8
+#EXTINF:-1 tvg-id="Kriti1Tv.gr" tvg-name="Kriti 1" tvg-logo="https://i.imgur.com/C1ucQeC.png" group-title="🇬🇷 Greece",Kriti 1
+https://livetv.streams.ovh:8081/kriti/index.m3u8
+#EXTINF:-1 tvg-id="NeaTV.gr" tvg-name="NEA" tvg-logo="https://i.imgur.com/nvNW8G7.png" group-title="🇬🇷 Greece",NEA
+https://live.neatv.gr:8888/hls/neatv_high/index.m3u8
 
 # ============ 🇫🇷 France (35) ============
 #EXTINF:-1 tvg-id="LCP.fr" tvg-name="LCP" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/6a/Logo_LCP-AN_-_Public_S%C3%A9nat_%282019%29.svg/60px-Logo_LCP-AN_-_Public_S%C3%A9nat_%282019%29.svg.png" group-title="🇫🇷 France",LCP
@@ -2204,6 +2198,42 @@ https://cd198.anystream.uk:9092/iqapp/s4ne/playlist.m3u8
 #EXTINF:-1 tvg-id="SomalilandNationalTV.so" tvg-name="Somaliland National TV Ⓨ" tvg-logo="https://i.imgur.com/FIuQNWN.png" group-title="🇸🇴 Somalia",Somaliland National TV Ⓨ
 https://www.youtube.com/c/SLNTVLIVESTREAM/live
 
+# ============ 🇵🇱 Poland (17) ============
+#EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Belsat_%282022%29.svg/960px-Belsat_%282022%29.svg.png" group-title="🇵🇱 Poland",Belsat
+https://iptv.prosto.tv/ch171/index.m3u8
+#EXTINF:-1 tvg-id="4FunTV.pl" tvg-name="4 Fun TV Ⓢ" tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="🇵🇱 Poland",4 Fun TV Ⓢ
+https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
+#EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl" tvg-name="Crime + Investigation Polsat (576i) Ⓢ" tvg-logo="https://i.imgur.com/kSZCvah.png" group-title="🇵🇱 Poland",Crime + Investigation Polsat (576i) Ⓢ
+http://92.114.85.87:8015/play/a00d/index.m3u8
+#EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-name="Disco Polo Music (1080p)" tvg-logo="https://i.imgur.com/ZZbuTv7.png" group-title="🇵🇱 Poland",Disco Polo Music (1080p)
+http://185.227.34.179:8080/disco-polo-music/index.m3u8
+#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="🇵🇱 Poland",Monster Jam (720p)
+https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.pl" tvg-name="Nickelodeon (Poland) (576i) Ⓢ" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="🇵🇱 Poland",Nickelodeon (Poland) (576i) Ⓢ
+http://92.114.85.87:8013/play/a005/index.m3u8
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam (576p) Ⓢ" tvg-logo="https://i.imgur.com/GjppUlg.png" group-title="🇵🇱 Poland",Polsat JimJam (576p) Ⓢ
+http://185.227.34.179:8080/jimjam/index.m3u8
+#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League (720p)" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="🇵🇱 Poland",Strongman Champions League (720p)
+https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TNAWrestlingChannel.pl" tvg-name="TNA Wrestling Channel (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-title="🇵🇱 Poland",TNA Wrestling Channel (720p)
+https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
+#EXTINF:-1 tvg-id="TVPABC.pl" tvg-name="TVP ABC (576i) Ⓢ" tvg-logo="https://i.imgur.com/wP2mpfM.png" group-title="🇵🇱 Poland",TVP ABC (576i) Ⓢ
+http://92.114.85.87:8002/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="TVPHistoria.pl" tvg-name="TVP Historia (576i) Ⓢ" tvg-logo="https://i.imgur.com/Bc4QZiy.png" group-title="🇵🇱 Poland",TVP Historia (576i) Ⓢ
+http://92.114.85.87:8002/play/a00d/index.m3u8
+#EXTINF:-1 tvg-id="TVPKultura.pl" tvg-name="TVP Kultura (1080p)" tvg-logo="https://i.imgur.com/JU858Es.png" group-title="🇵🇱 Poland",TVP Kultura (1080p)
+http://92.114.85.87:8006/play/a007/index.m3u8
+#EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP Polonia Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" group-title="🇵🇱 Poland",TVP Polonia Ⓢ
+https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPSeriale.pl" tvg-name="TVP Seriale (1080p)" tvg-logo="https://i.imgur.com/MuRtvXk.png" group-title="🇵🇱 Poland",TVP Seriale (1080p)
+http://92.114.85.87:8019/play/a00a/index.m3u8
+#EXTINF:-1 tvg-id="wedotvAuta.pl" tvg-name="wedotv Auta (480p) Ⓢ" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/0ba18c3b-b319-4ea9-bdad-dfba2c348ce3-width200-quality90.jpeg" group-title="🇵🇱 Poland",wedotv Auta (480p) Ⓢ
+https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8
+#EXTINF:-1 tvg-id="Wydarzenia24.pl" tvg-name="Wydarzenia 24 (576i) Ⓢ" tvg-logo="https://i.imgur.com/uYpUnHP.png" group-title="🇵🇱 Poland",Wydarzenia 24 (576i) Ⓢ
+http://92.114.85.87:8016/play/a007/index.m3u8
+#EXTINF:-1 tvg-id="ZoomTV.pl" tvg-name="Zoom TV (576i) Ⓢ" tvg-logo="https://i.imgur.com/UtZM4zm.png" group-title="🇵🇱 Poland",Zoom TV (576i) Ⓢ
+http://92.114.85.87:8001/play/a00y/index.m3u8
+
 # ============ 🇮🇪 Ireland (16) ============
 #EXTINF:-1 tvg-id="todayfm.com" tvg-name="Today FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/Today_FM_Logo_2017.jpg" group-title="🇮🇪 Ireland",Today FM
 https://live-bauerie.sharp-stream.com/TDAAC
@@ -2237,40 +2267,6 @@ https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_three/index.m3u8
 https://live-virginmedia.simplestreamcdn.com/s3/rewrite/virgin_four/index.m3u8
 #EXTINF:-1 tvg-id="RTENews.ie" tvg-name="RTE News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/78/Updated_RT%C3%89_News_and_Current_Affairs_Logo.png" group-title="🇮🇪 Ireland",RTE News
 https://live.rte.ie/live/a/channel3/channel3.isml/channel3.m3u8
-
-# ============ 🇵🇱 Poland (16) ============
-#EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Belsat_%282022%29.svg/960px-Belsat_%282022%29.svg.png" group-title="🇵🇱 Poland",Belsat
-https://iptv.prosto.tv/ch171/index.m3u8
-#EXTINF:-1 tvg-id="4FunTV.pl" tvg-name="4 Fun TV Ⓢ" tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="🇵🇱 Poland",4 Fun TV Ⓢ
-https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
-#EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl" tvg-name="Crime + Investigation Polsat (576i) Ⓢ" tvg-logo="https://i.imgur.com/kSZCvah.png" group-title="🇵🇱 Poland",Crime + Investigation Polsat (576i) Ⓢ
-http://92.114.85.87:8015/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-name="Disco Polo Music (1080p)" tvg-logo="https://i.imgur.com/ZZbuTv7.png" group-title="🇵🇱 Poland",Disco Polo Music (1080p)
-http://185.227.34.179:8080/disco-polo-music/index.m3u8
-#EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="🇵🇱 Poland",Monster Jam (720p)
-https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.pl" tvg-name="Nickelodeon (Poland) (576i) Ⓢ" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="🇵🇱 Poland",Nickelodeon (Poland) (576i) Ⓢ
-http://92.114.85.87:8013/play/a005/index.m3u8
-#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam (576p) Ⓢ" tvg-logo="https://i.imgur.com/GjppUlg.png" group-title="🇵🇱 Poland",Polsat JimJam (576p) Ⓢ
-http://185.227.34.179:8080/jimjam/index.m3u8
-#EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League (720p)" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png" group-title="🇵🇱 Poland",Strongman Champions League (720p)
-https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TNAWrestlingChannel.pl" tvg-name="TNA Wrestling Channel (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png" group-title="🇵🇱 Poland",TNA Wrestling Channel (720p)
-https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
-#EXTINF:-1 tvg-id="TVPABC.pl" tvg-name="TVP ABC (576i) Ⓢ" tvg-logo="https://i.imgur.com/wP2mpfM.png" group-title="🇵🇱 Poland",TVP ABC (576i) Ⓢ
-http://92.114.85.87:8002/play/a00b/index.m3u8
-#EXTINF:-1 tvg-id="TVPHistoria.pl" tvg-name="TVP Historia (576i) Ⓢ" tvg-logo="https://i.imgur.com/Bc4QZiy.png" group-title="🇵🇱 Poland",TVP Historia (576i) Ⓢ
-http://92.114.85.87:8002/play/a00d/index.m3u8
-#EXTINF:-1 tvg-id="TVPKultura.pl" tvg-name="TVP Kultura (1080p)" tvg-logo="https://i.imgur.com/JU858Es.png" group-title="🇵🇱 Poland",TVP Kultura (1080p)
-http://92.114.85.87:8006/play/a007/index.m3u8
-#EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP Polonia Ⓢ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" group-title="🇵🇱 Poland",TVP Polonia Ⓢ
-https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPSeriale.pl" tvg-name="TVP Seriale (1080p)" tvg-logo="https://i.imgur.com/MuRtvXk.png" group-title="🇵🇱 Poland",TVP Seriale (1080p)
-http://92.114.85.87:8019/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="Wydarzenia24.pl" tvg-name="Wydarzenia 24 (576i) Ⓢ" tvg-logo="https://i.imgur.com/uYpUnHP.png" group-title="🇵🇱 Poland",Wydarzenia 24 (576i) Ⓢ
-http://92.114.85.87:8016/play/a007/index.m3u8
-#EXTINF:-1 tvg-id="ZoomTV.pl" tvg-name="Zoom TV (576i) Ⓢ" tvg-logo="https://i.imgur.com/UtZM4zm.png" group-title="🇵🇱 Poland",Zoom TV (576i) Ⓢ
-http://92.114.85.87:8001/play/a00y/index.m3u8
 
 # ============ 🇨🇱 Chile (15) ============
 #EXTINF:-1 tvg-id="UCVTV.cl" tvg-name="UCV Televisión" tvg-logo="https://i.imgur.com/2VL4Pts.png" group-title="🇨🇱 Chile",UCV Televisión
@@ -3102,12 +3098,6 @@ https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u
 #EXTINF:-1 tvg-id="IDJTV.rs" tvg-name="IDJ TV" tvg-logo="https://i.imgur.com/btvyrzr.png" group-title="🇷🇸 Serbia",IDJ TV
 https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd&player=m3u8
 
-# ============ 🇧🇬 Bulgaria (2) ============
-#EXTINF:-1 tvg-id="EuroNewsBulgaria.bg" tvg-name="Euronews Bulgaria Ⓨ" tvg-logo="https://i.imgur.com/RrQVoOg.png" group-title="🇧🇬 Bulgaria",Euronews Bulgaria Ⓨ
-https://www.youtube.com/channel/UCU1i6qBMjY9El6q5L2OK8hA/live
-#EXTINF:-1 tvg-id="TV1.bg" tvg-name="TV1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/64/Tv1-new.png" group-title="🇧🇬 Bulgaria",TV1
-https://tv1.cloudcdn.bg/temp/livestream.m3u8
-
 # ============ 🇫🇴 Faroe Islands (2) ============
 #EXTINF:-1 tvg-id="KVFSjonvarp.fo" tvg-name="KVF Sjónvarp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Kringvarp_F%C3%B8roya_2018.svg/500px-Kringvarp_F%C3%B8roya_2018.svg.png" group-title="🇫🇴 Faroe Islands",KVF Sjónvarp
 https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8
@@ -3153,6 +3143,10 @@ https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 # ============ 🇦🇩 Andorra (1) ============
 #EXTINF:-1 tvg-id="AndorraTV.ad" tvg-name="Andorra TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png" group-title="🇦🇩 Andorra",Andorra TV
 https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
+
+# ============ 🇧🇬 Bulgaria (1) ============
+#EXTINF:-1 tvg-id="EuroNewsBulgaria.bg" tvg-name="Euronews Bulgaria Ⓨ" tvg-logo="https://i.imgur.com/RrQVoOg.png" group-title="🇧🇬 Bulgaria",Euronews Bulgaria Ⓨ
+https://www.youtube.com/channel/UCU1i6qBMjY9El6q5L2OK8hA/live
 
 # ============ 🇨🇬 Congo (1) ============
 #EXTINF:-1 tvg-id="Africanews.cg" tvg-name="Africanews Ⓨ" tvg-logo="https://i.imgur.com/xocvePC.png" group-title="🇨🇬 Congo",Africanews Ⓨ

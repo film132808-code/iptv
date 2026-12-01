@@ -1,7 +1,7 @@
 #EXTM3U
 # Channels from the full iptv-org index that the country playlists missed
 # Includes additional Pluto / Samsung TV Plus / Roku / Xumo / Plex / Tubi streams
-# TOTAL CHANNELS: 1988
+# TOTAL CHANNELS: 1993
 
 # ============ 🇩🇴 Dominican Rep. (244) ============
 #EXTINF:-1 tvg-id="A7TV.do@HD" tvg-name="A7 TV (720p) [Not 24/7]" tvg-logo="https://a7tvjarabacoa.netlify.app/IMG_1968.PNG" group-title="🇩🇴 Dominican Rep.",A7 TV (720p) [Not 24/7]
@@ -493,7 +493,7 @@ https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ZonavisionTV.do@SD" tvg-name="Zonavision TV (720p) [Not 24/7]" tvg-logo="https://imgur.com/B3PrrMH.png" group-title="🇩🇴 Dominican Rep.",Zonavision TV (720p) [Not 24/7]
 https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8
 
-# ============ 🇺🇸 United States (176) ============
+# ============ 🇺🇸 United States (175) ============
 #EXTINF:-1 tvg-id="3ABNInternational.us@SD" tvg-name="3ABN International (720p)" tvg-logo="https://i.imgur.com/IecOZHR.png" group-title="🇺🇸 United States",3ABN International (720p)
 https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="6WiseTv.us@SD" tvg-name="6 Wise Tv (720p)" tvg-logo="" group-title="🇺🇸 United States",6 Wise Tv (720p)
@@ -556,8 +556,6 @@ https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8
 #EXTINF:-1 tvg-id="Daria.us@LatAm" tvg-name="Daria" tvg-logo="https://images.pluto.tv/channels/62d0895ebe7a970008785244/colorLogoPNG.png" group-title="🇺🇸 United States",Daria
 https://jmp2.uk/plu-62d0895ebe7a970008785244.m3u8
-#EXTINF:-1 tvg-id="DHE.us@SD" tvg-name="DHE (1080p)" tvg-logo="https://i.imgur.com/nsttoEa.png" group-title="🇺🇸 United States",DHE (1080p)
-http://15.204.246.24:8080/DHEHD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD" tvg-name="Discovery Channel Middle East & Africa (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="🇺🇸 United States",Discovery Channel Middle East & Africa (720p)
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-name="Discovery Kids Latin America (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="🇺🇸 United States",Discovery Kids Latin America (1080p)
@@ -2085,7 +2083,7 @@ http://stream.mcquack.net/380/index.m3u8
 #EXTINF:-1 tvg-id="Zoom.il@SD" tvg-name="Zoom (Israel) (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/he/thumb/f/fb/%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_2022.svg/1920px-%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_2022.svg.png" group-title="🇮🇱 Israel",Zoom (Israel) (576p)
 http://stream.mcquack.net/377/index.m3u8
 
-# ============ 🇸🇻 El Salvador (37) ============
+# ============ 🇸🇻 El Salvador (38) ============
 #EXTINF:-1 tvg-id="AgapeTV.sv@SD" tvg-name="Agape TV (720p)" tvg-logo="https://i.imgur.com/DsGmrnc.png" group-title="🇸🇻 El Salvador",Agape TV (720p)
 https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ArboldeVidaTV.sv@SD" tvg-name="Arbol de Vida TV (240p) [Not 24/7]" tvg-logo="https://i.imgur.com/4sGDc4X.jpg" group-title="🇸🇻 El Salvador",Arbol de Vida TV (240p) [Not 24/7]
@@ -2144,6 +2142,8 @@ https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
 http://45.167.2.101:8000/play/a0qx/index.m3u8
 #EXTINF:-1 tvg-id="TigoSports.sv@SD" tvg-name="Tigo Sports (El Salvador) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="🇸🇻 El Salvador",Tigo Sports (El Salvador) (1080p)
 http://45.167.2.101:8000/play/a0pp/index.m3u8
+#EXTINF:-1 tvg-id="TLPlus.sv@HD" tvg-name="TL+ (1080p)" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" group-title="🇸🇻 El Salvador",TL+ (1080p)
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="TribunaTV.sv@SD" tvg-name="Tribuna TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/C5vHpd0.png" group-title="🇸🇻 El Salvador",Tribuna TV (720p) [Not 24/7]
 https://cloudflare.streamgato.us:3300/live/tribunatvlive.m3u8
 #EXTINF:-1 tvg-id="TVCRET.sv@SD" tvg-name="TV CRET (1080p)" tvg-logo="https://i.imgur.com/ChonoKb.png" group-title="🇸🇻 El Salvador",TV CRET (1080p)
@@ -2415,7 +2415,7 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m
 #EXTINF:-1 tvg-id="WXWZLD231.pr@HD" tvg-name="WXWZ-LD 23.1 (720p)" tvg-logo="https://i.imgur.com/rjmGc9p.png" group-title="🇵🇷 Puerto Rico",WXWZ-LD 23.1 (720p)
 https://5bf8041cb3fed.streamlock.net/mastvpr/mastvpr/playlist.m3u8
 
-# ============ 🇺🇬 Uganda (25) ============
+# ============ 🇺🇬 Uganda (26) ============
 #EXTINF:-1 tvg-id="3ABNTVUganda.ug@SD" tvg-name="3ABN TV Uganda (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/mml9lI2.png" group-title="🇺🇬 Uganda",3ABN TV Uganda (720p) [Not 24/7]
 https://3abn.bozztv.com/3abn/3abn_uganda_live/index.m3u8
 #EXTINF:-1 tvg-id="ACWUGTV.ug@SD" tvg-name="ACW UG TV (480p)" tvg-logo="https://i.imgur.com/8pzEmcJ.jpeg" group-title="🇺🇬 Uganda",ACW UG TV (480p)
@@ -2446,6 +2446,8 @@ https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc3
 https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
 #EXTINF:-1 tvg-id="GuguddeTV.ug@SD" tvg-name="Gugudde TV (480p)" tvg-logo="https://i.imgur.com/XEakc6Q.png" group-title="🇺🇬 Uganda",Gugudde TV (480p)
 https://jk3lzqq4lw79-hls-live.5centscdn.com/gugudde/c9a1fdac6e082dd89e7173244f34d7b3.sdp/chunks.m3u8
+#EXTINF:-1 tvg-id="KBSTV.ug@SD" tvg-name="KBS TV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/yOBbuCg.png" group-title="🇺🇬 Uganda",KBS TV (1080p) [Geo-blocked]
+https://kbstv.co.ug/live/abr/master.m3u8
 #EXTINF:-1 tvg-id="KRCTV.ug@SD" tvg-name="KRC TV" tvg-logo="https://i.imgur.com/8c9Uqks.jpeg" group-title="🇺🇬 Uganda",KRC TV
 https://channels.ad-ug.com/live/ch03/index.m3u8
 #EXTINF:-1 tvg-id="KSTVUganda.ug@SD" tvg-name="KSTV Uganda" tvg-logo="https://i.imgur.com/MMPzPSl.png" group-title="🇺🇬 Uganda",KSTV Uganda
@@ -2987,7 +2989,7 @@ https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(TV_Shenja)/index.
 #EXTINF:-1 tvg-id="TV21.mk@SD" tvg-name="TV21 [Geo-blocked]" tvg-logo="https://i.imgur.com/IC1f4h3.png" group-title="🇲🇰 North Macedonia",TV21 [Geo-blocked]
 https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(TV21)/index.m3u8
 
-# ============ 🇪🇪 Estonia (15) ============
+# ============ 🇪🇪 Estonia (16) ============
 #EXTINF:-1 tvg-id="BestofDanceTV.ee@SD" tvg-name="Best of Dance TV (1080p)" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png" group-title="🇪🇪 Estonia",Best of Dance TV (1080p)
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="DanceTVAlgorhythm.ee@SD" tvg-name="DanceTV Algorhythm (1080p)" tvg-logo="" group-title="🇪🇪 Estonia",DanceTV Algorhythm (1080p)
@@ -3010,6 +3012,8 @@ https://sb.err.ee/live/etv2.m3u8
 https://sb.err.ee/live/etvpluss.m3u8
 #EXTINF:-1 tvg-id="LifeTV.ee@SD" tvg-name="Life TV (Estonia) (432p) [Not 24/7]" tvg-logo="https://i.imgur.com/JhrTB82.png" group-title="🇪🇪 Estonia",Life TV (Estonia) (432p) [Not 24/7]
 http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
+#EXTINF:-1 tvg-id="VantageBase.ee@SD" tvg-name="Vantage Base (720p)" tvg-logo="https://vantagetv.eu/vantage_base.png" group-title="🇪🇪 Estonia",Vantage Base (720p)
+https://hls.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageClassic.ee@HD" tvg-name="Vantage Classic (720p)" tvg-logo="https://vantagetv.ee/vantage_classic.png" group-title="🇪🇪 Estonia",Vantage Classic (720p)
 https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee@HD" tvg-name="Vantage Dance (720p)" tvg-logo="https://vantagetv.ee/vantage_dance.png" group-title="🇪🇪 Estonia",Vantage Dance (720p)
@@ -3177,7 +3181,7 @@ https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="CityChannel.cy@SD" tvg-name="City Channel (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/oo2fxta.png" group-title="🇨🇾 Cyprus",City Channel (720p) [Not 24/7]
 https://dev.aftermind.xyz/edge-hls/unitrust/citychannel/index.m3u8?token=8TXWzhY3h6jrzqEqx
 #EXTINF:-1 tvg-id="ERTCosmosCyprus.cy@HD" tvg-name="ERT Cosmos Cyprus (1080p)" tvg-logo="https://www.ert.gr/wp-content/uploads/2026/05/ert-cosmos-cyprus.svg" group-title="🇨🇾 Cyprus",ERT Cosmos Cyprus (1080p)
-https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd
 #EXTINF:-1 tvg-id="MiddleEastTV.cy@SD" tvg-name="Middle East TV (1080p)" tvg-logo="https://i.imgur.com/oKU5KeW.png" group-title="🇨🇾 Cyprus",Middle East TV (1080p)
 https://content.uplynk.com/channel/9d35b73c264946d5945db6cdff26336e.m3u8
 #EXTINF:-1 tvg-id="OmegaChannel.cy@SD" tvg-name="Omega Channel (576i)" tvg-logo="https://i.ibb.co/QrSzNn6/31087.png" group-title="🇨🇾 Cyprus",Omega Channel (576i)
@@ -3669,6 +3673,20 @@ http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="TV4.dz@SD" tvg-name="TV4 (Algeria) (720p)" tvg-logo="https://i.imgur.com/BZvdjBN.png" group-title="🇩🇿 Algeria",TV4 (Algeria) (720p)
 http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0
 
+# ============ 🇬🇳 Guinea (6) ============
+#EXTINF:-1 tvg-id="AfrikInfoTV.gn@SD" tvg-name="Afrik Info TV" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="🇬🇳 Guinea",Afrik Info TV
+https://kali.vdopanel.com:3119/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="ATV.gn@SD" tvg-name="ATV (Guinea) (400p) [Not 24/7]" tvg-logo="https://i.imgur.com/YkJPCfR.jpeg" group-title="🇬🇳 Guinea",ATV (Guinea) (400p) [Not 24/7]
+https://guineetvdirect.online:3320/live/atvguineelive.m3u8
+#EXTINF:-1 tvg-id="EspaceTV.gn@SD" tvg-name="Espace TV (1080p)" tvg-logo="https://i.imgur.com/R5tbzFI.png" group-title="🇬🇳 Guinea",Espace TV (1080p)
+https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
+#EXTINF:-1 tvg-id="EvasionTV.gn@SD" tvg-name="Evasion TV" tvg-logo="https://i.imgur.com/TTWl2Iy.png" group-title="🇬🇳 Guinea",Evasion TV
+https://kali.vdopanel.com:3788/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="KabackTV.gn@SD" tvg-name="Kaback TV (1080p)" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="🇬🇳 Guinea",Kaback TV (1080p)
+https://broadlio.com/hls/tv/kaback-tv.m3u8
+#EXTINF:-1 tvg-id="KalacTV.gn@SD" tvg-name="Kalac TV (1080p)" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="🇬🇳 Guinea",Kalac TV (1080p)
+https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
+
 # ============ 🇲🇶 Other / International (6) ============
 #EXTINF:-1 tvg-id="FUSIONTV.mq@SD" tvg-name="FUSION TV (1080p)" tvg-logo="https://i.imgur.com/WMrYEgH.png" group-title="🇲🇶 Other / International",FUSION TV (1080p)
 https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
@@ -3775,18 +3793,6 @@ https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
 #EXTINF:-1 tvg-id="TVBozsikeHamburgHD.de@HD" tvg-name="TV Bozsike Hamburg HD (1080p)" tvg-logo="https://radiobozsike.com/img/icons/android-chrome-512x512.png" group-title="🇩🇪 Germany",TV Bozsike Hamburg HD (1080p)
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
 
-# ============ 🇬🇳 Guinea (5) ============
-#EXTINF:-1 tvg-id="AfrikInfoTV.gn@SD" tvg-name="Afrik Info TV" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="🇬🇳 Guinea",Afrik Info TV
-https://kali.vdopanel.com:3119/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="ATV.gn@SD" tvg-name="ATV (Guinea) (400p) [Not 24/7]" tvg-logo="https://i.imgur.com/YkJPCfR.jpeg" group-title="🇬🇳 Guinea",ATV (Guinea) (400p) [Not 24/7]
-https://guineetvdirect.online:3320/live/atvguineelive.m3u8
-#EXTINF:-1 tvg-id="EspaceTV.gn@SD" tvg-name="Espace TV (1080p)" tvg-logo="https://i.imgur.com/R5tbzFI.png" group-title="🇬🇳 Guinea",Espace TV (1080p)
-https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
-#EXTINF:-1 tvg-id="EvasionTV.gn@SD" tvg-name="Evasion TV" tvg-logo="https://i.imgur.com/TTWl2Iy.png" group-title="🇬🇳 Guinea",Evasion TV
-https://kali.vdopanel.com:3788/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="KalacTV.gn@SD" tvg-name="Kalac TV (1080p)" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="🇬🇳 Guinea",Kalac TV (1080p)
-https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
-
 # ============ 🇬🇵 Other / International (5) ============
 #EXTINF:-1 tvg-id="ETV.gp@SD" tvg-name="ETV (Guadeloupe) (1080p)" tvg-logo="https://i.imgur.com/m5E2VP0.png" group-title="🇬🇵 Other / International",ETV (Guadeloupe) (1080p)
 https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
@@ -3863,11 +3869,21 @@ https://zns-edge1.streamcomedia.cloud/abr_parliamentarychannel/abr-parliament_st
 #EXTINF:-1 tvg-id="ZNSTV.bs@SD" tvg-name="ZNS-TV (1080p)" tvg-logo="https://i.imgur.com/h6nC8fe.png" group-title="🇧🇸 Bahamas",ZNS-TV (1080p)
 https://zns-edge1.streamcomedia.cloud/znstv13/zns1080p_stream/playlist.m3u8
 
+# ============ 🇨🇭 Switzerland (4) ============
+#EXTINF:-1 tvg-id="SKITV.ch@SD" tvg-name="SKI TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/S6qgwLG.png" group-title="🇨🇭 Switzerland",SKI TV (1080p) [Not 24/7]
+https://d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8
+#EXTINF:-1 tvg-id="wedotvAmor.ch@INT" tvg-name="wedotv Amor (1080p)" tvg-logo="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png" group-title="🇨🇭 Switzerland",wedotv Amor (1080p)
+https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvBigStories.ch@INT" tvg-name="wedotv Big Stories (1080p)" tvg-logo="https://i.imgur.com/6uB2U0y.png" group-title="🇨🇭 Switzerland",wedotv Big Stories (1080p)
+https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
+#EXTINF:-1 tvg-id="wedotvCars.ch@INT" tvg-name="wedotv Cars (720p)" tvg-logo="https://i.imgur.com/tzLxfjw.png" group-title="🇨🇭 Switzerland",wedotv Cars (720p)
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
+
 # ============ 🇨🇺 Cuba (4) ============
 #EXTINF:-1 tvg-id="CanalCaribe.cu@SD" tvg-name="Canal Caribe (720p)" tvg-logo="https://i.imgur.com/CV5Rz35.png" group-title="🇨🇺 Cuba",Canal Caribe (720p)
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Cubavision.cu@SD" tvg-name="Cubavision (1080p)" tvg-logo="https://i.imgur.com/ki9ipMU.png" group-title="🇨🇺 Cuba",Cubavision (1080p)
-http://103.165.207.108:8000/play/a01q/index.m3u8
+#EXTINF:-1 tvg-id="Cubavision.cu@SD" tvg-name="Cubavision (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/ki9ipMU.png" group-title="🇨🇺 Cuba",Cubavision (720p) [Not 24/7]
+https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="CubavisionInternacional.cu@SD" tvg-name="Cubavision Internacional (1080p)" tvg-logo="https://i.imgur.com/0ZHm9f6.png" group-title="🇨🇺 Cuba",Cubavision Internacional (1080p)
 http://90.183.52.46:4000/play/a04a/index.m3u8
 #EXTINF:-1 tvg-id="PrensaLatinaTV.cu@SD" tvg-name="Prensa Latina TV (1080p)" tvg-logo="https://i.imgur.com/jbm2S9O.jpg" group-title="🇨🇺 Cuba",Prensa Latina TV (1080p)
@@ -4167,10 +4183,6 @@ https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
 #EXTINF:-1 tvg-id="BahrainInternational.bh@SD" tvg-name="Bahrain International (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/t6Lmntr.png" group-title="🇧🇭 Bahrain",Bahrain International (720p) [Not 24/7]
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
 
-# ============ 🇨🇭 Switzerland (1) ============
-#EXTINF:-1 tvg-id="SKITV.ch@SD" tvg-name="SKI TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/S6qgwLG.png" group-title="🇨🇭 Switzerland",SKI TV (1080p) [Not 24/7]
-https://d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8
-
 # ============ 🇨🇴 Colombia (1) ============
 #EXTINF:-1 tvg-id="StreamForce360.co@Main" tvg-name="StreamForce 360 (1080p)" tvg-logo="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png" group-title="🇨🇴 Colombia",StreamForce 360 (1080p)
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
@@ -4198,10 +4210,6 @@ https://edge20.vedge.infomaniak.com/livecast/ik:33dm06/manifest.m3u8
 # ============ 🇬🇲 Other / International (1) ============
 #EXTINF:-1 tvg-id="QTVGambia.gm@SD" tvg-name="QTV Gambia (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/ZsTuADb.png" group-title="🇬🇲 Other / International",QTV Gambia (720p) [Not 24/7]
 https://player.qtv.gm/hls/live.stream.m3u8
-
-# ============ 🇬🇷 Greece (1) ============
-#EXTINF:-1 tvg-id="ANT1Satellite.gr@SD" tvg-name="ANT1 Satellite" tvg-logo="https://i.imgur.com/ayJ2ABV.png" group-title="🇬🇷 Greece",ANT1 Satellite
-http://194.156.236.36/stream/13/index.m3u8
 
 # ============ 🇬🇺 Other / International (1) ============
 #EXTINF:-1 tvg-id="Star101FM.gu@SD" tvg-name="Star 101 FM (720p) [Not 24/7]" tvg-logo="https://star101.gu/images/fb_icon.jpg" group-title="🇬🇺 Other / International",Star 101 FM (720p) [Not 24/7]
