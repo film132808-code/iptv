@@ -1,7 +1,7 @@
 #EXTM3U
 # Extra free ad-supported (FAST) channels found in the iptv-org index
 # Pluto TV / Samsung TV Plus / Roku Channel / Xumo / Plex / Tubi / DistroTV
-# TOTAL CHANNELS: 10
+# TOTAL CHANNELS: 9
 
 # ============ 📡 Plex Live TV · Cameroon (1) ============
 #EXTINF:-1 tvg-id="PLEXTV.cm@SD" tvg-name="PLEX TV (720p)" tvg-logo="https://i.ibb.co/H4VktvG/Plex-TV-237.jpg" group-title="📡 Plex Live TV · Cameroon",PLEX TV (720p)
@@ -22,10 +22,6 @@ https://jmp2.uk/stvp-ESBC4700001GR
 # ============ 📡 Samsung TV Plus · United States (1) ============
 #EXTINF:-1 tvg-id="RacerNetwork.us@SD" tvg-name="Racer Network (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="📡 Samsung TV Plus · United States",Racer Network (1080p)
 https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
-
-# ============ 📡 Samsung TV Plus · World (1) ============
-#EXTINF:-1 tvg-id="TNTV.pf@SD" tvg-name="TNTV (1080p)" tvg-logo="https://i.imgur.com/e5eVHam.png" group-title="📡 Samsung TV Plus · World",TNTV (1080p)
-https://tntv-samsung-fr.amagi.tv/playlist.m3u8
 
 # ============ 📡 The Roku Channel · Libya (1) ============
 #EXTINF:-1 tvg-id="LibyaAlWataniya.ly@SD" tvg-name="Libya Al Wataniya (360p)" tvg-logo="https://i.imgur.com/KSUny9D.jpeg" group-title="📡 The Roku Channel · Libya",Libya Al Wataniya (360p)
