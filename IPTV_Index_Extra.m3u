@@ -1,7 +1,7 @@
 #EXTM3U
 # Channels from the full iptv-org index that the country playlists missed
 # Includes additional Pluto / Samsung TV Plus / Roku / Xumo / Plex / Tubi streams
-# TOTAL CHANNELS: 2018
+# TOTAL CHANNELS: 2024
 
 # ============ 🇩🇴 Dominican Rep. (244) ============
 #EXTINF:-1 tvg-id="A7TV.do@HD" tvg-name="A7 TV (720p) [Not 24/7]" tvg-logo="https://a7tvjarabacoa.netlify.app/IMG_1968.PNG" group-title="🇩🇴 Dominican Rep.",A7 TV (720p) [Not 24/7]
@@ -847,7 +847,7 @@ https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjml
 #EXTINF:-1 tvg-id="WarnerTVAsia.us@SD" tvg-name="Warner TV Asia (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="🇺🇸 United States",Warner TV Asia (720p)
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 
-# ============ 🇧🇴 Bolivia (86) ============
+# ============ 🇧🇴 Bolivia (89) ============
 #EXTINF:-1 tvg-id="AbyaYalaTV.bo@SD" tvg-name="Abya Yala TV (720p)" tvg-logo="https://abyayala.tv.bo/wp-content/uploads/2024/04/MOSCA-BLANCA-OK-308x189.png" group-title="🇧🇴 Bolivia",Abya Yala TV (720p)
 http://15.204.246.24:8080/AbyaYalaTvHD/index.m3u8
 #EXTINF:-1 tvg-id="AlegriaTV.bo@SD" tvg-name="Alegria TV (720p)" tvg-logo="https://i.imgur.com/MIBZ2pZ.png" group-title="🇧🇴 Bolivia",Alegria TV (720p)
@@ -884,6 +884,8 @@ http://190.181.61.93:8000/play/a00q/index.m3u8
 https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="CineramaTelevision.bo@SD" tvg-name="Cinerama Television (720p)" tvg-logo="https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWwtJhofisng6ZYwGemZ-VXCx9ZQ-u7fw" group-title="🇧🇴 Bolivia",Cinerama Television (720p)
 https://live.cineramatvbo.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ConectatelTV.bo@SD" tvg-name="Conectatel TV (720p)" tvg-logo="https://i.imgur.com/eLf026p.jpeg" group-title="🇧🇴 Bolivia",Conectatel TV (720p)
+https://edge.enhdtv.com/conectatel/index.m3u8
 #EXTINF:-1 tvg-id="CoralTV.bo@SD" tvg-name="Coral TV (720p)" tvg-logo="https://i.ibb.co/xDrc5MD/CORALTv.png" group-title="🇧🇴 Bolivia",Coral TV (720p)
 https://tv.mediacp.eu:8081/coraltv/index.m3u8
 #EXTINF:-1 tvg-id="CTV.bo@SD" tvg-name="CTV (Bolivia) (1080p)" tvg-logo="https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional.png" group-title="🇧🇴 Bolivia",CTV (Bolivia) (1080p)
@@ -894,6 +896,8 @@ http://15.204.246.24:8080/CVCHD/index.m3u8
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="DmodaChannel.bo@SD" tvg-name="Dmoda Channel (1080p)" tvg-logo="https://dmoda.com.bo/wp-content/uploads/2025/07/09-LOGO-EN-BLANCO-LIGHT-380-X-180-pixeles.png" group-title="🇧🇴 Bolivia",Dmoda Channel (1080p)
 https://master.tucableip.com/dmoda/index.m3u8
+#EXTINF:-1 tvg-id="DTPlay.bo@SD" tvg-name="DT Play (720p)" tvg-logo="https://i.imgur.com/2nVIjho.png" group-title="🇧🇴 Bolivia",DT Play (720p)
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-id="ELDEBER.bo@SD" tvg-name="EL DEBER (1080p)" tvg-logo="https://www.trabajopolis.bo/attachment/images/cw600_ch315_sw585_sh300_clfff_q100_id618378_8e3aaf1db590f10.jpeg" group-title="🇧🇴 Bolivia",EL DEBER (1080p)
 https://master.tucableip.com/eldebertv/index.m3u8
 #EXTINF:-1 tvg-id="EnVivoTV.bo@SD" tvg-name="En Vivo TV (1080p)" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/d3971ef0-0005-4a40-a152-390ce681a7a7-profile_image-150x150.png" group-title="🇧🇴 Bolivia",En Vivo TV (1080p)
@@ -918,6 +922,8 @@ https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m
 https://mist01.homestream.fun/hls/interactivotv2/index.m3u8
 #EXTINF:-1 tvg-id="LaExitosaTVRiberalta.bo@SD" tvg-name="La Exitosa TV Riberalta (720p)" tvg-logo="https://i.imgur.com/LnF0zWB.png" group-title="🇧🇴 Bolivia",La Exitosa TV Riberalta (720p)
 https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
+#EXTINF:-1 tvg-id="MegaTVYacuiba.bo@SD" tvg-name="MegaTV Yacuiba (720p)" tvg-logo="https://i.imgur.com/wAw2XJJ.png" group-title="🇧🇴 Bolivia",MegaTV Yacuiba (720p)
+https://edge.enhdtv.com/8220/index.m3u8
 #EXTINF:-1 tvg-id="PalenqueTV.bo@SD" tvg-name="Palenque TV (576p)" tvg-logo="https://i.imgur.com/wAIBvaO.png" group-title="🇧🇴 Bolivia",Palenque TV (576p)
 http://15.204.246.24:8080/PalenqueTVSD/index.m3u8
 #EXTINF:-1 tvg-id="PAT.bo@SantaCruz" tvg-name="PAT (1080p)" tvg-logo="https://i.imgur.com/4A7R2Jt.png" group-title="🇧🇴 Bolivia",PAT (1080p)
@@ -1331,7 +1337,7 @@ https://viewhn.com/canal30/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TENCanal10.hn@SD" tvg-name="TEN Canal 10 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/HQiKyHy.jpg" group-title="🇭🇳 Honduras",TEN Canal 10 (720p) [Not 24/7]
 https://raw.githubusercontent.com/BellezaEmporium/IPTV_Exception/master/channels/hn/tentv.m3u8
 #EXTINF:-1 tvg-id="TigoSports.hn@SD" tvg-name="Tigo Sports (Honduras) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="🇭🇳 Honduras",Tigo Sports (Honduras) (1080p)
-http://168.196.127.137:6001/play/a0ay/index.m3u8
+http://186.33.57.100:8000/play/a2r7/index.m3u8
 #EXTINF:-1 tvg-id="TSi.hn@SD" tvg-name="TSi" tvg-logo="https://i.imgur.com/GEyxDnf.png" group-title="🇭🇳 Honduras",TSi
 http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8
 #EXTINF:-1 tvg-id="TVCentro272HD.hn@SD" tvg-name="TV Centro 27.2 HD (720p)" tvg-logo="https://i.imgur.com/Wo2scQf.jpg" group-title="🇭🇳 Honduras",TV Centro 27.2 HD (720p)
@@ -3473,6 +3479,26 @@ https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="WelatTV.sy@HD" tvg-name="Welat TV (1080i)" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="🇸🇾 Syria",Welat TV (1080i)
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
 
+# ============ 🇩🇿 Algeria (9) ============
+#EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="🇩🇿 Algeria",AL24 News
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-name="Amou Yazid TV (576p)" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="🇩🇿 Algeria",Amou Yazid TV (576p)
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-id="EchoroukTV.dz@SD" tvg-name="Echorouk TV (1080p)" tvg-logo="https://i.imgur.com/33rf7KV.png" group-title="🇩🇿 Algeria",Echorouk TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+#EXTINF:-1 tvg-id="ElBiladTV.dz@SD" tvg-name="El Bilad TV (1080p)" tvg-logo="https://i.imgur.com/7c1JjCd.png" group-title="🇩🇿 Algeria",El Bilad TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" tvg-name="El-Heddaf TV (1080p)" tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="🇩🇿 Algeria",El-Heddaf TV (1080p)
+https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
+#EXTINF:-1 tvg-id="ElwataniaTV.dz@SD" tvg-name="Elwatania TV (1080i)" tvg-logo="https://i.imgur.com/NKR8WFq.png" group-title="🇩🇿 Algeria",Elwatania TV (1080i)
+https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
+#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" tvg-name="Ennahar TV (1080p)" tvg-logo="https://i.imgur.com/C0TCA1s.png" group-title="🇩🇿 Algeria",Ennahar TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2 (Algeria) (1080p)" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="🇩🇿 Algeria",TV2 (Algeria) (1080p)
+http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-id="TV4.dz@SD" tvg-name="TV4 (Algeria) (720p)" tvg-logo="https://i.imgur.com/BZvdjBN.png" group-title="🇩🇿 Algeria",TV4 (Algeria) (720p)
+http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0
+
 # ============ 🇱🇦 Other / International (9) ============
 #EXTINF:-1 tvg-id="BrianTV.la@SD" tvg-name="Brian TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/zG1WNgU.jpg" group-title="🇱🇦 Other / International",Brian TV (720p) [Not 24/7]
 https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
@@ -3703,20 +3729,6 @@ https://stream2.nostvbonaire.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="VozDiBonaireTV.bq@SD" tvg-name="Voz Di Bonaire TV (720p)" tvg-logo="https://i.imgur.com/WOokQmj.png" group-title="🇧🇶 Other / International",Voz Di Bonaire TV (720p)
 https://tv.westream.cloud/VozdiBonaireTV/VozdiBonaireTV.m3u8
 
-# ============ 🇩🇿 Algeria (6) ============
-#EXTINF:-1 tvg-id="AL24News.dz@SD" tvg-name="AL24 News" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="🇩🇿 Algeria",AL24 News
-https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
-#EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-name="Amou Yazid TV (576p)" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="🇩🇿 Algeria",Amou Yazid TV (576p)
-http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
-#EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" tvg-name="El-Heddaf TV (1080p)" tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="🇩🇿 Algeria",El-Heddaf TV (1080p)
-https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
-#EXTINF:-1 tvg-id="ElwataniaTV.dz@SD" tvg-name="Elwatania TV (1080i)" tvg-logo="https://i.imgur.com/NKR8WFq.png" group-title="🇩🇿 Algeria",Elwatania TV (1080i)
-https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
-#EXTINF:-1 tvg-id="TV2.dz@SD" tvg-name="TV2 (Algeria) (1080p)" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="🇩🇿 Algeria",TV2 (Algeria) (1080p)
-http://185.9.2.18/chid_347/index.m3u8
-#EXTINF:-1 tvg-id="TV4.dz@SD" tvg-name="TV4 (Algeria) (720p)" tvg-logo="https://i.imgur.com/BZvdjBN.png" group-title="🇩🇿 Algeria",TV4 (Algeria) (720p)
-http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0
-
 # ============ 🇲🇶 Other / International (6) ============
 #EXTINF:-1 tvg-id="FUSIONTV.mq@SD" tvg-name="FUSION TV (1080p)" tvg-logo="https://i.imgur.com/WMrYEgH.png" group-title="🇲🇶 Other / International",FUSION TV (1080p)
 https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
@@ -3745,20 +3757,6 @@ http://80.79.6.221:25461/smash/public/19
 #EXTINF:-1 tvg-id="TVMnewsPlus.mt@SD" tvg-name="TVMnews+ [Geo-blocked]" tvg-logo="https://i.imgur.com/CFcst4g.png" group-title="🇲🇹 Malta",TVMnews+ [Geo-blocked]
 http://80.79.6.221:25461/smash/public/20
 
-# ============ 🇵🇱 Poland (6) ============
-#EXTINF:-1 tvg-id="BelsatTV.pl@SD" tvg-name="Belsat TV" tvg-logo="https://i.imgur.com/qJyjSR6.png" group-title="🇵🇱 Poland",Belsat TV
-http://78.62.9.23:55555/Belsat
-#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Adria" tvg-name="FILMBOX+ Emotion Adria (720p)" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" group-title="🇵🇱 Poland",FILMBOX+ Emotion Adria (720p)
-https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@SD" tvg-name="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="🇵🇱 Poland",FILMBOX+ Festival
-https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-name="FILMBOX+ Festival HD (1080p)" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="🇵🇱 Poland",FILMBOX+ Festival HD (1080p)
-https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Adria" tvg-name="FILMBOX+ Hits Adria (720p)" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="🇵🇱 Poland",FILMBOX+ Hits Adria (720p)
-https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Adria" tvg-name="FILMBOX+ Love & Crime Adria (720p)" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" group-title="🇵🇱 Poland",FILMBOX+ Love & Crime Adria (720p)
-https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
-
 # ============ 🇶🇦 Qatar (6) ============
 #EXTINF:-1 tvg-id="AlArabyTV2.qa@SD" tvg-name="Al Araby TV 2 (1080p)" tvg-logo="https://i.imgur.com/Gp5mNea.png" group-title="🇶🇦 Qatar",Al Araby TV 2 (1080p)
 https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
@@ -3772,6 +3770,20 @@ https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-name="Al Jazeera Mubasher Broadcast 2 (1080p)" tvg-logo="https://i.imgur.com/nJmi6G6.png" group-title="🇶🇦 Qatar",Al Jazeera Mubasher Broadcast 2 (1080p)
 https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
+
+# ============ 🇸🇴 Somalia (6) ============
+#EXTINF:-1 tvg-id="ArlaadiTV.so@SD" tvg-name="Arlaadi TV" tvg-logo="https://i.imgur.com/2tlFMXF.png" group-title="🇸🇴 Somalia",Arlaadi TV
+https://ap02.iqplay.tv:8082/iqb8002/alr114iapp/playlist.m3u8
+#EXTINF:-1 tvg-id="HirshabelleTV.so@SD" tvg-name="Hirshabelle TV (576p)" tvg-logo="https://i.imgur.com/Kk0A2o7.png" group-title="🇸🇴 Somalia",Hirshabelle TV (576p)
+http://ap02.iqplay.tv:8081/iqb8002/h1rshbe1iptv/playlist.m3u8
+#EXTINF:-1 tvg-id="JubbalandTV.so@SD" tvg-name="Jubbaland TV (1080p)" tvg-logo="https://i.imgur.com/SEgEYjV.png" group-title="🇸🇴 Somalia",Jubbaland TV (1080p)
+https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8
+#EXTINF:-1 tvg-id="SaabTV.so@SD" tvg-name="Saab TV (576p)" tvg-logo="https://i.imgur.com/JEC1J89.png" group-title="🇸🇴 Somalia",Saab TV (576p)
+https://ap02.iqplay.tv:8082/iqb8002/s03btv/playlist.m3u8
+#EXTINF:-1 tvg-id="SNTVDaljir.so@SD" tvg-name="SNTV Daljir (576p)" tvg-logo="https://i.imgur.com/zmVKI26.jpg" group-title="🇸🇴 Somalia",SNTV Daljir (576p)
+https://ap02.iqplay.tv:8082/iqb8002/s2tve/playlist.m3u8
+#EXTINF:-1 tvg-id="SomaliNationalTV.so@SD" tvg-name="Somali National TV (576p)" tvg-logo="https://i.imgur.com/2y8gv7V.png" group-title="🇸🇴 Somalia",Somali National TV (576p)
+https://ap02.iqplay.tv:8082/iqb8002/s4ne/playlist.m3u8
 
 # ============ 🇸🇽 Other / International (6) ============
 #EXTINF:-1 tvg-id="981PearlFM.sx@SD" tvg-name="98.1 Pearl FM (720p)" tvg-logo="https://i.imgur.com/GY750xh.jpg" group-title="🇸🇽 Other / International",98.1 Pearl FM (720p)
@@ -3847,17 +3859,17 @@ https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8
 #EXTINF:-1 tvg-id="TMA.gp@SD" tvg-name="TMA (1080p)" tvg-logo="https://i.imgur.com/1iOAl2j.png" group-title="🇬🇵 Other / International",TMA (1080p)
 http://hls.tmacaraibes.com/live/index.m3u8
 
-# ============ 🇸🇴 Somalia (5) ============
-#EXTINF:-1 tvg-id="ArlaadiTV.so@SD" tvg-name="Arlaadi TV" tvg-logo="https://i.imgur.com/2tlFMXF.png" group-title="🇸🇴 Somalia",Arlaadi TV
-https://ap02.iqplay.tv:8082/iqb8002/alr114iapp/playlist.m3u8
-#EXTINF:-1 tvg-id="HirshabelleTV.so@SD" tvg-name="Hirshabelle TV (576p)" tvg-logo="https://i.imgur.com/Kk0A2o7.png" group-title="🇸🇴 Somalia",Hirshabelle TV (576p)
-http://ap02.iqplay.tv:8081/iqb8002/h1rshbe1iptv/playlist.m3u8
-#EXTINF:-1 tvg-id="SaabTV.so@SD" tvg-name="Saab TV (576p)" tvg-logo="https://i.imgur.com/JEC1J89.png" group-title="🇸🇴 Somalia",Saab TV (576p)
-https://ap02.iqplay.tv:8082/iqb8002/s03btv/playlist.m3u8
-#EXTINF:-1 tvg-id="SNTVDaljir.so@SD" tvg-name="SNTV Daljir (576p)" tvg-logo="https://i.imgur.com/zmVKI26.jpg" group-title="🇸🇴 Somalia",SNTV Daljir (576p)
-https://ap02.iqplay.tv:8082/iqb8002/s2tve/playlist.m3u8
-#EXTINF:-1 tvg-id="SomaliNationalTV.so@SD" tvg-name="Somali National TV (576p)" tvg-logo="https://i.imgur.com/2y8gv7V.png" group-title="🇸🇴 Somalia",Somali National TV (576p)
-https://ap02.iqplay.tv:8082/iqb8002/s4ne/playlist.m3u8
+# ============ 🇵🇱 Poland (5) ============
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Adria" tvg-name="FILMBOX+ Emotion Adria (720p)" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" group-title="🇵🇱 Poland",FILMBOX+ Emotion Adria (720p)
+https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@SD" tvg-name="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="🇵🇱 Poland",FILMBOX+ Festival
+https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-name="FILMBOX+ Festival HD (1080p)" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="🇵🇱 Poland",FILMBOX+ Festival HD (1080p)
+https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Adria" tvg-name="FILMBOX+ Hits Adria (720p)" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="🇵🇱 Poland",FILMBOX+ Hits Adria (720p)
+https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Adria" tvg-name="FILMBOX+ Love & Crime Adria (720p)" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" group-title="🇵🇱 Poland",FILMBOX+ Love & Crime Adria (720p)
+https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
 
 # ============ 🇺🇦 Ukraine (5) ============
 #EXTINF:-1 tvg-id="1Plus1International.ua@HD" tvg-name="1+1 International HD (720p)" tvg-logo="https://i.imgur.com/LOY0rtp.png" group-title="🇺🇦 Ukraine",1+1 International HD (720p)
@@ -4138,8 +4150,8 @@ https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8
 # ============ 🇧🇿 Belize (2) ============
 #EXTINF:-1 tvg-id="FlexStudioRadioTV.bz@SD" tvg-name="Flex Studio Radio TV [Not 24/7]" tvg-logo="https://i.imgur.com/tZjqtxd.png" group-title="🇧🇿 Belize",Flex Studio Radio TV [Not 24/7]
 https://live20.bozztv.com/akamaissh101/ssh101/fsradiotv/playlist.m3u8
-#EXTINF:-1 tvg-id="GuadalupeMedia.bz@SD" tvg-name="Guadalupe Media (720p)" tvg-logo="https://i.imgur.com/EfaOwRE.png" group-title="🇧🇿 Belize",Guadalupe Media (720p)
-https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8
+#EXTINF:-1 tvg-id="GuadalupeMedia.bz@SD" tvg-name="Guadalupe Media (1080p)" tvg-logo="https://i.imgur.com/EfaOwRE.png" group-title="🇧🇿 Belize",Guadalupe Media (1080p)
+https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8
 
 # ============ 🇨🇿 Czechia (2) ============
 #EXTINF:-1 tvg-id="Cinemax.cz@Czechia" tvg-name="Cinemax (Czech Republic)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="🇨🇿 Czechia",Cinemax (Czech Republic)
