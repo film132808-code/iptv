@@ -18,11 +18,9 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-id="MovieBangla.bd@SD" tvg-name="Movie Bangla" tvg-logo="https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681" group-title="🇧🇩 Bangla & Bollywood · 🎬 Movies",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 
-# ====== 🇧🇩 Bangla & Bollywood · 🎭 Entertainment (11) ======
+# ====== 🇧🇩 Bangla & Bollywood · 🎭 Entertainment (8) ======
 #EXTINF:-1 tvg-id="AnandaTV.bd@SD" tvg-name="Ananda TV (720p)" tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="🇧🇩 Bangla & Bollywood · 🎭 Entertainment",Ananda TV (720p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BanglaVision.bd@SD" tvg-name="Bangla Vision (720p)" tvg-logo="https://i.imgur.com/nCWgp38.png" group-title="🇧🇩 Bangla & Bollywood · 🎭 Entertainment",Bangla Vision (720p)
-https://tvsen5.aynaott.com/banglavision/index.m3u8
 #EXTINF:-1 tvg-id="BoishakhiTV.bd@SD" tvg-name="Boishakhi TV" tvg-logo="https://i.imgur.com/gxL05Y4.png" group-title="🇧🇩 Bangla & Bollywood · 🎭 Entertainment",Boishakhi TV
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 #EXTINF:-1 tvg-id="yt-UCA9CI-VL_LzlIROr2_n4iqA" tvg-name="Channel i [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 🎭 Entertainment",Channel i [YT]
@@ -35,10 +33,6 @@ https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 https://www.youtube.com/channel/UCsVlf7Cr6RA81GFiU_qS5EQ/live
 #EXTINF:-1 tvg-id="MyTV.bd@SD" tvg-name="My TV (Bangladesh) (480p)" tvg-logo="https://i.imgur.com/475qK5T.png" group-title="🇧🇩 Bangla & Bollywood · 🎭 Entertainment",My TV (Bangladesh) (480p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="NexusTV.bd@SD" tvg-name="Nexus TV (576p)" tvg-logo="https://i.imgur.com/XcJZKg4.png" group-title="🇧🇩 Bangla & Bollywood · 🎭 Entertainment",Nexus TV (576p)
-https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
-#EXTINF:-1 tvg-id="NTV.bd@SD" tvg-name="NTV (Bangladesh) (720p)" tvg-logo="https://i.imgur.com/l75bDTx.png" group-title="🇧🇩 Bangla & Bollywood · 🎭 Entertainment",NTV (Bangladesh) (720p)
-https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
 #EXTINF:-1 tvg-id="RajdhaniTV.bd@HD" tvg-name="Rajdhani TV (1080p)" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="🇧🇩 Bangla & Bollywood · 🎭 Entertainment",Rajdhani TV (1080p)
 https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 
@@ -46,11 +40,13 @@ https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 #EXTINF:-1 tvg-id="MatribhumiTV.bd@HD" tvg-name="Matribhumi TV (720p)" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg" group-title="🇧🇩 Bangla & Bollywood · 📦 Other",Matribhumi TV (720p)
 http://live.playmax.live/matribhumi/index.m3u8
 
-# ====== 🇧🇩 Bangla & Bollywood · 📰 News (14) ======
+# ====== 🇧🇩 Bangla & Bollywood · 📰 News (16) ======
 #EXTINF:-1 tvg-id="yt-UCbgcYEdMsuypG2NJ-znBp3w" tvg-name="ATN Bangla News [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",ATN Bangla News [YT]
 https://www.youtube.com/channel/UCbgcYEdMsuypG2NJ-znBp3w/live
 #EXTINF:-1 tvg-id="yt-UC9Rgo0CrNyd7OWliLekqqGA" tvg-name="ATN News [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",ATN News [YT]
 https://www.youtube.com/channel/UC9Rgo0CrNyd7OWliLekqqGA/live
+#EXTINF:-1 tvg-id="yt-UCA4y9g_GRdNrZLH_u5LLSdw" tvg-name="Bangla Vision [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",Bangla Vision [YT]
+https://www.youtube.com/channel/UCA4y9g_GRdNrZLH_u5LLSdw/live
 #EXTINF:-1 tvg-id="yt-UCUvXoiDEKI8VZJrr58g4VAw" tvg-name="DBC News [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",DBC News [YT]
 https://www.youtube.com/channel/UCUvXoiDEKI8VZJrr58g4VAw/live
 #EXTINF:-1 tvg-id="yt-UCtqvtAVmad5zywaziN6CbfA" tvg-name="Ekattor TV [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",Ekattor TV [YT]
@@ -67,6 +63,8 @@ https://www.youtube.com/channel/UCHR-p802PibDYG1btNJcOew/live
 https://www.youtube.com/channel/UCig6MgICx3g8p3IHZM45oEA/live
 #EXTINF:-1 tvg-id="NANTV.bd@SD" tvg-name="NAN TV (720p)" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png" group-title="🇧🇩 Bangla & Bollywood · 📰 News",NAN TV (720p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="News21BanglaTV.bd@SD" tvg-name="News 21 Bangla TV (1080p)" tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="🇧🇩 Bangla & Bollywood · 📰 News",News 21 Bangla TV (1080p)
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ProbashiTVNews.ca@SD" tvg-name="Probashi TV News (1080p)" tvg-logo="https://i.imgur.com/7oTsfQ4.png" group-title="🇧🇩 Bangla & Bollywood · 📰 News",Probashi TV News (1080p)
 http://158.69.24.53:8080/probashi_tv/index.m3u8
 #EXTINF:-1 tvg-id="yt-UC2P5Fd5g41Gtdqf0Uzh8Qaw" tvg-name="Rtv News [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",Rtv News [YT]
@@ -75,6 +73,10 @@ https://www.youtube.com/channel/UC2P5Fd5g41Gtdqf0Uzh8Qaw/live
 https://www.youtube.com/channel/UCD7oyc2QLn1K9WciN6t8ZEw/live
 #EXTINF:-1 tvg-id="yt-UCxHoBXkY88Tb8z1Ssj6CWsQ" tvg-name="SOMOY TV [YT]" tvg-logo="" group-title="🇧🇩 Bangla & Bollywood · 📰 News",SOMOY TV [YT]
 https://www.youtube.com/channel/UCxHoBXkY88Tb8z1Ssj6CWsQ/live
+
+# ====== 🇧🇩 Bangla & Bollywood · 🔬 Documentary & Science (1) ======
+#EXTINF:-1 tvg-id="M3UWorld4K.bd@HD" tvg-name="M3U World 4K (1080p)" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="🇧🇩 Bangla & Bollywood · 🔬 Documentary & Science",M3U World 4K (1080p)
+https://m3uworld4k.paid4k.workers.dev/index.m3u8
 
 # ====== 🇧🇩 Bangla & Bollywood · 🕌 Religious (3) ======
 #EXTINF:-1 tvg-id="AzanTV.ca@SD" tvg-name="Azan TV" tvg-logo="https://i.imgur.com/JlqS6I4.jpeg" group-title="🇧🇩 Bangla & Bollywood · 🕌 Religious",Azan TV
