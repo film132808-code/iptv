@@ -86,8 +86,26 @@ def tid(extinf):
 
 def main():
     use_org = "--no-org" not in sys.argv
-    cfg = json.load(open("sources.json", encoding="utf-8"))
+
+    # where the source list may live (root, uploads/, or anything named sources*.json)
+    found = None
+    for cand in ["sources.json", "uploads/sources.json", "Sources.json",
+                 "sources/sources.json"] + sorted(
+                     f for f in os.listdir(".") if f.lower().endswith(".json")
+                     and "source" in f.lower()):
+        if os.path.exists(cand):
+            found = cand
+            break
+    if not found:
+        print("!! sources.json not found in this repository.")
+        print("   Upload your 158-repo source list as 'sources.json' to the repo root,")
+        print("   then run this workflow again (Actions -> Run workflow).")
+        sys.exit(1)
+    if found != "sources.json":
+        print(f"sources: using {found}")
+    cfg = json.load(open(found, encoding="utf-8"))
     srcs = cfg["sources"] if isinstance(cfg, dict) else cfg
+    print(f"sources: {len(srcs)} entries in {found}")
 
     pairs, seen = [], set()
     stats = {}

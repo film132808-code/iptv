@@ -173,3 +173,33 @@ https://github.com/TOMAR-USERNAME/iptv/edit/main/my_links.txt
 Actions (হাতে চালাতে):
 https://github.com/TOMAR-USERNAME/iptv/actions
 ```
+
+---
+
+# পার্ট ৬ — সমস্যা ও সমাধান (Troubleshooting)
+
+## ❌ `FileNotFoundError: 'sources.json'` (Action লাল হয়ে গেলে)
+**কারণ:** রিপোর রুটে `sources.json` নেই (শুধু `uploads/` ফোল্ডারে আছে), আর স্ক্রিপ্ট রুটে খোঁজে।
+
+**সমাধান (১ মিনিট):**
+1. `sources.json` ফাইলটা নামাও — নিজের রিপো থেকেই পাওয়া যাবে:
+   `https://github.com/TOMAR-USERNAME/iptv/raw/main/uploads/sources.json`
+2. ব্রাউজারে খোলো: `https://github.com/TOMAR-USERNAME/iptv/upload/main`
+3. ফাইলটা ড্র্যাগ করে ছাড়ো → নিচে **Commit changes**
+4. **Actions** → **Update locked IPTV playlist** → **Run workflow**
+
+নতুন `mine_sources.py` + `update.yml` বসালে এই সমস্যা আর আসবে না — স্ক্রিপ্ট `uploads/`
+থেকেও খুঁজে নেয়, আর workflow নিজেই রুটে কপি করে নেয়।
+
+## ❌ `No such file or directory: 'my_links.txt'` / `IPTV_PREMIUM.m3u`
+লিস্টের ফাইল দুটো রিপোর রুটে (ফোল্ডারের ভেতরে নয়) থাকতে হবে।
+
+## ❌ `Permission denied` / `git push` ফেল
+Settings → Actions → General → **Workflow permissions** → ✅ **Read and write permissions** → Save।
+
+## ⚠️ Action সফল কিন্তু কোনো লিঙ্ক বদলায়নি
+স্বাভাবিক — সেই দিন কোনো লিঙ্ক মরে যায়নি। `repair_report.json`-এ `"changed_lines": 0` দেখবে।
+
+## ⏰ নির্ধারিত সময়ে রান হয় না
+- রিপো ৬০ দিন নিষ্ক্রিয় থাকলে GitHub schedule বন্ধ করে দেয় → Actions → Run workflow একবার চালালেই আবার চালু হয়।
+- Fork করা রিপোতে schedule সাধারণত বন্ধ থাকে; নিজের রিপোতে ঠিকঠাক চলে।
