@@ -1,0 +1,73 @@
+name: Update locked IPTV playlist
+
+# Every day at 02:00 UTC = 08:00 in Dhaka. Can also be run by hand from the
+# Actions tab (Run workflow).
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install aiohttp
+
+      # ---- 1. build the link pool ---------------------------------------
+      # sources.json (158 repos) + iptv-org. Nothing from here is added to the
+      # playlist: it is only used to give a dead channel a new working link.
+      - name: Mine links (sources.json + iptv-org)
+        run: python3 mine_sources.py
+
+      # ---- 2. repair the ONE playlist -----------------------------------
+      # The playlist is the authority. Order, names, groups and sub-sections
+      # are never touched: only a dead URL line is replaced, and only after
+      # the replacement passed the deep test.
+      - name: Repair dead links (same channel only)
+        run: python3 update_locked.py
+
+      # ---- 3. show what happened ---------------------------------------
+      - name: Show the report
+        if: always()
+        run: |
+          if [ -f repair_report.json ]; then
+            python3 - <<'PY'
+          import json
+          r = json.load(open("repair_report.json"))
+          print(f"channels: {r['checked']}   lines changed: {r['changed_lines']}")
+          print(f"repaired: {len(r['repaired'])}   left untouched: {len(r['untouched'])}")
+          for x in r["repaired"][:15]:
+              print("  fixed  ", x["name"])
+          for x in r["untouched"][:15]:
+              print("  as-is  ", x["name"], "-", x["reason"])
+          PY
+          fi
+
+      - name: Commit and push
+        run: |
+          git config user.name  "iptv-bot"
+          git config user.email "iptv-bot@users.noreply.github.com"
+          git add IPTV_PREMIUM.m3u repair_report.json not_playing.txt
+          if git diff --cached --quiet; then
+            echo "No changes today."
+          else
+            git commit -m "Update dead links $(date -u '+%Y-%m-%d %H:%M UTC')" \
+                       -m "Same channels, fresh links. No channel was added or removed."
+            git push
+          fi

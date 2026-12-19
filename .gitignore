@@ -1,0 +1,4 @@
+# generated on every run - never committed
+sources/
+__pycache__/
+*.log
