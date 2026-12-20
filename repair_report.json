@@ -1,27 +1,8 @@
 {
   "checked": 565,
-  "changed_lines": 2,
-  "repaired": [
-    {
-      "name": "ATN Bangla UK 🇧🇩",
-      "old": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
-      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
-      "from": "ATN Bangla UK",
-      "res": "1024x576"
-    },
-    {
-      "name": "R Plus (1080p) 🇮🇳",
-      "old": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8",
-      "new": "http://103.175.73.12:8080/live/198/198_0.m3u8",
-      "from": "R Plus Gold",
-      "res": "?"
-    }
-  ],
+  "changed_lines": 0,
+  "repaired": [],
   "untouched": [
-    {
-      "name": "Ananda TV (720p) 🇧🇩",
-      "reason": "kept - worked 1d ago"
-    },
     {
       "name": "Channel 16",
       "reason": "kept - worked 1d ago"
@@ -39,10 +20,6 @@
       "reason": "kept - worked 1d ago"
     },
     {
-      "name": "Maasranga HD BD",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "Nagorik HD 🇮🇳",
       "reason": "every alternate link failed"
     },
@@ -51,8 +28,20 @@
       "reason": "every alternate link failed"
     },
     {
-      "name": "NTV Europe 🇧🇩",
-      "reason": "kept - worked 1d ago"
+      "name": "NTV (Bangladesh) (720p) 🇧🇩",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Rupasi Bangla (720p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Sun Bangla 🇮🇳",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Anand TV (United Kingdom) (720p) [Not 24/7] 🇬🇧",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Channel 5 (Russia) (576p) 🇷🇺",
@@ -71,16 +60,8 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "Zodiak TV (1080p) 🇮🇳",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "B Prime Bangla",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "Bangla Plus",
-      "reason": "kept - worked 1d ago"
+      "name": "Ananda TV",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "AXN White (Poland) (576i) 🇵🇱",
@@ -95,10 +76,6 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "Lollywood HD TV 🇨🇩",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "Manoranjan Grand (720p) 🇮🇳",
       "reason": "kept - worked 1d ago"
     },
@@ -107,24 +84,24 @@
       "reason": "no other link in the pool"
     },
     {
+      "name": "Rai Movie HD (1080p) 🇮🇹",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "STAR MOVIES HD",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "DBC News 🇧🇩",
-      "reason": "every alternate link failed"
+      "name": "ATN News 🇧🇩",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "CBS News 24/7 🇺🇸",
       "reason": "kept - worked 1d ago"
     },
     {
-      "name": "NTV Telugu (1080p) 🇮🇳",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "7X Music (1080p)",
-      "reason": "every alternate link failed"
+      "name": "CNN (720p) 🇺🇸",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Eska TV (1080p) 🇵🇱",
@@ -135,12 +112,16 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "Hindi Hits SD (1080p) 🇮🇳",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "KN Music TV 🇬🇧",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "Maidan (720p) 🇷🇺",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Raj Musix Telugu (720p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "SONGTV Russia 🇷🇺",
@@ -155,23 +136,11 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "WOX TV (1080p) 🇺🇸",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "History TV18 Hindi",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "Law & Crime (720p) 🇺🇸",
       "reason": "kept - worked 1d ago"
     },
     {
       "name": "Nat Geo TV",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "National Geographic Latin America (1080p) 🇺🇸",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
@@ -243,28 +212,16 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "Duronto TV (720p) 🇧🇩",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "MAX Anime (1080p) 🇻🇪",
       "reason": "kept - worked 1d ago"
     },
     {
-      "name": "Sat 7 Kids (1080p) 🇨🇾",
-      "reason": "no other link in the pool"
+      "name": "Deen TV Bangla",
+      "reason": "kept - worked 0d ago"
     },
     {
-      "name": "ZB Cartoon (1080p) 🇮🇳",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "Iqra Bangla (576p) 🇬🇧",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "Islamic TV",
-      "reason": "kept - worked 1d ago"
+      "name": "Madinah Live",
+      "reason": "kept - worked 0d ago"
     }
   ]
 }
