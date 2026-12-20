@@ -15,7 +15,7 @@ The playlist is the authority. This script
     python3 update_locked.py --dry            # test only, write nothing
     python3 update_locked.py -f other.m3u
 """
-import asyncio, difflib, json, os, re, sys
+import asyncio, json, os, re, sys
 from collections import defaultdict
 
 import aiohttp
@@ -25,7 +25,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 WORKERS = 90
 TRIES = 6
-STOP = {"tv", "live", "official", "hd", "sd", "the", "channel"}
+STOP = {"tv", "live", "official", "hd", "sd", "the"}   # "channel" must stay!
 PAY = re.compile(
     r"\b(star plus|star gold|star jalsha|star sports|star movies|star maa|star vijay|"
     r"star pravah|star bharat|jalsha movies|zee tv|zee cinema|zee bangla|zee action|"
