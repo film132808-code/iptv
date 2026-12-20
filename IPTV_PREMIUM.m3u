@@ -13,7 +13,7 @@ https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla (720p)" tvg-logo="" group-title="🎭 Entertainment",ATN Bangla (720p) 🇧🇩
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="atnbanglauk.bd@SD" tvg-name="ATN Bangla UK" tvg-logo="" group-title="🎭 Entertainment",ATN Bangla UK 🇧🇩
-https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="banglatv.bd@SD" tvg-name="Bangla TV" tvg-logo="" group-title="🎭 Entertainment",Bangla TV 🇧🇩
 https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
 #EXTINF:-1 tvg-id="BanglaVision.bd" tvg-name="Bangla Vision (720p)" tvg-logo="" group-title="🎭 Entertainment",Bangla Vision (720p) 🇧🇩
@@ -77,7 +77,7 @@ https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
 #EXTINF:-1 tvg-id="ntveurope.bd@SD" tvg-name="NTV Europe" tvg-logo="" group-title="🎭 Entertainment",NTV Europe 🇧🇩
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="RPlus.in" tvg-name="R Plus (1080p)" tvg-logo="" group-title="🎭 Entertainment",R Plus (1080p) 🇮🇳
-https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 
 #EXTINF:-1 tvg-id="RajdhaniTV.bd@SD" tvg-name="Rajdhani TV SD (1080p)" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" group-title="🎭 Entertainment",Rajdhani TV SD (1080p) 🇧🇩
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
@@ -90,7 +90,7 @@ https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 #EXTINF:-1 tvg-id="58" tvg-name="STAR JALSHA" tvg-logo="https://i.postimg.cc/XYZzxt83/STAR-JALSHA.png" group-title="🎭 Entertainment",STAR JALSHA
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="SonyAath.in" tvg-name="Sony Aath (1080p)" tvg-logo="" group-title="🎭 Entertainment",Sony Aath (1080p) 🇮🇳
-http://27.124.71.27/Sony_Aath/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 #EXTINF:-1 tvg-id="SunBangla" tvg-name="Sun Bangla" tvg-logo="" group-title="🎭 Entertainment",Sun Bangla 🇮🇳
 http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="59" tvg-name="ZEE BANGLA" tvg-logo="https://i.postimg.cc/FFZ8Kyz4/ZEE-BANGLA.jpg" group-title="🎭 Entertainment",ZEE BANGLA
@@ -502,7 +502,7 @@ http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
 #EXTINF:-1 tvg-id="StarMoviesSelect.in" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png" group-title="🎬 Movies",Star Movies Select
 https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
 #EXTINF:-1 tvg-id="TheMovieClub.in@HD" tvg-name="The Movie Club (1080p)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png" group-title="🎬 Movies",The Movie Club (1080p) 🇮🇳
-https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
+https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
 #EXTINF:-1 tvg-id="TheMovieClub.in@Plus2" tvg-name="The Movie Club +2 (1080p)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260204T004058SQUARE.png" group-title="🎬 Movies",The Movie Club +2 (1080p) 🇮🇳
 https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
 #EXTINF:-1 tvg-id="WarnerChannel.us@South" tvg-name="Warner Channel South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="🎬 Movies",Warner Channel South 🇦🇷
@@ -569,7 +569,7 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/pl
 #EXTINF:-1 tvg-id="arynews.pk@SD" tvg-name="ARY News" tvg-logo="" group-title="📰 News",ARY News 🇵🇰
 https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8
 #EXTINF:-1 tvg-id="BBCNews" tvg-name="BBC News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/500px-BBC_News_2022_%28Alt%29.svg.png" group-title="📰 News",BBC News 🇬🇧
-https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:-1 tvg-id="Bharat24.in@SD" tvg-name="Bharat24 (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" group-title="📰 News",Bharat24 (1080p) 🇮🇳
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
 #EXTINF:-1 tvg-id="CapitalTV.pk@SD" tvg-name="Capital TV" tvg-logo="https://i.imgur.com/UxAE5O4.png" group-title="📰 News",Capital TV 🇵🇰
@@ -581,7 +581,7 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="INBD1300008ZY" tvg-name="CNBC TV18" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD1300008ZY_20260623T014642SQUARE.png" group-title="📰 News",CNBC TV18 🇮🇳
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="CNN.us@SD" tvg-name="CNN (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="📰 News",CNN (720p) 🇺🇸
-http://212.5.144.156:8080/cnn/index.m3u8
+https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8
 #EXTINF:-1 tvg-id="DW.de@English" tvg-name="DW English (1080p)" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="📰 News",DW English (1080p) 🇩🇪
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-60089d90f682a3002c348299" tvg-name="Euronews" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d63af64-c260-4f5f-aac1-240aeaa36e90/Plex-WURL_Euronews-Logos_EN_-_astrid_collomb.png" group-title="📰 News",Euronews 🇬🇧

@@ -76,7 +76,7 @@ jobs:
         run: |
           git config user.name  "iptv-bot"
           git config user.email "iptv-bot@users.noreply.github.com"
-          git add IPTV_PREMIUM.m3u repair_report.json not_playing.txt sources.json
+          git add IPTV_PREMIUM.m3u repair_report.json not_playing.txt sources.json link_memory.json
           if git diff --cached --quiet; then
             echo "No changes today."
           else

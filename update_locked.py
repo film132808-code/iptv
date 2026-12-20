@@ -106,6 +106,28 @@ def look(by_tid, by_tok, extinf, name):
     return out
 
 
+# ------------------------------------------------------- link memory
+MEMORY = "link_memory.json"
+KEEP_DAYS = 7          # a link that worked here in the last 7 days is kept
+                       # even if today's test fails (BDIX links are often
+                       # reachable only from a Bangladeshi network)
+
+
+def load_memory():
+    try:
+        return json.load(open(MEMORY, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def days_since(stamp):
+    try:
+        from datetime import date
+        return (date.today() - date.fromisoformat(stamp)).days
+    except Exception:
+        return 999
+
+
 # --------------------------------------------------- manual links (user)
 MANUAL = "my_links.txt"
 
@@ -201,6 +223,8 @@ async def main():
 
     conn = aiohttp.TCPConnector(limit=WORKERS * 2, ssl=False, force_close=True)
     sem = asyncio.Semaphore(WORKERS)
+    mem = load_memory()
+    today = __import__("datetime").date.today().isoformat()
     dead_urls = set()
     if os.path.exists("dead_urls.txt"):
         dead_urls = {l.strip() for l in open("dead_urls.txt", encoding="utf-8") if l.strip()}
@@ -219,6 +243,10 @@ async def main():
                 continue
             if is_pay(name):          # never repair a subscription restream
                 gone.append((name, "pay channel — not repaired"))
+                continue
+            recent = mem.get(url, {}).get("ok")
+            if recent and days_since(recent) <= KEEP_DAYS:
+                gone.append((name, f"kept - worked {days_since(recent)}d ago"))
                 continue
             cands = [(u, nm, op) for u, nm, op in look(by_tid, by_tok, extinf, name)
                      if u != url and u not in dead_urls and not is_pay(nm)]
@@ -264,6 +292,15 @@ async def main():
                    "repaired": fixed,
                    "untouched": [{"name": n, "reason": w} for n, w in gone]},
                   open("repair_report.json", "w"), indent=2, ensure_ascii=False)
+        # ---- link memory: remember every link that answered today ----
+        alive_now = {u for (_i, _e, _n, u, _o), (_uu, info) in zip(bl, res)
+                     if info["live"]}
+        for u in alive_now:
+            mem[u] = {"ok": today}
+        alive_now.update(lines[i] for i, _e, _n, _u, _o in bl)
+        keep = {u: v for u, v in mem.items() if u in alive_now}
+        json.dump(keep, open(MEMORY, "w", encoding="utf-8"), indent=0)
+        print(f"{MEMORY}: {len(keep)} links remembered")
         print(f"\n{path}: {len(bl)} channels, {changed} lines changed, "
               f"nothing added, nothing removed")
 

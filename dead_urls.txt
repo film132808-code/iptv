@@ -7,3 +7,9 @@ https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
 https://tvboom.ro/live-tv/live.m3u8
 https://jmp2.uk/stvp-INBA5100031R2
 https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
+https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
+https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
+http://27.124.71.27/Sony_Aath/index.m3u8
+https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
+https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+http://212.5.144.156:8080/cnn/index.m3u8
