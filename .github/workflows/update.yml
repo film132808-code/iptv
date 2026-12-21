@@ -1,10 +1,12 @@
 name: Update locked IPTV playlist
 
-# Every day at 02:00 UTC = 08:00 in Dhaka. Can also be run by hand from the
-# Actions tab (Run workflow).
+# GitHub often fires a scheduled run hours late, so we ask for four runs a day
+# (02:00, 08:00, 14:00, 20:00 UTC = 08:00, 14:00, 20:00, 02:00 in Dhaka).
+# Whichever one lands, the file gets checked. Can also be run by hand from the
+# Actions tab (Run workflow) any time.
 on:
   schedule:
-    - cron: "0 2 * * *"
+    - cron: "0 2,8,14,20 * * *"
   workflow_dispatch:
 
 permissions:
@@ -82,5 +84,7 @@ jobs:
           else
             git commit -m "Update dead links $(date -u '+%Y-%m-%d %H:%M UTC')" \
                        -m "Same channels, fresh links. No channel was added or removed."
+            # if you pushed something by hand at the same moment, rebase on top of it
+            git pull --rebase --autostash origin main || true
             git push
           fi
