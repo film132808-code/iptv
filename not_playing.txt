@@ -1,72 +1,61 @@
 # link did not answer today — the channel stays in the list
-7S Music (576p) 🇮🇳	kept - worked 1d ago
+9X Jalwa (1080p) 🇮🇳	kept - worked 1d ago
+9X Jhakaas (1080p) 🇮🇳	kept - worked 1d ago
+9X Tashan (1080p) 🇮🇳	kept - worked 1d ago
+9XM (1080p) 🇮🇳	kept - worked 1d ago
 A Sports	every alternate link failed
-ATN News 🇧🇩	kept - worked 1d ago
-AXN (Brazil) (720p) 🇧🇷	your own link (my_links.txt) — not touched
+ATN News 🇧🇩	kept - worked 2d ago
 AXN Black (Germany) 🇩🇪	your own link (my_links.txt) — not touched
 AXN White (Poland) (576i) 🇵🇱	your own link (my_links.txt) — not touched
-Anand TV (United Kingdom) (720p) [Not 24/7] 🇬🇧	kept - worked 1d ago
-Bangla Vision (720p) 🇧🇩	every alternate link failed
+Aakaash Aath (576p) 🇮🇳	kept - worked 1d ago
+Ananda TV	kept - worked 1d ago
+Animal Planet (United States) (720p) 🇺🇸	your own link (my_links.txt) — not touched
+BTV Chattogram 🇧🇩	kept - worked 1d ago
+Boishakhi TV	kept - worked 1d ago
 COLORS BANGLA	your own link (my_links.txt) — not touched
-Channel 16	kept - worked 1d ago
-Channel 5 (Russia) (576p) 🇷🇺	kept - worked 1d ago
-Channel I 🇧🇩	kept - worked 1d ago
-Channel S (Bangladesh) (720p) 🇧🇩	kept - worked 1d ago
-Desh TV 🇧🇩	kept - worked 1d ago
-Desi Channel (1080p) 🇮🇳	kept - worked 1d ago
-Discovery Kids Latin America (1080p) 🇺🇸	kept - worked 1d ago
+Channel 16	kept - worked 2d ago
+Channel 5 (Russia) (576p) 🇷🇺	kept - worked 2d ago
+Channel S (Bangladesh) (720p) 🇧🇩	kept - worked 2d ago
+Discovery Kids Latin America (1080p) 🇺🇸	kept - worked 2d ago
 Disney Channel HD Hindi	your own link (my_links.txt) — not touched
-Disney Jr. Latin America North HD (1080p) 🇲🇽	your own link (my_links.txt) — not touched
 Domashniy (576p) 🇷🇺	no other link in the pool
 ESPN	your own link (my_links.txt) — not touched
-Ekattor TV 🇧🇩	kept - worked 1d ago
+Ekhon TV 🇧🇩	kept - worked 1d ago
 Eska TV (1080p) 🇵🇱	no other link in the pool
 Eska TV Extra (1080p) 🇵🇱	no other link in the pool
 EuroSport1 🇭🇺	every alternate link failed
-Euronews 🇬🇧	kept - worked 1d ago
-Gangaur TV (1080p) 🇮🇳	kept - worked 1d ago
-Gazi TV (720p) 🇧🇩	kept - worked 1d ago
-Global TV 🇧🇩	kept - worked 1d ago
+Euronews 🇬🇧	kept - worked 2d ago
+Food Network (United States) (720p) 🇺🇸	kept - worked 1d ago
 Green Entertainment 🇵🇰	every alternate link failed
 HBO Hits	your own link (my_links.txt) — not touched
 HBO Signature	your own link (my_links.txt) — not touched
 KN Music TV 🇬🇧	no other link in the pool
-La7 Cinema (720p) 🇮🇹	kept - worked 1d ago
-Law & Crime (720p) 🇺🇸	kept - worked 1d ago
-MAX Anime (1080p) 🇻🇪	kept - worked 1d ago
-MRTV Sports 🇮🇳	kept - worked 1d ago
-Mahaa Max (1080p)	kept - worked 1d ago
-Mastiii (576p) 🇮🇳	every alternate link failed
-Mei Alai TV (576p) 🇮🇳	kept - worked 1d ago
+Lollywood HD TV 🇨🇩	kept - worked 1d ago
+MAX Anime (1080p) 🇻🇪	kept - worked 2d ago
+MRTV Sports 🇮🇳	kept - worked 2d ago
+MTV	kept - worked 1d ago
+MTV Live (720p) 🇺🇸	kept - worked 1d ago
 Mix Hollywood (1080p) 🇪🇬	no other link in the pool
-NTV Europe 🇧🇩	kept - worked 1d ago
-NTV Telugu (1080p) 🇮🇳	kept - worked 1d ago
+NTV (Bangladesh) (720p) 🇧🇩	kept - worked 1d ago
+NTV Telugu (1080p) 🇮🇳	kept - worked 2d ago
 Nagorik HD 🇮🇳	every alternate link failed
 Nagorik TV 🇧🇩	every alternate link failed
 Nat Geo TV	your own link (my_links.txt) — not touched
 National Geographic Latin America (1080p) 🇺🇸	your own link (my_links.txt) — not touched
 News 24 🇧🇩	every alternate link failed
-Outdoor Channel (1080p) 🇺🇸	kept - worked 1d ago
-People are Awesome 🇮🇳	kept - worked 1d ago
-Polsat Viasat History (1080p) 🇵🇱	kept - worked 1d ago
+Outdoor Channel (1080p) 🇺🇸	kept - worked 2d ago
 Prima Sport PPV 1 🇷🇴	no other link in the pool
 Prima Sport PPV 2 🇷🇴	no other link in the pool
-RT India (1080p) 🇮🇳	kept - worked 1d ago
+R Plus (1080p) 🇮🇳	kept - worked 1d ago
 Rossiya 1 Vainah (576i) 🇷🇺	no other link in the pool
+Rupasi Bangla (720p) 🇮🇳	kept - worked 1d ago
 SONGTV Russia 🇷🇺	no other link in the pool
 STAR MOVIES HD	your own link (my_links.txt) — not touched
-Sana Plus (1080p) 🇮🇳	kept - worked 1d ago
-Sat 7 Kids (1080p) 🇨🇾	no other link in the pool
-Somoy TV 🇧🇩	kept - worked 1d ago
 Sony Sports Ten 3	your own link (my_links.txt) — not touched
 Stryk TV (1080p) 🇺🇸	no other link in the pool
 Sun Surya	no other link in the pool
 T Sports 🇧🇩	every alternate link failed
-TLC (India)	kept - worked 1d ago
+TLC (India)	kept - worked 2d ago
 Ten Sports	your own link (my_links.txt) — not touched
-Tennis Channel 2 (1080p) 🇺🇸	kept - worked 1d ago
 Travel XP Bangla	every alternate link failed
-Ultimate TV (1080p) 🇮🇳	kept - worked 1d ago
 VOX Music TV (1080p) 🇵🇱	no other link in the pool
-ZB Cinema (1080p) 🇮🇳	kept - worked 1d ago
-ntv (720p) 🇦🇱	kept - worked 1d ago
