@@ -4,24 +4,28 @@
   "repaired": [],
   "untouched": [
     {
+      "name": "ATN Bangla (720p) 🇧🇩",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "Bangla Vision (720p) 🇧🇩",
       "reason": "every alternate link failed"
-    },
-    {
-      "name": "BTV National 🇧🇩",
-      "reason": "kept - worked 3d ago"
-    },
-    {
-      "name": "Channel 9 🇧🇩",
-      "reason": "kept - worked 3d ago"
     },
     {
       "name": "Channel 16",
       "reason": "kept - worked 3d ago"
     },
     {
+      "name": "Channel S (Bangladesh) (720p) 🇧🇩",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "COLORS BANGLA",
       "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "Desh TV 🇧🇩",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Nagorik HD 🇮🇳",
@@ -36,8 +40,24 @@
       "reason": "kept - worked 0d ago"
     },
     {
+      "name": "SA TV",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Anand TV (United Kingdom) (720p) [Not 24/7] 🇬🇧",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "Channel 5 (Russia) (576p) 🇷🇺",
       "reason": "kept - worked 3d ago"
+    },
+    {
+      "name": "Enisey (576p) 🇷🇺",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Gangaur TV (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Green Entertainment 🇵🇰",
@@ -50,6 +70,14 @@
     {
       "name": "Sun Surya",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "Ananda TV",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "ZB Cinema (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Asianet Cinema (576p) 🇮🇳",
@@ -80,20 +108,24 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "Star Movies Select",
+      "name": "Zee Cinema",
       "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "DBC News 🇧🇩",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Ekhon TV 🇧🇩",
       "reason": "kept - worked 0d ago"
     },
     {
-      "name": "9X Jalwa (1080p) 🇮🇳",
+      "name": "Euronews 🇬🇧",
       "reason": "kept - worked 0d ago"
     },
     {
-      "name": "BRIDGE (576p) 🇷🇺",
-      "reason": "kept - worked 3d ago"
+      "name": "9X Tashan (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Eska TV (1080p) 🇵🇱",
@@ -106,6 +138,18 @@
     {
       "name": "KN Music TV 🇬🇧",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "Mi Musica Popular (1080p) 🇺🇸",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Music Bangla",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "SMTV (720p) 🇮🇩",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "SONGTV Russia 🇷🇺",
@@ -124,8 +168,16 @@
       "reason": "kept - worked 3d ago"
     },
     {
+      "name": "ZB Music (720p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "History Asia (720p) 🇺🇸",
       "reason": "kept - worked 3d ago"
+    },
+    {
+      "name": "Law & Crime (720p) 🇺🇸",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Nat Geo TV",
@@ -134,6 +186,10 @@
     {
       "name": "Domashniy (576p) 🇷🇺",
       "reason": "every alternate link failed"
+    },
+    {
+      "name": "Nomad Travel 🇬🇧",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "TLC (India)",
@@ -150,10 +206,6 @@
     {
       "name": "EuroSport1 🇭🇺",
       "reason": "every alternate link failed"
-    },
-    {
-      "name": "Gazi TV 🇧🇩",
-      "reason": "kept - worked 0d ago"
     },
     {
       "name": "KTV Sport (1080p) 🇰🇼",
@@ -184,15 +236,7 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "Disney Channel (United States) (720p) 🇺🇸",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
       "name": "Disney Channel HD Hindi",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "Disney XD (Poland) (576p) 🇵🇱",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
@@ -200,11 +244,23 @@
       "reason": "kept - worked 3d ago"
     },
     {
+      "name": "Deen TV Bangla",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "Islamic TV",
       "reason": "kept - worked 0d ago"
     },
     {
+      "name": "Makkah Live",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "Madinah Live",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Peace TV Bangla",
       "reason": "kept - worked 0d ago"
     }
   ]
