@@ -169,6 +169,19 @@ def main():
                 ok += add(e.rsplit(",", 1)[-1].strip(), u, o, e)
             stats[f"iptv-org/{cc}"] = ok
 
+        # the raw per-country files hold extra links the index has not picked up
+        for cc in IPTV_ORG:
+            try:
+                txt = get(f"https://raw.githubusercontent.com/iptv-org/iptv/"
+                          f"master/streams/{cc}.m3u")
+            except Exception:
+                stats[f"iptv-org/streams/{cc}"] = 0
+                continue
+            ok = 0
+            for e, o, u in rows_of(txt):
+                ok += add(e.rsplit(",", 1)[-1].strip(), u, o, e)
+            stats[f"iptv-org/streams/{cc}"] = ok
+
     os.makedirs("sources", exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         f.write("#EXTM3U\n")

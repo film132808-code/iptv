@@ -23,7 +23,7 @@
 ## 🔄 প্রতিদিন কী চলে
 
 ```
-mine_sources.py     sources.json-এর ১৫৮টা রিপো + iptv-org → লিঙ্কের পুল (প্লেলিস্টে কিছু ঢোকে না)
+mine_sources.py     sources.json-এর ১৬২টা রিপো + iptv-org → লিঙ্কের পুল (প্লেলিস্টে কিছু ঢোকে না)
 update_locked.py    my_links.txt-এর লিঙ্ক বসায় → বাকি সব deep-test → মরা হলে একই চ্যানেলের verified নতুন লিঙ্ক
 ```
 

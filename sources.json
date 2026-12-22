@@ -761,6 +761,22 @@
       "repo": "ahan443/FAST-IPTV",
       "path": "zpy8.m3u.m3u8",
       "only": "bangla"
+    },
+    {
+      "repo": "bdlivetv24/Bangladesh-BDIX-IPTV-M3U",
+      "path": "live_tv.m3u"
+    },
+    {
+      "repo": "tunnabri-ops/awesome-iptv-bangla",
+      "path": "bangla-starter.m3u"
+    },
+    {
+      "repo": "meghlabs/iptv",
+      "path": "playlist.m3u"
+    },
+    {
+      "repo": "Free-TV/IPTV",
+      "path": "playlist.m3u8"
     }
   ]
 }
