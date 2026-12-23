@@ -519,7 +519,7 @@
 "ok": "2026-12-23"
 },
 "http://45.171.64.30:6060/play/a04n/index.m3u8": {
-"ok": "2026-12-22"
+"ok": "2026-12-23"
 },
 "https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8": {
 "ok": "2026-12-23"
@@ -645,7 +645,7 @@
 "ok": "2026-12-23"
 },
 "https://dish.porosh.com.bd/hls/jalshabangla.m3u8": {
-"ok": "2026-12-22"
+"ok": "2026-12-23"
 },
 "https://outsidetv-firetv.amagi.tv/playlist.m3u8": {
 "ok": "2026-12-23"
@@ -1443,7 +1443,7 @@
 "ok": "2026-12-23"
 },
 "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8": {
-"ok": "2026-12-22"
+"ok": "2026-12-23"
 },
 "https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8": {
 "ok": "2026-12-23"
@@ -1527,7 +1527,7 @@
 "ok": "2026-12-23"
 },
 "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8?e=1784102591&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=6ff3e5a92d4d71f3fc281780d3831c05": {
-"ok": "2026-12-22"
+"ok": "2026-12-23"
 },
 "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8": {
 "ok": "2026-12-23"
@@ -1545,6 +1545,9 @@
 "ok": "2026-12-23"
 },
 "https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8": {
+"ok": "2026-12-23"
+},
+"https://live.msnetworks.net/a-sports/master.m3u8": {
 "ok": "2026-12-23"
 }
 }
