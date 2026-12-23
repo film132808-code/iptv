@@ -4,24 +4,40 @@
   "repaired": [],
   "untouched": [
     {
+      "name": "Ananda TV (720p) 🇧🇩",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "ATN Bangla UK 🇧🇩",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "Bangla Vision (720p) 🇧🇩",
       "reason": "every alternate link failed"
+    },
+    {
+      "name": "Channel 9 🇧🇩",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Channel 16",
       "reason": "kept - worked 4d ago"
     },
     {
-      "name": "Channel I 🇧🇩",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "COLORS BANGLA",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
+      "name": "Gazi TV (720p) 🇧🇩",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "Jalsha Bangla BD",
       "reason": "kept - worked 1d ago"
+    },
+    {
+      "name": "Maasranga HD BD",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Nagorik HD 🇮🇳",
@@ -30,6 +46,14 @@
     {
       "name": "Nagorik TV 🇧🇩",
       "reason": "every alternate link failed"
+    },
+    {
+      "name": "NTV (Bangladesh) (720p) 🇧🇩",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Sun Bangla 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Channel 5 (Russia) (576p) 🇷🇺",
@@ -44,16 +68,20 @@
       "reason": "kept - worked 1d ago"
     },
     {
+      "name": "Mahaa Max (1080p)",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Mei Alai TV (576p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "Raj TV (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "Sun Surya",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "Ananda TV",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "B Prime Bangla",
-      "reason": "kept - worked 1d ago"
     },
     {
       "name": "Asianet Cinema (576p) 🇮🇳",
@@ -80,24 +108,36 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "Rai Movie HD (1080p) 🇮🇹",
-      "reason": "kept - worked 1d ago"
+      "name": "Movies Now (576p) 🇮🇳",
+      "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "Raj Digital Plus (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "STAR MOVIES HD",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "CNBC TV18 🇮🇳",
-      "reason": "kept - worked 1d ago"
+      "name": "Star Movies Select",
+      "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "ntv (720p) 🇦🇱",
-      "reason": "kept - worked 1d ago"
+      "name": "KTV Bangla",
+      "reason": "kept - worked 0d ago"
+    },
+    {
+      "name": "KTV News (1080p) 🇰🇼",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "9X Jalwa (1080p) 🇮🇳",
       "reason": "kept - worked 1d ago"
+    },
+    {
+      "name": "9X Tashan (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Eska TV (1080p) 🇵🇱",
@@ -108,16 +148,16 @@
       "reason": "no other link in the pool"
     },
     {
+      "name": "Hindi Hits SD (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "KN Music TV 🇬🇧",
       "reason": "no other link in the pool"
     },
     {
-      "name": "Mastiii (576p) 🇮🇳",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "Music Bangla",
-      "reason": "kept - worked 1d ago"
+      "name": "Raj Musix Tamil (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "SONGTV Russia 🇷🇺",
@@ -144,20 +184,12 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "National Geographic Latin America (1080p) 🇺🇸",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
       "name": "Space (1080p) 🇨🇴",
       "reason": "kept - worked 1d ago"
     },
     {
       "name": "Domashniy (576p) 🇷🇺",
       "reason": "every alternate link failed"
-    },
-    {
-      "name": "Outdoor Channel (1080p) 🇺🇸",
-      "reason": "kept - worked 1d ago"
     },
     {
       "name": "TLC (India)",
@@ -168,12 +200,20 @@
       "reason": "every alternate link failed"
     },
     {
-      "name": "ESPN",
+      "name": "beIN SPORTS 1",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "ESPN2",
-      "reason": "kept - worked 1d ago"
+      "name": "beIN SPORTS 2",
+      "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "beIN SPORTS 3",
+      "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "ESPN",
+      "reason": "your own link (my_links.txt) — not touched"
     },
     {
       "name": "EuroSport1 🇭🇺",
@@ -186,10 +226,6 @@
     {
       "name": "KTV Sport Plus (1080p) 🇰🇼",
       "reason": "kept - worked 4d ago"
-    },
-    {
-      "name": "MRTV Sports 🇮🇳",
-      "reason": "kept - worked 1d ago"
     },
     {
       "name": "Prima Sport PPV 1 🇷🇴",
@@ -224,12 +260,8 @@
       "reason": "kept - worked 4d ago"
     },
     {
-      "name": "Islamic TV",
-      "reason": "kept - worked 1d ago"
-    },
-    {
-      "name": "Makkah Live",
-      "reason": "kept - worked 1d ago"
+      "name": "KTV Ethraa (1080p) 🇰🇼",
+      "reason": "kept - worked 0d ago"
     }
   ]
 }
