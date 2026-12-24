@@ -13,3 +13,9 @@ http://27.124.71.27/Sony_Aath/index.m3u8
 https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
 http://212.5.144.156:8080/cnn/index.m3u8
+https://b-tr1.planetcast.in/asianet/master.m3u8
+https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
+https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
+https://tvsen6.aynaott.com/tlc_hd/index.m3u8?e=1784102621&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=032b2c039214b5eb81d1d06aac66a512
+http://181.224.200.5:2277/play/a00o/index.m3u8

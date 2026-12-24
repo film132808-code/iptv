@@ -17,6 +17,7 @@ Sony SAB = https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
 STAR PLUS = https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 Star Vijay = https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
 ZEE TV HD = https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
+Asianet Cinema (576p) 🇮🇳 = https://p-tr1.planetcast.in/asianet/master.m3u8
 AXN (Brazil) (720p) 🇧🇷 = http://170.83.16.50/AXN/index.m3u8
 AXN Black (Germany) 🇩🇪 = http://46.244.99.71:8181/stream/35/index.m3u8
 AXN CEE 🇭🇺 = http://88.212.15.50/live/axn_hun/index.m3u8
@@ -42,14 +43,18 @@ Animal Planet = https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/p
 Animal Planet (United States) (720p) 🇺🇸 = http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 Discovery Channel (Czech Republic) 🇨🇿 = http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 Discovery Channel Middle East & Africa (720p) 🇺🇸 = http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+Discovery World (1080p) 🇺🇸 = http://168.196.127.137:6001/play/a097/index.m3u8
+History Asia (720p) 🇺🇸 = https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/History_TV18_Hindi_NW18_MOB-audio_98836_hin=98800-video=2293600.m3u8
 Nat Geo TV = http://tv.cloudcdn.me/live.ts?channelId=90229&uid=7245&deviceMac=00:1A:79:4A:02:91
 National Geographic Latin America (1080p) 🇺🇸 = http://15.204.246.24:8080/NatGeoHD/index.m3u8
 National Geographic Wild (Russia) (576p) 🇷🇺 = http://88.212.15.50/live/test_ngw/playlist.m3u8
+TLC (India) = https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
 beIN SPORTS 1 = http://27.124.71.27/beIN_Sports_1/index.m3u8
 beIN SPORTS 2 = http://27.124.71.27/beIN_Sports_2/index.m3u8
 beIN SPORTS 3 = http://27.124.71.27/beIN_Sports_3/index.m3u8
 beIN Sports XTRA = https://d9ssxzmclhfo4.cloudfront.net/bein_sports720p.m3u8
 ESPN = http://181.78.197.59:8000/play/a07z/index.m3u8
+EuroSport1 🇭🇺 = http://141.94.193.53:80/Eurosport_1_HD/index.m3u8
 Eurosport 1 🇫🇷 = https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 Eurosport 2 (1080p) 🇫🇷 = https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 FOX Sports = https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
@@ -61,6 +66,7 @@ Star Sports 1 Hindi = https://starsportshindiii.pages.dev/index.m3u8
 Ten Sports = https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 Willow Sports (1080p) 🇺🇸 = https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 Cartoon Network 🇵🇰 = https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
+Discovery Kids Latin America (1080p) 🇺🇸 = http://38.224.231.176:8000/play/a01j/index.m3u8
 Disney Channel (United States) (720p) 🇺🇸 = http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
 Disney Channel HD Hindi = https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts
 Disney Jr. Latin America North HD (1080p) 🇲🇽 = http://181.78.14.26:4000/play/a073/index.m3u8
