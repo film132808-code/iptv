@@ -1,30 +1,30 @@
 # link did not answer today — the channel stays in the list
+9X Jalwa (1080p) 🇮🇳	kept - worked 0d ago (1. failed day)
 A Sports	every alternate link failed
 AXN Black (Germany) 🇩🇪	your own link (my_links.txt) — not touched
 AXN White (Poland) (576i) 🇵🇱	your own link (my_links.txt) — not touched
-Bangla Vision (720p) 🇧🇩	every alternate link failed
 COLORS BANGLA	your own link (my_links.txt) — not touched
-Channel 16	every alternate link failed
-Channel 5 (Russia) (576p) 🇷🇺	every alternate link failed
+Channel 16	kept - worked 5d ago (2. failed day)
+Channel 5 (Russia) (576p) 🇷🇺	kept - worked 5d ago (2. failed day)
+Discovery World (1080p) 🇺🇸	your own link (my_links.txt) — not touched
 Disney Channel HD Hindi	your own link (my_links.txt) — not touched
-Disney Jr. Latin America North HD (1080p) 🇲🇽	your own link (my_links.txt) — not touched
 Domashniy (576p) 🇷🇺	every alternate link failed
 ESPN	your own link (my_links.txt) — not touched
 Eska TV (1080p) 🇵🇱	every alternate link failed
 Eska TV Extra (1080p) 🇵🇱	no other link in the pool
-EuroSport1 🇭🇺	every alternate link failed
+EuroSport1 🇭🇺	your own link (my_links.txt) — not touched
 Green Entertainment 🇵🇰	every alternate link failed
 HBO Hits	your own link (my_links.txt) — not touched
 HBO Signature	your own link (my_links.txt) — not touched
-Jalsha Bangla BD	every alternate link failed
+Jalsha Bangla BD	kept - worked 2d ago (2. failed day)
 KN Music TV 🇬🇧	no other link in the pool
-KTV Arabe (1080p) 🇰🇼	no other link in the pool
-KTV Ethraa (1080p) 🇰🇼	no other link in the pool
-KTV News (1080p) 🇰🇼	no other link in the pool
-KTV Sport (1080p) 🇰🇼	every alternate link failed
-KTV Sport Plus (1080p) 🇰🇼	no other link in the pool
-MAX Anime (1080p) 🇻🇪	no other link in the pool
-MRTV Sports 🇮🇳	no other link in the pool
+KTV Arabe (1080p) 🇰🇼	kept - worked 2d ago
+KTV Ethraa (1080p) 🇰🇼	kept - worked 3d ago
+KTV News (1080p) 🇰🇼	kept - worked 2d ago
+KTV Sport (1080p) 🇰🇼	kept - worked 6d ago (2. failed day)
+KTV Sport Plus (1080p) 🇰🇼	kept - worked 6d ago
+MAX Anime (1080p) 🇻🇪	kept - worked 6d ago
+MRTV Sports 🇮🇳	kept - worked 3d ago
 Mix Hollywood (1080p) 🇪🇬	no other link in the pool
 Movies Now (576p) 🇮🇳	your own link (my_links.txt) — not touched
 Nagorik HD 🇮🇳	every alternate link failed
@@ -32,19 +32,19 @@ Nagorik TV 🇧🇩	every alternate link failed
 Nat Geo TV	your own link (my_links.txt) — not touched
 Prima Sport PPV 1 🇷🇴	no other link in the pool
 Prima Sport PPV 2 🇷🇴	no other link in the pool
-Roja Movies	no other link in the pool
-SMTV (720p) 🇮🇩	no other link in the pool
+Roja Movies	kept - worked 2d ago
 SONGTV Russia 🇷🇺	no other link in the pool
 STAR MOVIES HD	your own link (my_links.txt) — not touched
+Sat 7 Kids (1080p) 🇨🇾	kept - worked 1d ago
 Sony Sports Ten 3	your own link (my_links.txt) — not touched
 Star Movies Select	your own link (my_links.txt) — not touched
 Stryk TV (1080p) 🇺🇸	every alternate link failed
-Sun Bangla 🇮🇳	every alternate link failed
+Sun Bangla 🇮🇳	kept - worked 2d ago (2. failed day)
 Sun Surya	no other link in the pool
-T Sports 🇧🇩	every alternate link failed
 Ten Sports	your own link (my_links.txt) — not touched
+VIVA Russia (1080p) 🇷🇺	kept - worked 0d ago
 VOX Music TV (1080p) 🇵🇱	no other link in the pool
-XITE Hits UK (1080p) 🇬🇧	every alternate link failed
+XITE Hits UK (1080p) 🇬🇧	kept - worked 5d ago (2. failed day)
 beIN SPORTS 1	your own link (my_links.txt) — not touched
 beIN SPORTS 2	your own link (my_links.txt) — not touched
 beIN SPORTS 3	your own link (my_links.txt) — not touched
