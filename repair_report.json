@@ -1,33 +1,23 @@
 {
   "checked": 551,
-  "changed_lines": 3,
+  "changed_lines": 1,
   "repaired": [
     {
-      "name": "Bangla Vision (720p) 🇧🇩",
-      "old": "https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8",
-      "new": "https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8",
-      "from": "Bangla Vision",
-      "res": "1280x720"
-    },
-    {
-      "name": "Gangaur TV (1080p) 🇮🇳",
-      "old": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
-      "new": "https://cdn.pishow.tv/ott/live/1221/master.m3u8",
-      "from": "Gangaur TV",
-      "res": "1024x576"
-    },
-    {
-      "name": "T Sports 🇧🇩",
-      "old": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts",
-      "new": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-      "from": "T Sports HD",
-      "res": "1280x720"
+      "name": "Music Channel 🇺🇸",
+      "old": "http://media.boni-records.com/index.m3u8",
+      "new": "https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8",
+      "from": "California Music Channel",
+      "res": "1920x1080"
     }
   ],
   "untouched": [
     {
+      "name": "BTV National 🇧🇩",
+      "reason": "kept - worked 1d ago (1. failed day)"
+    },
+    {
       "name": "Channel 16",
-      "reason": "kept - worked 5d ago (2. failed day)"
+      "reason": "every alternate link failed"
     },
     {
       "name": "COLORS BANGLA",
@@ -35,7 +25,7 @@
     },
     {
       "name": "Jalsha Bangla BD",
-      "reason": "kept - worked 2d ago (2. failed day)"
+      "reason": "every alternate link failed"
     },
     {
       "name": "Nagorik HD 🇮🇳",
@@ -47,11 +37,11 @@
     },
     {
       "name": "Sun Bangla 🇮🇳",
-      "reason": "kept - worked 2d ago (2. failed day)"
+      "reason": "every alternate link failed"
     },
     {
       "name": "Channel 5 (Russia) (576p) 🇷🇺",
-      "reason": "kept - worked 5d ago (2. failed day)"
+      "reason": "every alternate link failed"
     },
     {
       "name": "Green Entertainment 🇵🇰",
@@ -59,11 +49,11 @@
     },
     {
       "name": "KTV Arabe (1080p) 🇰🇼",
-      "reason": "kept - worked 2d ago"
+      "reason": "no other link in the pool"
     },
     {
-      "name": "Sun Surya",
-      "reason": "no other link in the pool"
+      "name": "Mei Alai TV (576p) 🇮🇳",
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "AXN Black (Germany) 🇩🇪",
@@ -91,7 +81,7 @@
     },
     {
       "name": "Roja Movies",
-      "reason": "kept - worked 2d ago"
+      "reason": "no other link in the pool"
     },
     {
       "name": "STAR MOVIES HD",
@@ -103,11 +93,7 @@
     },
     {
       "name": "KTV News (1080p) 🇰🇼",
-      "reason": "kept - worked 2d ago"
-    },
-    {
-      "name": "9X Jalwa (1080p) 🇮🇳",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "no other link in the pool"
     },
     {
       "name": "Eska TV (1080p) 🇵🇱",
@@ -116,6 +102,10 @@
     {
       "name": "Eska TV Extra (1080p) 🇵🇱",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "High Vision TV (1080p) [Not 24/7] 🇺🇸",
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "KN Music TV 🇬🇧",
@@ -130,16 +120,16 @@
       "reason": "every alternate link failed"
     },
     {
-      "name": "VIVA Russia (1080p) 🇷🇺",
-      "reason": "kept - worked 0d ago"
-    },
-    {
       "name": "VOX Music TV (1080p) 🇵🇱",
       "reason": "no other link in the pool"
     },
     {
+      "name": "WOX TV (1080p) 🇺🇸",
+      "reason": "kept - worked 1d ago"
+    },
+    {
       "name": "XITE Hits UK (1080p) 🇬🇧",
-      "reason": "kept - worked 5d ago (2. failed day)"
+      "reason": "every alternate link failed"
     },
     {
       "name": "Discovery World (1080p) 🇺🇸",
@@ -174,20 +164,20 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
+      "name": "ESPN2",
+      "reason": "kept - worked 1d ago"
+    },
+    {
       "name": "EuroSport1 🇭🇺",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
       "name": "KTV Sport (1080p) 🇰🇼",
-      "reason": "kept - worked 6d ago (2. failed day)"
+      "reason": "every alternate link failed"
     },
     {
       "name": "KTV Sport Plus (1080p) 🇰🇼",
-      "reason": "kept - worked 6d ago"
-    },
-    {
-      "name": "MRTV Sports 🇮🇳",
-      "reason": "kept - worked 3d ago"
+      "reason": "no other link in the pool"
     },
     {
       "name": "Prima Sport PPV 1 🇷🇴",
@@ -211,7 +201,7 @@
     },
     {
       "name": "MAX Anime (1080p) 🇻🇪",
-      "reason": "kept - worked 6d ago"
+      "reason": "no other link in the pool"
     },
     {
       "name": "Sat 7 Kids (1080p) 🇨🇾",
@@ -219,7 +209,7 @@
     },
     {
       "name": "KTV Ethraa (1080p) 🇰🇼",
-      "reason": "kept - worked 3d ago"
+      "reason": "no other link in the pool"
     }
   ]
 }
