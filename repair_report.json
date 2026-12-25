@@ -1,20 +1,37 @@
 {
   "checked": 551,
-  "changed_lines": 1,
+  "changed_lines": 4,
   "repaired": [
     {
-      "name": "Music Channel 🇺🇸",
-      "old": "http://media.boni-records.com/index.m3u8",
-      "new": "https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8",
-      "from": "California Music Channel",
+      "name": "Maasranga HD BD",
+      "old": "https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8",
+      "new": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
+      "from": "Maasranga TV",
+      "res": "1280x720"
+    },
+    {
+      "name": "KTV Bangla",
+      "old": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
+      "new": "https://stream.ottlive.co.in/ktvbangla/index.m3u8",
+      "from": "KTV Bangla",
       "res": "1920x1080"
+    },
+    {
+      "name": "Euronews 🇬🇧",
+      "old": "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-60089d90f682a3002c348299/?X-Plex-Token=5HDYSdausrhknGtrC9Ui",
+      "new": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8",
+      "from": "Euronews (720p)",
+      "res": "1280x720"
+    },
+    {
+      "name": "Peace TV Bangla",
+      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8",
+      "new": "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=|Referer=https://www.jagobd.com/",
+      "from": "Peace TV Bangla",
+      "res": "?"
     }
   ],
   "untouched": [
-    {
-      "name": "BTV National 🇧🇩",
-      "reason": "kept - worked 1d ago (1. failed day)"
-    },
     {
       "name": "Channel 16",
       "reason": "every alternate link failed"
@@ -52,8 +69,8 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "Mei Alai TV (576p) 🇮🇳",
-      "reason": "kept - worked 1d ago"
+      "name": "Sun Surya",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "AXN Black (Germany) 🇩🇪",
@@ -70,6 +87,10 @@
     {
       "name": "HBO Signature",
       "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "Lollywood HD TV 🇨🇩",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Mix Hollywood (1080p) 🇪🇬",
@@ -104,12 +125,12 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "High Vision TV (1080p) [Not 24/7] 🇺🇸",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "KN Music TV 🇬🇧",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "SMTV (720p) 🇮🇩",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "SONGTV Russia 🇷🇺",
@@ -122,10 +143,6 @@
     {
       "name": "VOX Music TV (1080p) 🇵🇱",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "WOX TV (1080p) 🇺🇸",
-      "reason": "kept - worked 1d ago"
     },
     {
       "name": "XITE Hits UK (1080p) 🇬🇧",
@@ -164,10 +181,6 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "ESPN2",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "EuroSport1 🇭🇺",
       "reason": "your own link (my_links.txt) — not touched"
     },
@@ -178,6 +191,10 @@
     {
       "name": "KTV Sport Plus (1080p) 🇰🇼",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "MRTV Sports 🇮🇳",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Prima Sport PPV 1 🇷🇴",
@@ -202,10 +219,6 @@
     {
       "name": "MAX Anime (1080p) 🇻🇪",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "Sat 7 Kids (1080p) 🇨🇾",
-      "reason": "kept - worked 1d ago"
     },
     {
       "name": "KTV Ethraa (1080p) 🇰🇼",
