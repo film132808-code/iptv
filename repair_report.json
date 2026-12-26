@@ -1,19 +1,26 @@
 {
   "checked": 551,
-  "changed_lines": 2,
+  "changed_lines": 3,
   "repaired": [
     {
-      "name": "NTV Europe 🇧🇩",
-      "old": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8",
-      "new": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8",
-      "from": "NTV Europe",
-      "res": "?"
+      "name": "SA TV",
+      "old": "https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8",
+      "new": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8",
+      "from": "SA TV",
+      "res": "1920x1080"
     },
     {
-      "name": "NDTV (1080p) 🇮🇳",
-      "old": "https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8",
-      "new": "https://web-ndtv24x7-us.akamaized.net/hls/live/2109282/ndtv24x7us/master.m3u8",
-      "from": "NDTV (1080p)",
+      "name": "Kiss TV (1080p) 🇷🇴",
+      "old": "https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8",
+      "new": "https://59253971be783.streamlock.net/KKTV01/livestream/playlist.m3u8",
+      "from": "Kiss Kiss Italia TV",
+      "res": "1280x720"
+    },
+    {
+      "name": "Rock TV (Romania) (720p) 🇷🇴",
+      "old": "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8",
+      "new": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+      "from": "Now Rock",
       "res": "1920x1080"
     }
   ],
@@ -25,10 +32,6 @@
     {
       "name": "COLORS BANGLA",
       "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "Jalsha Bangla BD",
-      "reason": "every alternate link failed"
     },
     {
       "name": "Nagorik HD 🇮🇳",
@@ -56,11 +59,15 @@
     },
     {
       "name": "Mei Alai TV (576p) 🇮🇳",
-      "reason": "kept - worked 0d ago"
+      "reason": "kept - worked 1d ago"
+    },
+    {
+      "name": "Sun Surya",
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "Bangla Plus",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "AXN Black (Germany) 🇩🇪",
@@ -68,6 +75,10 @@
     },
     {
       "name": "AXN White (Poland) (576i) 🇵🇱",
+      "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "HBO",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
@@ -80,7 +91,7 @@
     },
     {
       "name": "Lollywood HD TV 🇨🇩",
-      "reason": "kept - worked 0d ago"
+      "reason": "no other link in the pool"
     },
     {
       "name": "Mix Hollywood (1080p) 🇪🇬",
@@ -107,16 +118,16 @@
       "reason": "no other link in the pool"
     },
     {
+      "name": "9X Jalwa (1080p) 🇮🇳",
+      "reason": "kept - worked 1d ago (1. failed day)"
+    },
+    {
       "name": "Eska TV (1080p) 🇵🇱",
       "reason": "every alternate link failed"
     },
     {
       "name": "Eska TV Extra (1080p) 🇵🇱",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "High Vision TV (1080p) [Not 24/7] 🇺🇸",
-      "reason": "kept - worked 0d ago"
     },
     {
       "name": "KN Music TV 🇬🇧",
@@ -135,10 +146,6 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "WOX TV (1080p) 🇺🇸",
-      "reason": "kept - worked 0d ago"
-    },
-    {
       "name": "XITE Hits UK (1080p) 🇬🇧",
       "reason": "every alternate link failed"
     },
@@ -153,10 +160,6 @@
     {
       "name": "Domashniy (576p) 🇷🇺",
       "reason": "every alternate link failed"
-    },
-    {
-      "name": "Nomad Travel 🇬🇧",
-      "reason": "kept - worked 0d ago"
     },
     {
       "name": "A Sports",
@@ -177,6 +180,10 @@
     {
       "name": "ESPN",
       "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "ESPN2",
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "EuroSport1 🇭🇺",
@@ -213,6 +220,10 @@
     {
       "name": "MAX Anime (1080p) 🇻🇪",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "Sat 7 Kids (1080p) 🇨🇾",
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "KTV Ethraa (1080p) 🇰🇼",
