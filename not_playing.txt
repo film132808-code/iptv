@@ -2,23 +2,23 @@
 A Sports	every alternate link failed
 AXN Black (Germany) 🇩🇪	your own link (my_links.txt) — not touched
 AXN White (Poland) (576i) 🇵🇱	your own link (my_links.txt) — not touched
-Amar Bangla	kept - worked 0d ago (1. failed day)
-Bangla Plus	every alternate link failed
+CNN (720p) 🇺🇸	kept - worked 0d ago (1. failed day)
 COLORS BANGLA	your own link (my_links.txt) — not touched
 Channel 16	every alternate link failed
 Channel 5 (Russia) (576p) 🇷🇺	every alternate link failed
-DBC News 🇧🇩	kept - worked 0d ago (1. failed day)
 Discovery World (1080p) 🇺🇸	your own link (my_links.txt) — not touched
 Disney Channel HD Hindi	your own link (my_links.txt) — not touched
 Domashniy (576p) 🇷🇺	every alternate link failed
 ESPN	your own link (my_links.txt) — not touched
+ESPN2	kept - worked 0d ago
 Eska TV (1080p) 🇵🇱	every alternate link failed
 Eska TV Extra (1080p) 🇵🇱	no other link in the pool
 EuroSport1 🇭🇺	your own link (my_links.txt) — not touched
 Green Entertainment 🇵🇰	every alternate link failed
-HBO	your own link (my_links.txt) — not touched
+HBO 2	your own link (my_links.txt) — not touched
 HBO Hits	your own link (my_links.txt) — not touched
 HBO Signature	your own link (my_links.txt) — not touched
+Jago News 24 🇧🇩	kept - worked 0d ago (1. failed day)
 KN Music TV 🇬🇧	no other link in the pool
 KTV Arabe (1080p) 🇰🇼	no other link in the pool
 KTV Ethraa (1080p) 🇰🇼	no other link in the pool
@@ -26,29 +26,28 @@ KTV News (1080p) 🇰🇼	no other link in the pool
 KTV Sport (1080p) 🇰🇼	every alternate link failed
 KTV Sport Plus (1080p) 🇰🇼	no other link in the pool
 MAX Anime (1080p) 🇻🇪	no other link in the pool
-MRTV Sports 🇮🇳	kept - worked 0d ago
+Madinah Live	kept - worked 0d ago
+Makkah Live	kept - worked 0d ago (1. failed day)
 Mix Hollywood (1080p) 🇪🇬	no other link in the pool
 Movies Now (576p) 🇮🇳	your own link (my_links.txt) — not touched
 Nagorik HD 🇮🇳	every alternate link failed
 Nagorik TV 🇧🇩	every alternate link failed
 Nat Geo TV	your own link (my_links.txt) — not touched
-National Geographic Latin America (1080p) 🇺🇸	your own link (my_links.txt) — not touched
 Peace TV Bangla	every alternate link failed
 Prima Sport PPV 1 🇷🇴	no other link in the pool
 Prima Sport PPV 2 🇷🇴	no other link in the pool
 Roja Movies	no other link in the pool
 SONGTV Russia 🇷🇺	no other link in the pool
 STAR MOVIES HD	your own link (my_links.txt) — not touched
+Sat 7 Kids (1080p) 🇨🇾	kept - worked 0d ago
 Sony Sports Ten 3	your own link (my_links.txt) — not touched
 Star Movies Select	your own link (my_links.txt) — not touched
 Stryk TV (1080p) 🇺🇸	every alternate link failed
 Sun Bangla 🇮🇳	every alternate link failed
-Sun Surya	kept - worked 1d ago
+Sun Surya	no other link in the pool
 Ten Sports	your own link (my_links.txt) — not touched
 VOX Music TV (1080p) 🇵🇱	no other link in the pool
 XITE Hits UK (1080p) 🇬🇧	every alternate link failed
-ZB Cinema (1080p) 🇮🇳	kept - worked 0d ago (1. failed day)
-ZB Music (720p) 🇮🇳	kept - worked 0d ago (1. failed day)
 ZEE BANGLA	your own link (my_links.txt) — not touched
 beIN SPORTS 1	your own link (my_links.txt) — not touched
 beIN SPORTS 2	your own link (my_links.txt) — not touched
