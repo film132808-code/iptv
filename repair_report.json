@@ -3,25 +3,25 @@
   "changed_lines": 3,
   "repaired": [
     {
-      "name": "Zee Marathi HD (720p) 🇮🇳",
-      "old": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8",
-      "new": "https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
-      "from": "Zee Kannada",
-      "res": "1280x720"
-    },
-    {
-      "name": "KTV Bangla",
-      "old": "https://stream.ottlive.co.in/ktvbangla/index.m3u8",
-      "new": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
-      "from": "KTV Bangla",
-      "res": "1280x720"
-    },
-    {
-      "name": "M Sports (1080p) 🇵🇰",
-      "old": "https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.m3u8",
-      "new": "https://cdn.rabta.stream/M-Sports/index.m3u8",
-      "from": "M Sports",
+      "name": "SA TV",
+      "old": "https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8",
+      "new": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8",
+      "from": "SA TV",
       "res": "1920x1080"
+    },
+    {
+      "name": "Somoy TV 🇧🇩",
+      "old": "https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8",
+      "new": "https://tvsen6.aynaott.com/4XcqdofghuAsds/index.m3u8",
+      "from": "Somoy TV",
+      "res": "1280x720"
+    },
+    {
+      "name": "T Sports 🇧🇩",
+      "old": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+      "new": "https://tvsen5.aynaott.com/TndtrtnASGfsdh/index.m3u8",
+      "from": "T Sports HD",
+      "res": "1280x720"
     }
   ],
   "untouched": [
@@ -66,11 +66,27 @@
       "reason": "no other link in the pool"
     },
     {
+      "name": "Amar Bangla",
+      "reason": "kept - worked 0d ago (1. failed day)"
+    },
+    {
+      "name": "Amar Bangla Digital",
+      "reason": "kept - worked 0d ago (1. failed day)"
+    },
+    {
+      "name": "ZB Cinema (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago (1. failed day)"
+    },
+    {
       "name": "AXN Black (Germany) 🇩🇪",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
       "name": "AXN White (Poland) (576i) 🇵🇱",
+      "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "HBO",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
@@ -80,6 +96,10 @@
     {
       "name": "HBO Signature",
       "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "Lollywood HD TV 🇨🇩",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Mix Hollywood (1080p) 🇪🇬",
@@ -98,12 +118,12 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "Somoy TV 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "name": "ABN News (360p) 🇵🇰",
+      "reason": "no other link in the pool"
     },
     {
-      "name": "ABN News (360p) 🇵🇰",
-      "reason": "kept - worked 1d ago"
+      "name": "CNN (720p) 🇺🇸",
+      "reason": "kept - worked 0d ago (1. failed day)"
     },
     {
       "name": "KTV News (1080p) 🇰🇼",
@@ -122,7 +142,7 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "RTV Vida (1080p) 🇪🇸",
+      "name": "Mon Bangla",
       "reason": "kept - worked 0d ago (1. failed day)"
     },
     {
@@ -198,10 +218,6 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "T Sports 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
-    },
-    {
       "name": "Ten Sports",
       "reason": "your own link (my_links.txt) — not touched"
     },
@@ -214,16 +230,12 @@
       "reason": "no other link in the pool"
     },
     {
+      "name": "ZB Cartoon (1080p) 🇮🇳",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "KTV Ethraa (1080p) 🇰🇼",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "Makkah Live",
-      "reason": "kept - worked 0d ago (1. failed day)"
-    },
-    {
-      "name": "Madinah Live",
-      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Peace TV Bangla",
