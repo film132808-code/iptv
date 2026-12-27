@@ -1,6 +1,6 @@
 # link did not answer today — the channel stays in the list
 A Sports	every alternate link failed
-ABN News (360p) 🇵🇰	kept - worked 1d ago (1. failed day)
+ABN News (360p) 🇵🇰	kept - worked 1d ago
 AXN Black (Germany) 🇩🇪	your own link (my_links.txt) — not touched
 AXN White (Poland) (576i) 🇵🇱	your own link (my_links.txt) — not touched
 COLORS BANGLA	your own link (my_links.txt) — not touched
@@ -10,7 +10,6 @@ Discovery World (1080p) 🇺🇸	your own link (my_links.txt) — not touched
 Disney Channel HD Hindi	your own link (my_links.txt) — not touched
 Domashniy (576p) 🇷🇺	every alternate link failed
 ESPN	your own link (my_links.txt) — not touched
-ESPN2	kept - worked 1d ago
 Eska TV (1080p) 🇵🇱	every alternate link failed
 Eska TV Extra (1080p) 🇵🇱	no other link in the pool
 EuroSport1 🇭🇺	your own link (my_links.txt) — not touched
@@ -24,7 +23,8 @@ KTV News (1080p) 🇰🇼	no other link in the pool
 KTV Sport (1080p) 🇰🇼	every alternate link failed
 KTV Sport Plus (1080p) 🇰🇼	no other link in the pool
 MAX Anime (1080p) 🇻🇪	no other link in the pool
-Manoranjan Grand (720p) 🇮🇳	kept - worked 1d ago
+Madinah Live	kept - worked 0d ago
+Makkah Live	kept - worked 0d ago (1. failed day)
 Mix Hollywood (1080p) 🇪🇬	no other link in the pool
 Movies Now (576p) 🇮🇳	your own link (my_links.txt) — not touched
 Nagorik HD 🇮🇳	every alternate link failed
@@ -33,14 +33,16 @@ Nat Geo TV	your own link (my_links.txt) — not touched
 Peace TV Bangla	every alternate link failed
 Prima Sport PPV 1 🇷🇴	no other link in the pool
 Prima Sport PPV 2 🇷🇴	no other link in the pool
-Roja Movies	no other link in the pool
+RTV Vida (1080p) 🇪🇸	kept - worked 0d ago (1. failed day)
 SONGTV Russia 🇷🇺	no other link in the pool
 STAR MOVIES HD	your own link (my_links.txt) — not touched
+Somoy TV 🇧🇩	kept - worked 0d ago (1. failed day)
 Sony Sports Ten 3	your own link (my_links.txt) — not touched
 Star Movies Select	your own link (my_links.txt) — not touched
 Stryk TV (1080p) 🇺🇸	every alternate link failed
 Sun Bangla 🇮🇳	every alternate link failed
 Sun Surya	no other link in the pool
+T Sports 🇧🇩	kept - worked 0d ago (1. failed day)
 Ten Sports	your own link (my_links.txt) — not touched
 VOX Music TV (1080p) 🇵🇱	no other link in the pool
 XITE Hits UK (1080p) 🇬🇧	every alternate link failed

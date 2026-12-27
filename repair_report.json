@@ -1,7 +1,29 @@
 {
   "checked": 551,
-  "changed_lines": 0,
-  "repaired": [],
+  "changed_lines": 3,
+  "repaired": [
+    {
+      "name": "Zee Marathi HD (720p) 🇮🇳",
+      "old": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8",
+      "new": "https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+      "from": "Zee Kannada",
+      "res": "1280x720"
+    },
+    {
+      "name": "KTV Bangla",
+      "old": "https://stream.ottlive.co.in/ktvbangla/index.m3u8",
+      "new": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
+      "from": "KTV Bangla",
+      "res": "1280x720"
+    },
+    {
+      "name": "M Sports (1080p) 🇵🇰",
+      "old": "https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.m3u8",
+      "new": "https://cdn.rabta.stream/M-Sports/index.m3u8",
+      "from": "M Sports",
+      "res": "1920x1080"
+    }
+  ],
   "untouched": [
     {
       "name": "Channel 16",
@@ -60,20 +82,12 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "Manoranjan Grand (720p) 🇮🇳",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "Mix Hollywood (1080p) 🇪🇬",
       "reason": "no other link in the pool"
     },
     {
       "name": "Movies Now (576p) 🇮🇳",
       "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "Roja Movies",
-      "reason": "no other link in the pool"
     },
     {
       "name": "STAR MOVIES HD",
@@ -84,8 +98,12 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
+      "name": "Somoy TV 🇧🇩",
+      "reason": "kept - worked 0d ago (1. failed day)"
+    },
+    {
       "name": "ABN News (360p) 🇵🇰",
-      "reason": "kept - worked 1d ago (1. failed day)"
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "KTV News (1080p) 🇰🇼",
@@ -102,6 +120,10 @@
     {
       "name": "KN Music TV 🇬🇧",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "RTV Vida (1080p) 🇪🇸",
+      "reason": "kept - worked 0d ago (1. failed day)"
     },
     {
       "name": "SONGTV Russia 🇷🇺",
@@ -152,10 +174,6 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "ESPN2",
-      "reason": "kept - worked 1d ago"
-    },
-    {
       "name": "EuroSport1 🇭🇺",
       "reason": "your own link (my_links.txt) — not touched"
     },
@@ -180,6 +198,10 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
+      "name": "T Sports 🇧🇩",
+      "reason": "kept - worked 0d ago (1. failed day)"
+    },
+    {
       "name": "Ten Sports",
       "reason": "your own link (my_links.txt) — not touched"
     },
@@ -194,6 +216,14 @@
     {
       "name": "KTV Ethraa (1080p) 🇰🇼",
       "reason": "no other link in the pool"
+    },
+    {
+      "name": "Makkah Live",
+      "reason": "kept - worked 0d ago (1. failed day)"
+    },
+    {
+      "name": "Madinah Live",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Peace TV Bangla",
