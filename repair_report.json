@@ -1,33 +1,166 @@
 {
   "checked": 551,
-  "changed_lines": 3,
+  "changed_lines": 22,
   "repaired": [
     {
-      "name": "Deepto TV 🇧🇩",
-      "old": "https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8",
-      "new": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
-      "from": "Deepto TV",
+      "name": "Ananda TV (720p) 🇧🇩",
+      "old": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8",
+      "new": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8",
+      "from": "Ananda TV",
+      "res": "?"
+    },
+    {
+      "name": "ATN Bangla UK 🇧🇩",
+      "old": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
+      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
+      "from": "ATN Bangla UK",
+      "res": "?"
+    },
+    {
+      "name": "Bangla Vision (720p) 🇧🇩",
+      "old": "https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8",
+      "new": "https://tvsen5.aynaott.com/tgUzrtunAFgdFb/index.m3u8",
+      "from": "Bangla Vision",
+      "res": "1280x720"
+    },
+    {
+      "name": "Boishakhi TV",
+      "old": "https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8",
+      "new": "https://tvsen6.aynaott.com/AfafgAdoetRtWZ/index.m3u8",
+      "from": "Boishakhi TV",
+      "res": "1280x720"
+    },
+    {
+      "name": "Channel S (Bangladesh) (720p) 🇧🇩",
+      "old": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8",
+      "new": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8",
+      "from": "Channel S",
+      "res": "?"
+    },
+    {
+      "name": "Gazi TV (720p) 🇧🇩",
+      "old": "https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8",
+      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8",
+      "from": "G TV",
+      "res": "?"
+    },
+    {
+      "name": "My TV (Bangladesh) (480p) 🇧🇩",
+      "old": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
+      "new": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8",
+      "from": "My TV",
+      "res": "?"
+    },
+    {
+      "name": "NTV (Bangladesh) (720p) 🇧🇩",
+      "old": "https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8",
+      "new": "https://tvsen5.aynaott.com/xV4jEfdbtundrd/index.m3u8",
+      "from": "NTV",
+      "res": "1280x720"
+    },
+    {
+      "name": "NTV Europe 🇧🇩",
+      "old": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8",
+      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/tracks-v1a1/mono.ts.m3u8",
+      "from": "NTV EUROPE",
       "res": "?"
     },
     {
       "name": "SA TV",
-      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8",
-      "new": "https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8",
+      "old": "https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8",
+      "new": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8",
       "from": "SA TV",
+      "res": "?"
+    },
+    {
+      "name": "Channel 5 (Russia) (576p) 🇷🇺",
+      "old": "https://tvsen6.aynaott.com/fox5dfjusdruj/index.m3u8",
+      "new": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/musicbangla.stream/playlist.m3u8",
+      "from": "Channel 5",
+      "res": "?"
+    },
+    {
+      "name": "Public 4K TV HD 🇳🇵",
+      "old": "http://103.180.240.141:8080/hls/main1/playlist.m3u8",
+      "new": "https://fta.ektv.in/live/241/master.m3u8",
+      "from": "Public TV (576p)",
+      "res": "720x576"
+    },
+    {
+      "name": "DBC News 🇧🇩",
+      "old": "https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8",
+      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8",
+      "from": "DBC News",
+      "res": "?"
+    },
+    {
+      "name": "Ekattor TV 🇧🇩",
+      "old": "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8",
+      "new": "https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8",
+      "from": "Ekattor TV",
       "res": "1280x720"
     },
     {
-      "name": "Manoranjan TV (720p) 🇮🇳",
-      "old": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
-      "new": "https://cdn.pishow.tv/ott/live/1474/master.m3u8",
-      "from": "Manoranjan Prime",
-      "res": "1024x576"
+      "name": "Jago News 24 🇧🇩",
+      "old": "https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8",
+      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8",
+      "from": "Jago News 24",
+      "res": "?"
+    },
+    {
+      "name": "Somoy TV 🇧🇩",
+      "old": "https://tvsen6.aynaott.com/4XcqdofghuAsds/index.m3u8",
+      "new": "https://tvsen6.aynaott.com/4XcqdofghBNGSfbf/index.m3u8",
+      "from": "Somoy TV",
+      "res": "1280x720"
+    },
+    {
+      "name": "NDTV (1080p) 🇮🇳",
+      "old": "https://web-ndtv24x7-us.akamaized.net/hls/live/2109282/ndtv24x7us/master.m3u8",
+      "new": "https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8",
+      "from": "NDTV KB",
+      "res": "1920x1080"
+    },
+    {
+      "name": "Gazi TV 🇧🇩",
+      "old": "https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8",
+      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8",
+      "from": "G TV",
+      "res": "?"
+    },
+    {
+      "name": "T Sports 🇧🇩",
+      "old": "https://tvsen5.aynaott.com/TndtrtnASGfsdh/index.m3u8",
+      "new": "https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/index.m3u8",
+      "from": "T Sports HD",
+      "res": "1280x720"
+    },
+    {
+      "name": "Iqra Bangla (576p) 🇬🇧",
+      "old": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8",
+      "new": "https://tvsen5.aynaott.com/iqrabangla/index.m3u8",
+      "from": "Iqra Bangla",
+      "res": "?"
+    },
+    {
+      "name": "Peace TV Bangla",
+      "old": "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=|Referer=https://www.jagobd.com/",
+      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8",
+      "from": "Peace TV Bangla",
+      "res": "?"
+    },
+    {
+      "name": "Saudi Quran TV",
+      "old": "http://m.live.net.sa:1935/live/quran/playlist.m3u8",
+      "new": "https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8",
+      "from": "Saudi Quran",
+      "res": "1280x720"
     }
   ],
   "untouched": [
     {
-      "name": "Channel 16",
-      "reason": "every alternate link failed"
+      "name": "BTV Chattogram 🇧🇩",
+      "reason": "kept - worked 0d ago (1. failed day)"
     },
     {
       "name": "COLORS BANGLA",
@@ -50,10 +183,6 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "Channel 5 (Russia) (576p) 🇷🇺",
-      "reason": "every alternate link failed"
-    },
-    {
       "name": "Green Entertainment 🇵🇰",
       "reason": "every alternate link failed"
     },
@@ -66,15 +195,15 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "AXN Black (Germany) 🇩🇪",
-      "reason": "your own link (my_links.txt) — not touched"
+      "name": "Bangla Plus",
+      "reason": "kept - worked 0d ago (1. failed day)"
+    },
+    {
+      "name": "American Horrors (480p) 🇺🇸",
+      "reason": "kept - worked 0d ago"
     },
     {
       "name": "AXN White (Poland) (576i) 🇵🇱",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "HBO",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
@@ -84,10 +213,6 @@
     {
       "name": "HBO Signature",
       "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "Lollywood HD TV 🇨🇩",
-      "reason": "kept - worked 1d ago"
     },
     {
       "name": "Mix Hollywood (1080p) 🇪🇬",
@@ -104,6 +229,10 @@
     {
       "name": "Star Movies Select",
       "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "CBS News 24/7 🇺🇸",
+      "reason": "kept - worked 0d ago (1. failed day)"
     },
     {
       "name": "KTV News (1080p) 🇰🇼",
@@ -130,16 +259,16 @@
       "reason": "every alternate link failed"
     },
     {
+      "name": "VIVA Russia (1080p) 🇷🇺",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "VOX Music TV (1080p) 🇵🇱",
       "reason": "no other link in the pool"
     },
     {
       "name": "XITE Hits UK (1080p) 🇬🇧",
       "reason": "every alternate link failed"
-    },
-    {
-      "name": "Discovery World (1080p) 🇺🇸",
-      "reason": "your own link (my_links.txt) — not touched"
     },
     {
       "name": "Nat Geo TV",
@@ -186,6 +315,10 @@
       "reason": "no other link in the pool"
     },
     {
+      "name": "MRTV Sports 🇮🇳",
+      "reason": "kept - worked 0d ago"
+    },
+    {
       "name": "Prima Sport PPV 1 🇷🇴",
       "reason": "no other link in the pool"
     },
@@ -210,16 +343,12 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "Sat 7 Kids (1080p) 🇨🇾",
-      "reason": "kept - worked 1d ago"
+      "name": "Deen TV Bangla",
+      "reason": "kept - worked 0d ago (1. failed day)"
     },
     {
       "name": "KTV Ethraa (1080p) 🇰🇼",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "Peace TV Bangla",
-      "reason": "every alternate link failed"
     }
   ]
 }
