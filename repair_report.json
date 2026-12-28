@@ -3,25 +3,25 @@
   "changed_lines": 3,
   "repaired": [
     {
+      "name": "Deepto TV 🇧🇩",
+      "old": "https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8",
+      "new": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
+      "from": "Deepto TV",
+      "res": "?"
+    },
+    {
       "name": "SA TV",
-      "old": "https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8",
-      "new": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8",
+      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8",
+      "new": "https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8",
       "from": "SA TV",
-      "res": "1920x1080"
-    },
-    {
-      "name": "Somoy TV 🇧🇩",
-      "old": "https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8",
-      "new": "https://tvsen6.aynaott.com/4XcqdofghuAsds/index.m3u8",
-      "from": "Somoy TV",
       "res": "1280x720"
     },
     {
-      "name": "T Sports 🇧🇩",
-      "old": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-      "new": "https://tvsen5.aynaott.com/TndtrtnASGfsdh/index.m3u8",
-      "from": "T Sports HD",
-      "res": "1280x720"
+      "name": "Manoranjan TV (720p) 🇮🇳",
+      "old": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
+      "new": "https://cdn.pishow.tv/ott/live/1474/master.m3u8",
+      "from": "Manoranjan Prime",
+      "res": "1024x576"
     }
   ],
   "untouched": [
@@ -66,18 +66,6 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "Amar Bangla",
-      "reason": "kept - worked 0d ago (1. failed day)"
-    },
-    {
-      "name": "Amar Bangla Digital",
-      "reason": "kept - worked 0d ago (1. failed day)"
-    },
-    {
-      "name": "ZB Cinema (1080p) 🇮🇳",
-      "reason": "kept - worked 0d ago (1. failed day)"
-    },
-    {
       "name": "AXN Black (Germany) 🇩🇪",
       "reason": "your own link (my_links.txt) — not touched"
     },
@@ -99,7 +87,7 @@
     },
     {
       "name": "Lollywood HD TV 🇨🇩",
-      "reason": "kept - worked 0d ago"
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "Mix Hollywood (1080p) 🇪🇬",
@@ -118,14 +106,6 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "ABN News (360p) 🇵🇰",
-      "reason": "no other link in the pool"
-    },
-    {
-      "name": "CNN (720p) 🇺🇸",
-      "reason": "kept - worked 0d ago (1. failed day)"
-    },
-    {
       "name": "KTV News (1080p) 🇰🇼",
       "reason": "no other link in the pool"
     },
@@ -140,10 +120,6 @@
     {
       "name": "KN Music TV 🇬🇧",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "Mon Bangla",
-      "reason": "kept - worked 0d ago (1. failed day)"
     },
     {
       "name": "SONGTV Russia 🇷🇺",
@@ -194,6 +170,10 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
+      "name": "ESPN2",
+      "reason": "kept - worked 1d ago"
+    },
+    {
       "name": "EuroSport1 🇭🇺",
       "reason": "your own link (my_links.txt) — not touched"
     },
@@ -230,8 +210,8 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "ZB Cartoon (1080p) 🇮🇳",
-      "reason": "kept - worked 0d ago"
+      "name": "Sat 7 Kids (1080p) 🇨🇾",
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "KTV Ethraa (1080p) 🇰🇼",
