@@ -1,19 +1,20 @@
 # link did not answer today — the channel stays in the list
-ABN News (360p) 🇵🇰	kept - worked 1d ago
 AXN White (Poland) (576i) 🇵🇱	your own link (my_links.txt) — not touched
-BTV Chattogram 🇧🇩	kept - worked 1d ago (2. failed day)
-CBS News 24/7 🇺🇸	kept - worked 1d ago (2. failed day)
+BTV Chattogram 🇧🇩	every alternate link failed
+Bandamax (1080p) 🇲🇽	kept - worked 0d ago
+CBS News 24/7 🇺🇸	every alternate link failed
 COLORS BANGLA	your own link (my_links.txt) — not touched
 Disney Channel HD Hindi	your own link (my_links.txt) — not touched
+Disney Jr. Latin America North HD (1080p) 🇲🇽	your own link (my_links.txt) — not touched
 Domashniy (576p) 🇷🇺	every alternate link failed
 ESPN	your own link (my_links.txt) — not touched
 Eska TV (1080p) 🇵🇱	every alternate link failed
 Eska TV Extra (1080p) 🇵🇱	no other link in the pool
 EuroSport1 🇭🇺	your own link (my_links.txt) — not touched
+FOX Central (1080p) 🇲🇽	kept - worked 0d ago
 Green Entertainment 🇵🇰	every alternate link failed
 HBO Hits	your own link (my_links.txt) — not touched
 HBO Signature	your own link (my_links.txt) — not touched
-Hallmark Mystery (720p) [Geo-blocked] 🇺🇸	kept - worked 1d ago
 KN Music TV 🇬🇧	no other link in the pool
 KTV Arabe (1080p) 🇰🇼	no other link in the pool
 KTV Ethraa (1080p) 🇰🇼	no other link in the pool
@@ -21,7 +22,7 @@ KTV News (1080p) 🇰🇼	no other link in the pool
 KTV Sport (1080p) 🇰🇼	every alternate link failed
 KTV Sport Plus (1080p) 🇰🇼	no other link in the pool
 MAX Anime (1080p) 🇻🇪	no other link in the pool
-MRTV Sports 🇮🇳	kept - worked 1d ago
+MRTV Sports 🇮🇳	no other link in the pool
 Mix Hollywood (1080p) 🇪🇬	no other link in the pool
 Movies Now (576p) 🇮🇳	your own link (my_links.txt) — not touched
 Nagorik HD 🇮🇳	every alternate link failed
@@ -38,6 +39,7 @@ Sun Bangla 🇮🇳	every alternate link failed
 Sun Surya	no other link in the pool
 TLC (India)	your own link (my_links.txt) — not touched
 Ten Sports	your own link (my_links.txt) — not touched
+VIVA Russia (1080p) 🇷🇺	kept - worked 0d ago
 VOX Music TV (1080p) 🇵🇱	no other link in the pool
 XITE Hits UK (1080p) 🇬🇧	every alternate link failed
 ZEE BANGLA	your own link (my_links.txt) — not touched
