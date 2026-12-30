@@ -1,40 +1,33 @@
 {
   "checked": 551,
-  "changed_lines": 5,
+  "changed_lines": 4,
   "repaired": [
     {
-      "name": "Colors (576p) 🇮🇳",
-      "old": "https://master-proxy.wispy-boat-fc77.workers.dev/?url=http%3A%2F%2Fmaxotts.maxdigitaltv.com%2Fx-media%2FC45%2Fmaster.m3u8",
-      "new": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8",
-      "from": "Colors",
-      "res": "704x396"
+      "name": "Channel 9 🇧🇩",
+      "old": "https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8",
+      "new": "https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8",
+      "from": "Channel 9",
+      "res": "?"
     },
     {
-      "name": "News18 India (1080p) 🇮🇳",
-      "old": "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8",
-      "new": "https://amg01448-samsungin-news18india-samsungin-ad-gx.amagi.tv/ts-ap-s1-n1/playlist/amg01448-samsungin-news18india-samsungin/playlist.m3u8",
-      "from": "News18 India",
+      "name": "News 24 🇧🇩",
+      "old": "https://cdn.pishow.tv/ott/live/253/master.m3u8",
+      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/news24local.stream/tracks-v1a1/mono.m3u8",
+      "from": "News 24 HD",
+      "res": "?"
+    },
+    {
+      "name": "Ultimate TV (1080p) 🇮🇳",
+      "old": "https://mumbai-edge.smartplaytv.in/utv/index.m3u8",
+      "new": "https://stream.ottlive.co.in/utvtamil/index.m3u8",
+      "from": "Ultimate TV",
       "res": "1920x1080"
     },
     {
-      "name": "DD Kisan (720p) 🇮🇳",
-      "old": "https://cdn.pishow.tv/ott/live/9/master.m3u8",
-      "new": "https://cdn.pishow.tv/ott/live/223/master.m3u8",
-      "from": "DD Kisan (576p)",
-      "res": "1024x576"
-    },
-    {
       "name": "Deen TV Bangla",
-      "old": "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8?wmsAuthSign=hady|referer=https://tvz.jagobd.com/",
-      "new": "https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8",
+      "old": "https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8",
+      "new": "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8?wmsAuthSign=hady|referer=https://tvz.jagobd.com/",
       "from": "Deen TV",
-      "res": "768x432"
-    },
-    {
-      "name": "Iqra Bangla (576p) 🇬🇧",
-      "old": "https://tvsen5.aynaott.com/iqrabangla/index.m3u8",
-      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/playlist.m3u8",
-      "from": "IQRA Bangla",
       "res": "?"
     }
   ],
@@ -113,7 +106,7 @@
     },
     {
       "name": "Bandamax (1080p) 🇲🇽",
-      "reason": "kept - worked 0d ago"
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "Eska TV (1080p) 🇵🇱",
@@ -137,7 +130,7 @@
     },
     {
       "name": "VIVA Russia (1080p) 🇷🇺",
-      "reason": "kept - worked 0d ago"
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "VOX Music TV (1080p) 🇵🇱",
@@ -148,12 +141,24 @@
       "reason": "every alternate link failed"
     },
     {
+      "name": "Animal Planet (United States) (720p) 🇺🇸",
+      "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "DD Kisan (720p) 🇮🇳",
+      "reason": "no other link in the pool"
+    },
+    {
       "name": "Nat Geo TV",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
       "name": "Domashniy (576p) 🇷🇺",
       "reason": "every alternate link failed"
+    },
+    {
+      "name": "Outdoor Channel (1080p) 🇺🇸",
+      "reason": "kept - worked 1d ago (1. failed day)"
     },
     {
       "name": "TLC (India)",
@@ -181,7 +186,7 @@
     },
     {
       "name": "FOX Central (1080p) 🇲🇽",
-      "reason": "kept - worked 0d ago"
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "KTV Sport (1080p) 🇰🇼",
@@ -189,10 +194,6 @@
     },
     {
       "name": "KTV Sport Plus (1080p) 🇰🇼",
-      "reason": "no other link in the pool"
-    },
-    {
-      "name": "MRTV Sports 🇮🇳",
       "reason": "no other link in the pool"
     },
     {
@@ -213,10 +214,6 @@
     },
     {
       "name": "Disney Channel HD Hindi",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "Disney Jr. Latin America North HD (1080p) 🇲🇽",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
