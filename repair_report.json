@@ -1,34 +1,13 @@
 {
   "checked": 551,
-  "changed_lines": 4,
+  "changed_lines": 1,
   "repaired": [
     {
-      "name": "Bangla Vision (720p) 🇧🇩",
-      "old": "https://tvsen5.aynaott.com/tgUzrtunAFgdFb/index.m3u8",
-      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglav000.stream/tracks-v1a1/mono.m3u8",
-      "from": "Bangla Vision",
-      "res": "?"
-    },
-    {
-      "name": "Boishakhi TV",
-      "old": "https://tvsen6.aynaott.com/AfafgAdoetRtWZ/index.m3u8",
-      "new": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/boishakhitv-org.stream/playlist.m3u8",
-      "from": "BOISHAKHI TV HD",
-      "res": "?"
-    },
-    {
-      "name": "NTV (Bangladesh) (720p) 🇧🇩",
-      "old": "https://tvsen5.aynaott.com/xV4jEfdbtundrd/index.m3u8",
-      "new": "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8?wmsAuthSign=hady|referer=https://tvz.jagobd.com/",
-      "from": "NTV",
-      "res": "?"
-    },
-    {
-      "name": "Asianet Middle East (576p) 🇮🇳",
-      "old": "https://fta.ektv.in/live/697/master.m3u8",
-      "new": "https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8",
-      "from": "Asianet Middle East",
-      "res": "1280x720"
+      "name": "Warner Channel South 🇦🇷",
+      "old": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8",
+      "new": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
+      "from": "Warner Channel Mexico",
+      "res": "1920x1080"
     }
   ],
   "untouched": [
@@ -65,20 +44,12 @@
       "reason": "no other link in the pool"
     },
     {
-      "name": "Sun Surya",
-      "reason": "no other link in the pool"
-    },
-    {
-      "name": "AXN Black (Germany) 🇩🇪",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
       "name": "AXN White (Poland) (576i) 🇵🇱",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
-      "name": "HBO",
-      "reason": "your own link (my_links.txt) — not touched"
+      "name": "Hallmark Mystery (720p) [Geo-blocked] 🇺🇸",
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "HBO Hits",
@@ -125,6 +96,10 @@
       "reason": "no other link in the pool"
     },
     {
+      "name": "High Vision TV (1080p) [Not 24/7] 🇺🇸",
+      "reason": "kept - worked 1d ago"
+    },
+    {
       "name": "KN Music TV 🇬🇧",
       "reason": "no other link in the pool"
     },
@@ -145,6 +120,10 @@
       "reason": "no other link in the pool"
     },
     {
+      "name": "WOX TV (1080p) 🇺🇸",
+      "reason": "kept - worked 1d ago"
+    },
+    {
       "name": "XITE Hits UK (1080p) 🇬🇧",
       "reason": "every alternate link failed"
     },
@@ -158,7 +137,7 @@
     },
     {
       "name": "Outdoor Channel (1080p) 🇺🇸",
-      "reason": "kept - worked 1d ago (2. failed day)"
+      "reason": "every alternate link failed"
     },
     {
       "name": "TLC (India)",
@@ -179,6 +158,10 @@
     {
       "name": "ESPN",
       "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "ESPN2",
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "EuroSport1 🇭🇺",
@@ -210,7 +193,7 @@
     },
     {
       "name": "T Sports 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "Ten Sports",
@@ -218,10 +201,6 @@
     },
     {
       "name": "Disney Channel HD Hindi",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "Disney Jr. Latin America North HD (1080p) 🇲🇽",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {

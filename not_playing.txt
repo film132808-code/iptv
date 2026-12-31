@@ -1,22 +1,22 @@
 # link did not answer today — the channel stays in the list
-AXN Black (Germany) 🇩🇪	your own link (my_links.txt) — not touched
 AXN White (Poland) (576i) 🇵🇱	your own link (my_links.txt) — not touched
 BTV Chattogram 🇧🇩	every alternate link failed
 Bandamax (1080p) 🇲🇽	no other link in the pool
 CBS News 24/7 🇺🇸	every alternate link failed
 COLORS BANGLA	your own link (my_links.txt) — not touched
 Disney Channel HD Hindi	your own link (my_links.txt) — not touched
-Disney Jr. Latin America North HD (1080p) 🇲🇽	your own link (my_links.txt) — not touched
 Domashniy (576p) 🇷🇺	every alternate link failed
 ESPN	your own link (my_links.txt) — not touched
+ESPN2	kept - worked 1d ago
 Eska TV (1080p) 🇵🇱	every alternate link failed
 Eska TV Extra (1080p) 🇵🇱	no other link in the pool
 EuroSport1 🇭🇺	your own link (my_links.txt) — not touched
 FOX Central (1080p) 🇲🇽	no other link in the pool
 Green Entertainment 🇵🇰	every alternate link failed
-HBO	your own link (my_links.txt) — not touched
 HBO Hits	your own link (my_links.txt) — not touched
 HBO Signature	your own link (my_links.txt) — not touched
+Hallmark Mystery (720p) [Geo-blocked] 🇺🇸	kept - worked 1d ago
+High Vision TV (1080p) [Not 24/7] 🇺🇸	kept - worked 1d ago
 KN Music TV 🇬🇧	no other link in the pool
 KTV Arabe (1080p) 🇰🇼	no other link in the pool
 KTV Ethraa (1080p) 🇰🇼	no other link in the pool
@@ -29,7 +29,7 @@ Movies Now (576p) 🇮🇳	your own link (my_links.txt) — not touched
 Nagorik HD 🇮🇳	every alternate link failed
 Nagorik TV 🇧🇩	every alternate link failed
 Nat Geo TV	your own link (my_links.txt) — not touched
-Outdoor Channel (1080p) 🇺🇸	kept - worked 1d ago (2. failed day)
+Outdoor Channel (1080p) 🇺🇸	every alternate link failed
 Prima Sport PPV 1 🇷🇴	no other link in the pool
 Prima Sport PPV 2 🇷🇴	no other link in the pool
 SONGTV Russia 🇷🇺	no other link in the pool
@@ -38,12 +38,12 @@ Sony Sports Ten 3	your own link (my_links.txt) — not touched
 Star Movies Select	your own link (my_links.txt) — not touched
 Stryk TV (1080p) 🇺🇸	every alternate link failed
 Sun Bangla 🇮🇳	every alternate link failed
-Sun Surya	no other link in the pool
-T Sports 🇧🇩	kept - worked 0d ago (1. failed day)
+T Sports 🇧🇩	kept - worked 1d ago (2. failed day)
 TLC (India)	your own link (my_links.txt) — not touched
 Ten Sports	your own link (my_links.txt) — not touched
 VIVA Russia (1080p) 🇷🇺	no other link in the pool
 VOX Music TV (1080p) 🇵🇱	no other link in the pool
+WOX TV (1080p) 🇺🇸	kept - worked 1d ago
 XITE Hits UK (1080p) 🇬🇧	every alternate link failed
 ZEE BANGLA	your own link (my_links.txt) — not touched
 beIN SPORTS 1	your own link (my_links.txt) — not touched
