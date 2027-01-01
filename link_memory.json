@@ -76,9 +76,8 @@
 "fail": 0
 },
 "https://meialai.iptelevishion.com/meialai/2/index.m3u8": {
-"ok": "2026-12-31",
-"fail": 2,
-"last_fail": "2027-01-01"
+"ok": "2027-01-01",
+"fail": 0
 },
 "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8": {
 "ok": "2027-01-01",
@@ -110,13 +109,12 @@
 },
 "https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8": {
-"ok": "2026-12-31",
-"fail": 1,
-"last_fail": "2027-01-01"
+"ok": "2027-01-01",
+"fail": 0
 },
 "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8": {
 "ok": "2027-01-01",
@@ -180,7 +178,8 @@
 },
 "https://e.siar.us/live/smtv.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8": {
 "ok": "2027-01-01",
@@ -236,7 +235,7 @@
 },
 "http://27.124.71.27/beIN_Sports_1/index.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8": {
@@ -405,7 +404,8 @@
 },
 "https://mrtvott.com/cache/MRTV-SPORT/master.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8": {
 "ok": "2027-01-01",
@@ -565,7 +565,7 @@
 },
 "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8": {
@@ -642,7 +642,7 @@
 },
 "http://27.124.71.27/Movies_Now/index.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8": {
@@ -655,7 +655,7 @@
 },
 "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8": {
 "ok": "2026-12-19",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8": {
@@ -668,7 +668,7 @@
 },
 "https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8": {
 "ok": "2026-12-19",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8": {
@@ -689,7 +689,7 @@
 },
 "http://181.78.106.127:5000/play/a009/index.m3u8": {
 "ok": "2026-12-29",
-"fail": 6,
+"fail": 7,
 "last_fail": "2027-01-01"
 },
 "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8": {
@@ -698,7 +698,8 @@
 },
 "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8": {
 "ok": "2027-01-01",
@@ -729,9 +730,8 @@
 "fail": 0
 },
 "https://www.woxtv.net/senal/woxtv.m3u8": {
-"ok": "2026-12-31",
-"fail": 1,
-"last_fail": "2027-01-01"
+"ok": "2027-01-01",
+"fail": 0
 },
 "https://cdn.pishow.tv/ott/live/419/master.m3u8": {
 "ok": "2027-01-01",
@@ -747,7 +747,7 @@
 },
 "http://181.78.106.127:5000/play/ca064/index.m3u8": {
 "ok": "2026-12-29",
-"fail": 6,
+"fail": 7,
 "last_fail": "2027-01-01"
 },
 "https://fta.ektv.in/live/584/master.m3u8": {
@@ -768,7 +768,7 @@
 },
 "http://27.124.71.27/beIN_Sports_3/index.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8": {
@@ -785,7 +785,7 @@
 },
 "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8": {
@@ -841,9 +841,8 @@
 "fail": 0
 },
 "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8": {
-"ok": "2026-12-31",
-"fail": 1,
-"last_fail": "2027-01-01"
+"ok": "2027-01-01",
+"fail": 0
 },
 "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8": {
 "ok": "2027-01-01",
@@ -907,7 +906,7 @@
 },
 "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8": {
 "ok": "2026-12-19",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8": {
@@ -916,7 +915,7 @@
 },
 "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8": {
 "ok": "2026-12-19",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008": {
@@ -969,7 +968,7 @@
 },
 "http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8": {
 "ok": "2026-12-29",
-"fail": 5,
+"fail": 6,
 "last_fail": "2027-01-01"
 },
 "https://yuppmumfta1.vgcdn.net/211125/athvantv/manifest.mpd": {
@@ -1030,7 +1029,7 @@
 },
 "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8": {
 "ok": "2026-12-28",
-"fail": 8,
+"fail": 9,
 "last_fail": "2027-01-01"
 },
 "https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8": {
@@ -1043,7 +1042,8 @@
 },
 "http://15.204.246.24:8080/NatGeoHD/index.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8": {
 "ok": "2027-01-01",
@@ -1167,7 +1167,8 @@
 },
 "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8": {
 "ok": "2027-01-01",
@@ -1247,7 +1248,7 @@
 },
 "http://103.16.24.4:8083/12.m3u8": {
 "ok": "2026-12-26",
-"fail": 14,
+"fail": 15,
 "last_fail": "2027-01-01"
 },
 "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8": {
@@ -1292,7 +1293,8 @@
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://moviethls.wns.live/hls/stream.m3u8": {
 "ok": "2027-01-01",
@@ -1300,7 +1302,8 @@
 },
 "https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "http://dancehits80.denvs.ru:8080/index.m3u8": {
 "ok": "2027-01-01",
@@ -1336,7 +1339,7 @@
 },
 "http://27.124.71.27/Sun_Bangla/tracks-v1a1/mono.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8": {
@@ -1409,7 +1412,7 @@
 },
 "http://27.124.71.27/beIN_Sports_2/index.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8": {
@@ -1562,7 +1565,7 @@
 },
 "https://jmp2.uk/stvp-USBA370000104": {
 "ok": "2026-12-28",
-"fail": 8,
+"fail": 9,
 "last_fail": "2027-01-01"
 },
 "http://tshift-1.telecoma.tv/enisei/index.m3u8": {
@@ -1663,7 +1666,7 @@
 },
 "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8": {
 "ok": "2026-12-22",
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://103.175.73.12:8080/live/198/198_0.m3u8": {
@@ -1687,9 +1690,8 @@
 "fail": 0
 },
 "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8": {
-"ok": "2026-12-31",
-"fail": 1,
-"last_fail": "2027-01-01"
+"ok": "2027-01-01",
+"fail": 0
 },
 "https://cdn.pishow.tv/ott/live/1073/master.m3u8": {
 "ok": "2027-01-01",
@@ -1816,9 +1818,8 @@
 "fail": 0
 },
 "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8": {
-"ok": "2026-12-31",
-"fail": 1,
-"last_fail": "2027-01-01"
+"ok": "2027-01-01",
+"fail": 0
 },
 "https://fta.ektv.in/live/155/master.m3u8": {
 "ok": "2027-01-01",
@@ -1841,52 +1842,52 @@
 "fail": 0
 },
 "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://181.78.197.59:8000/play/a07z/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://92.114.85.87:8018/play/a00h/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8": {
 "ok": "2026-12-28",
-"fail": 7,
+"fail": 8,
 "last_fail": "2027-01-01"
 },
 "http://31.148.5.241/kanal_14/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00%3A1A%3A79%3A07%3A07%3A43": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00%3A1A%3A79%3A07%3A07%3A43": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://box.bbaria.net:8083/Nagorik_TV/video.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/History_TV18_Hindi_NW18_MOB-audio_98836_hin=98800-video=2293600.m3u8": {
@@ -1898,11 +1899,11 @@
 "fail": 0
 },
 "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://p-tr1.planetcast.in/asianet/master.m3u8": {
@@ -1910,11 +1911,11 @@
 "fail": 0
 },
 "http://tv.cloudcdn.me/live.ts?channelId=90229&uid=7245&deviceMac=00:1A:79:4A:02:91": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://91.235.165.117:8001/play/a07x/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://38.224.231.176:8000/play/a01j/index.m3u8": {
@@ -1922,43 +1923,44 @@
 "fail": 0
 },
 "https://fffffff110156200.tvustream.com:8298/ryfy.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://141.94.193.53:80/Eurosport_1_HD/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://92.114.85.87:8016/play/a00a/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://cdn4.mjunoon.tv:8087/streamtest/166M/chunks.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://91.235.165.117:8001/play/a07y/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://92.114.85.87:8016/play/a008/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "http://92.114.85.87:8014/play/a004/index.m3u8": {
-"fail": 20,
+"fail": 21,
 "last_fail": "2027-01-01"
 },
 "http://cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8": {
@@ -2025,19 +2027,11 @@
 "ok": "2027-01-01",
 "fail": 0
 },
-"https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
 "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8": {
 "ok": "2027-01-01",
 "fail": 0
 },
 "https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8": {
 "ok": "2027-01-01",
 "fail": 0
 },
@@ -2055,59 +2049,33 @@
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
-},
-"http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/tracks-v1a1/mono.ts.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
-},
-"https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
-},
-"http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/musicbangla.stream/playlist.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
-},
-"http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://live.msnetworks.net/a-sports/master.m3u8": {
 "ok": "2027-01-01",
@@ -2123,15 +2091,18 @@
 },
 "https://cdn.pishow.tv/ott/live/223/master.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/playlist.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8?wmsAuthSign=hady|referer=https://tvz.jagobd.com/": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://stream.ottlive.co.in/utvtamil/index.m3u8": {
 "ok": "2027-01-01",
@@ -2139,29 +2110,14 @@
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/news24local.stream/tracks-v1a1/mono.m3u8": {
 "ok": "2027-01-01",
-"fail": 0
+"fail": 1,
+"last_fail": "2027-01-01"
 },
 "https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8": {
 "ok": "2027-01-01",
 "fail": 0
 },
 "https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8?wmsAuthSign=hady|referer=https://tvz.jagobd.com/": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglav000.stream/tracks-v1a1/mono.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/boishakhitv-org.stream/playlist.m3u8": {
-"ok": "2027-01-01",
-"fail": 0
-},
-"http://15.204.246.24:8080/WarnerChannelHD/index.m3u8": {
 "ok": "2027-01-01",
 "fail": 0
 },
@@ -2174,18 +2130,62 @@
 "fail": 0
 },
 "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8": {
-"fail": 1,
+"fail": 2,
 "last_fail": "2027-01-01"
 },
 "https://fta.ektv.in/live/87/87_0.m3u8": {
+"ok": "2027-01-01",
+"fail": 0
+},
+"https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8": {
 "fail": 1,
 "last_fail": "2027-01-01"
 },
-"https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/tracks-v1a1/mono.m3u8": {
+"http://38.134.250.110:8000/play/a029/index.m3u8": {
 "fail": 1,
 "last_fail": "2027-01-01"
 },
-"http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8": {
+"https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://tvsen6.aynaott.com/4XcyfrbtnRGhBNG/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://tvsen5.aynaott.com/ba47dHpDk3dyjn/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://tvsen6.aynaott.com/AfafgAdoetRfdgynf/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://stream.ottlive.co.in/ktvbangla/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8": {
+"fail": 1,
+"last_fail": "2027-01-01"
+},
+"https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8": {
 "fail": 1,
 "last_fail": "2027-01-01"
 }
