@@ -1,30 +1,29 @@
 # link did not answer today — the channel stays in the list
+AXN (Brazil) (720p) 🇧🇷	your own link (my_links.txt) — not touched
+AXN Black (Germany) 🇩🇪	your own link (my_links.txt) — not touched
 AXN White (Poland) (576i) 🇵🇱	your own link (my_links.txt) — not touched
-BTV Chattogram 🇧🇩	every alternate link failed
 Bandamax (1080p) 🇲🇽	no other link in the pool
 CBS News 24/7 🇺🇸	every alternate link failed
 COLORS BANGLA	your own link (my_links.txt) — not touched
-Channel 16	kept - worked 0d ago (1. failed day)
-Channel 5 (Russia) (576p) 🇷🇺	kept - worked 0d ago (1. failed day)
-Channel I 🇧🇩	every alternate link failed
-DD Kisan (720p) 🇮🇳	kept - worked 0d ago
-Deen TV Bangla	kept - worked 0d ago (1. failed day)
+Channel 16	kept - worked 1d ago (2. failed day)
+Channel 5 (Russia) (576p) 🇷🇺	kept - worked 1d ago (2. failed day)
+Deen TV Bangla	kept - worked 1d ago (2. failed day)
+Discovery Kids Latin America (1080p) 🇺🇸	your own link (my_links.txt) — not touched
 Disney Channel HD Hindi	your own link (my_links.txt) — not touched
 Domashniy (576p) 🇷🇺	every alternate link failed
 ESPN	your own link (my_links.txt) — not touched
-Ekhon TV 🇧🇩	kept - worked 0d ago (1. failed day)
 Eska TV (1080p) 🇵🇱	every alternate link failed
 Eska TV Extra (1080p) 🇵🇱	no other link in the pool
 EuroSport1 🇭🇺	your own link (my_links.txt) — not touched
 FOX Central (1080p) 🇲🇽	no other link in the pool
-Gazi TV (720p) 🇧🇩	kept - worked 0d ago (1. failed day)
-Gazi TV 🇧🇩	kept - worked 0d ago (1. failed day)
+Gazi TV (720p) 🇧🇩	kept - worked 1d ago (2. failed day)
+Gazi TV 🇧🇩	kept - worked 1d ago (2. failed day)
 Green Entertainment 🇵🇰	every alternate link failed
 HBO Hits	your own link (my_links.txt) — not touched
 HBO Signature	your own link (my_links.txt) — not touched
-Iqra Bangla (576p) 🇬🇧	kept - worked 0d ago (1. failed day)
-Jago News 24 🇧🇩	kept - worked 0d ago (1. failed day)
-Jhankar TV	kept - worked 0d ago (1. failed day)
+Iqra Bangla (576p) 🇬🇧	kept - worked 1d ago (2. failed day)
+Jago News 24 🇧🇩	kept - worked 1d ago (2. failed day)
+Jhankar TV	kept - worked 1d ago (2. failed day)
 KN Music TV 🇬🇧	no other link in the pool
 KTV Arabe (1080p) 🇰🇼	no other link in the pool
 KTV Ethraa (1080p) 🇰🇼	no other link in the pool
@@ -32,29 +31,25 @@ KTV News (1080p) 🇰🇼	no other link in the pool
 KTV Sport (1080p) 🇰🇼	every alternate link failed
 KTV Sport Plus (1080p) 🇰🇼	no other link in the pool
 MAX Anime (1080p) 🇻🇪	no other link in the pool
-MRTV Sports 🇮🇳	kept - worked 0d ago
-Madinah Live	kept - worked 0d ago
-Makkah Live	kept - worked 0d ago (1. failed day)
+Madinah Live	kept - worked 1d ago
+Makkah Live	kept - worked 1d ago (2. failed day)
 Mix Hollywood (1080p) 🇪🇬	no other link in the pool
 Movies Now (576p) 🇮🇳	your own link (my_links.txt) — not touched
-NTV Europe 🇧🇩	kept - worked 0d ago (1. failed day)
 Nagorik HD 🇮🇳	every alternate link failed
 Nagorik TV 🇧🇩	every alternate link failed
 Nat Geo TV	your own link (my_links.txt) — not touched
-National Geographic Latin America (1080p) 🇺🇸	your own link (my_links.txt) — not touched
-News 24 🇧🇩	kept - worked 0d ago (1. failed day)
+News 24 🇧🇩	kept - worked 1d ago (2. failed day)
 Outdoor Channel (1080p) 🇺🇸	every alternate link failed
-Peace TV Bangla	kept - worked 0d ago (1. failed day)
+Peace TV Bangla	kept - worked 1d ago (2. failed day)
 Prima Sport PPV 1 🇷🇴	no other link in the pool
 Prima Sport PPV 2 🇷🇴	no other link in the pool
-SMTV (720p) 🇮🇩	kept - worked 0d ago
 SONGTV Russia 🇷🇺	no other link in the pool
 STAR MOVIES HD	your own link (my_links.txt) — not touched
 Sony Sports Ten 3	your own link (my_links.txt) — not touched
 Star Movies Select	your own link (my_links.txt) — not touched
 Stryk TV (1080p) 🇺🇸	every alternate link failed
 Sun Bangla 🇮🇳	every alternate link failed
-Sun Surya	kept - worked 0d ago
+Sun Surya	kept - worked 1d ago
 TLC (India)	your own link (my_links.txt) — not touched
 Ten Sports	your own link (my_links.txt) — not touched
 VOX Music TV (1080p) 🇵🇱	no other link in the pool

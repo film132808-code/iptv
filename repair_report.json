@@ -1,132 +1,40 @@
 {
   "checked": 551,
-  "changed_lines": 16,
+  "changed_lines": 4,
   "repaired": [
     {
-      "name": "Ananda TV (720p) 🇧🇩",
-      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8",
-      "new": "https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8",
-      "from": "Ananda TV",
-      "res": "1280x720"
-    },
-    {
-      "name": "ATN Bangla (720p) 🇧🇩",
-      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8",
-      "new": "https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8",
-      "from": "ATN Bangla",
-      "res": "1280x720"
-    },
-    {
-      "name": "ATN Bangla UK 🇧🇩",
-      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
-      "new": "https://tvsen5.aynaott.com/xftySRGEbmGTSB/index.m3u8",
-      "from": "ATN Bangla",
-      "res": "1280x720"
-    },
-    {
-      "name": "Bangla Vision (720p) 🇧🇩",
-      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglav000.stream/tracks-v1a1/mono.m3u8",
-      "new": "https://tvsen5.aynaott.com/tgUzrtunAF/index.m3u8",
-      "from": "Bangla Vision",
-      "res": "1280x720"
-    },
-    {
-      "name": "Boishakhi TV",
-      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/boishakhitv-org.stream/playlist.m3u8",
-      "new": "https://tvsen6.aynaott.com/AfafgAdoetRfdgynf/index.m3u8",
-      "from": "Boishakhi TV",
-      "res": "1280x720"
-    },
-    {
-      "name": "Channel S (Bangladesh) (720p) 🇧🇩",
-      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8",
-      "new": "https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8",
-      "from": "Channel S",
+      "name": "BTV Chattogram 🇧🇩",
+      "old": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8",
+      "new": "https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8",
+      "from": "BTV Chattogram",
       "res": "?"
     },
     {
-      "name": "Desh TV 🇧🇩",
-      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8",
-      "new": "https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8",
-      "from": "Desh TV",
-      "res": "720x410"
+      "name": "Channel I 🇧🇩",
+      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8",
+      "new": "https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8",
+      "from": "Channel I",
+      "res": "1920x1080"
     },
     {
-      "name": "My TV (Bangladesh) (480p) 🇧🇩",
-      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8",
-      "new": "https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8",
-      "from": "My TV",
-      "res": "1280x720"
-    },
-    {
-      "name": "NTV (Bangladesh) (720p) 🇧🇩",
-      "old": "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8?wmsAuthSign=hady|referer=https://tvz.jagobd.com/",
+      "name": "NTV Europe 🇧🇩",
+      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/tracks-v1a1/mono.ts.m3u8",
       "new": "https://tvsen5.aynaott.com/xV4jEfdbtuSTRB/index.m3u8",
       "from": "NTV",
       "res": "1280x720"
     },
     {
-      "name": "RTV (720p) 🇧🇩",
-      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
-      "new": "https://tvsen5.aynaott.com/ba47dHpDk3dyjn/index.m3u8",
-      "from": "RTV",
+      "name": "Ekhon TV 🇧🇩",
+      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8",
+      "new": "https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8",
+      "from": "Ekhon TV",
       "res": "1280x720"
-    },
-    {
-      "name": "SA TV",
-      "old": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8",
-      "new": "https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8",
-      "from": "SA TV",
-      "res": "1920x1080"
-    },
-    {
-      "name": "Warner Channel South 🇦🇷",
-      "old": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
-      "new": "http://38.134.250.110:8000/play/a029/index.m3u8",
-      "from": "Warner Channel Colombia (1080p)",
-      "res": "?"
-    },
-    {
-      "name": "DBC News 🇧🇩",
-      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8",
-      "new": "https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8",
-      "from": "DBC News",
-      "res": "1280x720"
-    },
-    {
-      "name": "KTV Bangla",
-      "old": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
-      "new": "https://stream.ottlive.co.in/ktvbangla/index.m3u8",
-      "from": "KTV Bangla",
-      "res": "1920x1080"
-    },
-    {
-      "name": "Somoy TV 🇧🇩",
-      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8",
-      "new": "https://tvsen6.aynaott.com/4XcyfrbtnRGhBNG/index.m3u8",
-      "from": "Somoy TV",
-      "res": "1280x720"
-    },
-    {
-      "name": "Punjabi Music HD (720p) 🇮🇳",
-      "old": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/tracks-v1a1/mono.m3u8",
-      "new": "https://cdn.pishow.tv/ott/live/226/master.m3u8",
-      "from": "Music India",
-      "res": "1024x576"
     }
   ],
   "untouched": [
     {
-      "name": "BTV Chattogram 🇧🇩",
-      "reason": "every alternate link failed"
-    },
-    {
       "name": "Channel 16",
-      "reason": "kept - worked 0d ago (1. failed day)"
-    },
-    {
-      "name": "Channel I 🇧🇩",
-      "reason": "every alternate link failed"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "COLORS BANGLA",
@@ -134,7 +42,7 @@
     },
     {
       "name": "Gazi TV (720p) 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "Nagorik HD 🇮🇳",
@@ -143,10 +51,6 @@
     {
       "name": "Nagorik TV 🇧🇩",
       "reason": "every alternate link failed"
-    },
-    {
-      "name": "NTV Europe 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
     },
     {
       "name": "Sun Bangla 🇮🇳",
@@ -158,7 +62,7 @@
     },
     {
       "name": "Channel 5 (Russia) (576p) 🇷🇺",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "Green Entertainment 🇵🇰",
@@ -170,7 +74,15 @@
     },
     {
       "name": "Sun Surya",
-      "reason": "kept - worked 0d ago"
+      "reason": "kept - worked 1d ago"
+    },
+    {
+      "name": "AXN (Brazil) (720p) 🇧🇷",
+      "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
+      "name": "AXN Black (Germany) 🇩🇪",
+      "reason": "your own link (my_links.txt) — not touched"
     },
     {
       "name": "AXN White (Poland) (576i) 🇵🇱",
@@ -202,15 +114,11 @@
     },
     {
       "name": "News 24 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
-    },
-    {
-      "name": "Ekhon TV 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "Jago News 24 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "CBS News 24/7 🇺🇸",
@@ -234,15 +142,11 @@
     },
     {
       "name": "Jhankar TV",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "KN Music TV 🇬🇧",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "SMTV (720p) 🇮🇩",
-      "reason": "kept - worked 0d ago"
     },
     {
       "name": "SONGTV Russia 🇷🇺",
@@ -261,15 +165,7 @@
       "reason": "every alternate link failed"
     },
     {
-      "name": "DD Kisan (720p) 🇮🇳",
-      "reason": "kept - worked 0d ago"
-    },
-    {
       "name": "Nat Geo TV",
-      "reason": "your own link (my_links.txt) — not touched"
-    },
-    {
-      "name": "National Geographic Latin America (1080p) 🇺🇸",
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
@@ -310,7 +206,7 @@
     },
     {
       "name": "Gazi TV 🇧🇩",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "KTV Sport (1080p) 🇰🇼",
@@ -319,10 +215,6 @@
     {
       "name": "KTV Sport Plus (1080p) 🇰🇼",
       "reason": "no other link in the pool"
-    },
-    {
-      "name": "MRTV Sports 🇮🇳",
-      "reason": "kept - worked 0d ago"
     },
     {
       "name": "Prima Sport PPV 1 🇷🇴",
@@ -341,6 +233,10 @@
       "reason": "your own link (my_links.txt) — not touched"
     },
     {
+      "name": "Discovery Kids Latin America (1080p) 🇺🇸",
+      "reason": "your own link (my_links.txt) — not touched"
+    },
+    {
       "name": "Disney Channel HD Hindi",
       "reason": "your own link (my_links.txt) — not touched"
     },
@@ -350,11 +246,11 @@
     },
     {
       "name": "Deen TV Bangla",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "Iqra Bangla (576p) 🇬🇧",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "KTV Ethraa (1080p) 🇰🇼",
@@ -362,15 +258,15 @@
     },
     {
       "name": "Makkah Live",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     },
     {
       "name": "Madinah Live",
-      "reason": "kept - worked 0d ago"
+      "reason": "kept - worked 1d ago"
     },
     {
       "name": "Peace TV Bangla",
-      "reason": "kept - worked 0d ago (1. failed day)"
+      "reason": "kept - worked 1d ago (2. failed day)"
     }
   ]
 }
